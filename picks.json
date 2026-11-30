@@ -1,29 +1,296 @@
-{"generated_at": 1796050335, "date": "2026-11-30", "model": "claude-opus-5-5 (routine)", "run": "update 06:52 PT",
-"summary": "Mild risk-on holds: SPY 732.31 and QQQ 656.92 still above their opens but off the highs, chips leading. Since 06:35 TSLA lost its 405.83 pre-market low, so the call failed and it is flipped to a put; MRK reclaimed its gap fill (put cancelled) and is replaced by an AAPL put on relative weakness; MU set a new high at 692.76 (56), AMD faded from 437.32 (47). Jobs report Fri Dec 4, FOMC Dec 9. IBKR data REALTIME.",
-"picks": [
-{"symbol": "MU", "name": "Micron Technology", "direction": "call", "confidence": 56, "price": 689.02, "breakout": 700.00, "breakdown": 684.65, "target_up": 707.70, "target_down": 672.07,
- "levels_up": [{"price": 692.76, "why": "intraday high"}, {"price": 700.00, "why": "round number"}, {"price": 707.70, "why": "Nov 23 close"}, {"price": 720.69, "why": "Nov 23 high"}],
- "levels_down": [{"price": 684.65, "why": "pre-market high (passed)"}, {"price": 680.55, "why": "implied move +5.2% today (passed)"}, {"price": 672.07, "why": "Nov 24 high (passed)"}, {"price": 669.84, "why": "opening low"}],
- "reason": "Memory/chip rebound on HBM demand: holding above the 684.65 pre-market high after a new high at 692.76, calls 2.2x puts, weekly ATM spread tight. Options pace has cooled to about 2x normal and IV is at the 98th percentile (13 weeks), so trimmed to 56; above 700 targets 707.70, back under 684.65 weakens it. Earnings Dec 17."},
-{"symbol": "AMZN", "name": "Amazon", "direction": "call", "confidence": 50, "price": 257.67, "breakout": 259.97, "breakdown": 255.28, "target_up": 262.48, "target_down": 250.53,
- "levels_up": [{"price": 258.67, "why": "intraday high"}, {"price": 259.97, "why": "Nov 20 high"}, {"price": 262.48, "why": "Nov 23 high"}, {"price": 268.29, "why": "Nov 18 high"}],
- "levels_down": [{"price": 257.02, "why": "opening high (passed)"}, {"price": 255.28, "why": "Friday high"}, {"price": 254.12, "why": "gap fill to Friday close"}, {"price": 250.53, "why": "Nov 24 low"}],
- "reason": "Cyber Monday (online spending forecast about $15.1B, +6%): broke the 257.02 opening-range high, options running about 1.6x normal pace with calls 2.4x puts, so raised to 50. Above 259.97 targets 262.48; losing 255.28 (Friday high) weakens it."},
-{"symbol": "AMD", "name": "Advanced Micro Devices", "direction": "call", "confidence": 47, "price": 431.74, "breakout": 440.00, "breakdown": 428.34, "target_up": 445.60, "target_down": 424.54,
- "levels_up": [{"price": 437.32, "why": "intraday high"}, {"price": 440.00, "why": "round number"}, {"price": 445.60, "why": "implied move +5.0% today"}, {"price": 453.46, "why": "Nov 23 close"}],
- "levels_down": [{"price": 428.87, "why": "Nov 24 high"}, {"price": 428.34, "why": "intraday low"}, {"price": 426.88, "why": "Friday high"}, {"price": 424.54, "why": "gap fill to Friday close"}],
- "reason": "Chip-sector rebound, but it faded from 437.32 back to the open and briefly undercut the 429.39 opening low; options volume only at normal pace and IV at the 94th percentile, so cut to 47. Above 440 targets 445.60; under 428.34 (day low) cancels it."},
-{"symbol": "AAPL", "name": "Apple", "direction": "put", "confidence": 47, "price": 357.62, "breakout": 359.50, "breakdown": 355.64, "target_up": 360.83, "target_down": 353.63,
- "levels_up": [{"price": 358.54, "why": "Friday close"}, {"price": 359.44, "why": "opening high"}, {"price": 360.83, "why": "Nov 13 high"}, {"price": 363.45, "why": "implied move +1.4% today"}],
- "levels_down": [{"price": 357.00, "why": "intraday low"}, {"price": 355.64, "why": "Friday low"}, {"price": 353.63, "why": "implied move -1.4% today"}, {"price": 352.60, "why": "Nov 23 high"}],
- "reason": "New pick: relative weakness, down 0.3% and under its open while SPY is green (money rotating into chips), puts lead calls 1.2 to 1 at about 1.6x normal options pace, and IV is cheap (8th percentile). No specific catalyst, so modest; below 355.64 (Friday low) targets 353.63, above 359.50 cancels it."},
-{"symbol": "TSLA", "name": "Tesla", "direction": "put", "confidence": 47, "price": 405.57, "breakout": 411.80, "breakdown": 400.00, "target_up": 417.00, "target_down": 393.83,
- "levels_up": [{"price": 405.83, "why": "pre-market low (passed)"}, {"price": 406.86, "why": "opening low (passed)"}, {"price": 411.80, "why": "pre-market pullback low"}, {"price": 414.23, "why": "13-week high"}],
- "levels_down": [{"price": 400.00, "why": "gap fill to Friday close, round"}, {"price": 393.83, "why": "Nov 23 high"}],
- "reason": "Flipped from call: the 415 open failed at the 414.23 13-week high and it is now at the day low under the 405.83 pre-market low. Options volume about 4x normal pace but calls still lead 1.9 to 1 and IV is at the 95th percentile, so only 47; below 400 targets 393.83, back above 411.80 cancels it."},
-{"symbol": "NVDA", "name": "Nvidia", "direction": "put", "confidence": 44, "price": 149.26, "breakout": 150.49, "breakdown": 145.39, "target_up": 152.00, "target_down": 141.17,
- "levels_up": [{"price": 149.30, "why": "Wednesday close"}, {"price": 150.34, "why": "opening high"}, {"price": 152.00, "why": "pre-market high, Friday high"}, {"price": 156.54, "why": "implied move +4.0% today"}],
- "levels_down": [{"price": 148.12, "why": "pre-market lower high (passed)"}, {"price": 146.25, "why": "pre-market low"}, {"price": 144.44, "why": "implied move -4.0% today"}, {"price": 141.17, "why": "Wednesday low"}],
- "reason": "Relative weakness ahead of the closed-door House interview Dec 1, but it keeps grinding up with the chip rally (149.26, low 146.87), calls lead 1.9 to 1 and options volume is only normal, so cut to 44. Below 145.39 (Friday low) targets 141.17; above 150.49 (gap fill) cancels it."}
-],
-"sources": ["IBKR market data", "https://unusualwhales.com/news/premarket-brief-stocks-futures-ai-shares-steady-2026-11-30", "https://forbes.com/sites/siladityaray/2026/11/30/stock-futures-rise-as-ai-shares-extend-recovery-but-nvidia-dips-ahead-of-ceo-congressional-testimony", "https://finwire.io/news/stock-markets-news/nasdaq-futures-jump-300-points-5-things-to-know-before-wall-street-opens", "https://www.benzinga.com/markets/tech/26/11/63695652/micron-stock-rises-4-as-chipmakers-rebound-ahead-of-key-december-earnings"]}
+{
+ "generated_at": 1796051219,
+ "date": "2026-11-30",
+ "model": "claude-opus-5-5 (routine)",
+ "run": "update 07:06 PT",
+ "summary": "Tape cooling: SPY 731.08 slipped under its 731.76 open, QQQ 655.62 flat to its open; chips still hold gains. Since 06:52 TSLA bounced off 404.11 back above its pre-market low (put trimmed to 43), AAPL made a new low at 356.34 (put 49), AMZN fell back under its 257.02 opening-range high (call 48); MU, AMD, NVDA unchanged. Jobs report Fri Dec 4, FOMC Dec 9. IBKR data REALTIME.",
+ "picks": [
+  {
+   "symbol": "MU",
+   "name": "Micron Technology",
+   "direction": "call",
+   "confidence": 56,
+   "price": 687.38,
+   "breakout": 700.0,
+   "breakdown": 684.65,
+   "target_up": 707.7,
+   "target_down": 672.07,
+   "levels_up": [
+    {
+     "price": 692.76,
+     "why": "intraday high"
+    },
+    {
+     "price": 700.0,
+     "why": "round number"
+    },
+    {
+     "price": 707.7,
+     "why": "Nov 23 close"
+    },
+    {
+     "price": 720.69,
+     "why": "Nov 23 high"
+    }
+   ],
+   "levels_down": [
+    {
+     "price": 684.65,
+     "why": "pre-market high (passed)"
+    },
+    {
+     "price": 680.55,
+     "why": "implied move +5.2% today (passed)"
+    },
+    {
+     "price": 672.07,
+     "why": "Nov 24 high (passed)"
+    },
+    {
+     "price": 669.84,
+     "why": "opening low"
+    }
+   ],
+   "reason": "Memory/chip rebound on HBM demand: holding above the 684.65 pre-market high after a new high at 692.76, calls 2.2x puts, weekly ATM spread tight. Options pace has cooled to about 2x normal and IV is at the 98th percentile (13 weeks), so trimmed to 56; above 700 targets 707.70, back under 684.65 weakens it. Earnings Dec 17."
+  },
+  {
+   "symbol": "AAPL",
+   "name": "Apple",
+   "direction": "put",
+   "confidence": 49,
+   "price": 356.44,
+   "breakout": 359.5,
+   "breakdown": 355.64,
+   "target_up": 360.83,
+   "target_down": 353.63,
+   "levels_up": [
+    {
+     "price": 357.0,
+     "why": "earlier intraday low (passed)"
+    },
+    {
+     "price": 358.54,
+     "why": "Friday close"
+    },
+    {
+     "price": 359.44,
+     "why": "opening high"
+    },
+    {
+     "price": 360.83,
+     "why": "Nov 13 high"
+    }
+   ],
+   "levels_down": [
+    {
+     "price": 355.64,
+     "why": "Friday low"
+    },
+    {
+     "price": 353.63,
+     "why": "implied move -1.4% today"
+    },
+    {
+     "price": 352.6,
+     "why": "Nov 23 high"
+    }
+   ],
+   "reason": "Relative weakness with no specific catalyst: new day low 356.34, down about 0.6% while SPY is near flat, puts lead calls 1.2 to 1 at about 1.8x normal options pace, IV cheap (8th percentile), so raised to 49. Below 355.64 (Friday low) targets 353.63; above 359.50 cancels it."
+  },
+  {
+   "symbol": "AMZN",
+   "name": "Amazon",
+   "direction": "call",
+   "confidence": 48,
+   "price": 256.89,
+   "breakout": 259.97,
+   "breakdown": 255.28,
+   "target_up": 262.48,
+   "target_down": 250.53,
+   "levels_up": [
+    {
+     "price": 257.02,
+     "why": "opening-range high (lost)"
+    },
+    {
+     "price": 258.67,
+     "why": "intraday high"
+    },
+    {
+     "price": 259.97,
+     "why": "Nov 20 high"
+    },
+    {
+     "price": 262.48,
+     "why": "Nov 23 high"
+    }
+   ],
+   "levels_down": [
+    {
+     "price": 255.67,
+     "why": "intraday low"
+    },
+    {
+     "price": 255.28,
+     "why": "Friday high"
+    },
+    {
+     "price": 254.12,
+     "why": "gap fill to Friday close"
+    },
+    {
+     "price": 250.53,
+     "why": "Nov 24 low"
+    }
+   ],
+   "reason": "Cyber Monday (online spending forecast about $15.1B, +6%), but it slipped back under the 257.02 opening-range high as SPY dipped below its open; options still about 1.6x normal pace with calls 2.6x puts, so trimmed to 48. Above 259.97 targets 262.48; losing 255.28 (Friday high) cancels it."
+  },
+  {
+   "symbol": "AMD",
+   "name": "Advanced Micro Devices",
+   "direction": "call",
+   "confidence": 47,
+   "price": 432.68,
+   "breakout": 440.0,
+   "breakdown": 428.34,
+   "target_up": 445.6,
+   "target_down": 424.54,
+   "levels_up": [
+    {
+     "price": 437.32,
+     "why": "intraday high"
+    },
+    {
+     "price": 440.0,
+     "why": "round number"
+    },
+    {
+     "price": 445.6,
+     "why": "implied move +5.0% today"
+    },
+    {
+     "price": 453.46,
+     "why": "Nov 23 close"
+    }
+   ],
+   "levels_down": [
+    {
+     "price": 428.87,
+     "why": "Nov 24 high"
+    },
+    {
+     "price": 428.34,
+     "why": "intraday low"
+    },
+    {
+     "price": 426.88,
+     "why": "Friday high"
+    },
+    {
+     "price": 424.54,
+     "why": "gap fill to Friday close"
+    }
+   ],
+   "reason": "Chip-sector rebound, but it faded from 437.32 back to the open and briefly undercut the 429.39 opening low; options volume only at normal pace and IV at the 94th percentile, so cut to 47. Above 440 targets 445.60; under 428.34 (day low) cancels it."
+  },
+  {
+   "symbol": "NVDA",
+   "name": "Nvidia",
+   "direction": "put",
+   "confidence": 44,
+   "price": 149.06,
+   "breakout": 150.49,
+   "breakdown": 145.39,
+   "target_up": 152.0,
+   "target_down": 141.17,
+   "levels_up": [
+    {
+     "price": 149.3,
+     "why": "Wednesday close"
+    },
+    {
+     "price": 150.34,
+     "why": "opening high"
+    },
+    {
+     "price": 152.0,
+     "why": "pre-market high, Friday high"
+    },
+    {
+     "price": 156.54,
+     "why": "implied move +4.0% today"
+    }
+   ],
+   "levels_down": [
+    {
+     "price": 148.12,
+     "why": "pre-market lower high (passed)"
+    },
+    {
+     "price": 146.25,
+     "why": "pre-market low"
+    },
+    {
+     "price": 144.44,
+     "why": "implied move -4.0% today"
+    },
+    {
+     "price": 141.17,
+     "why": "Wednesday low"
+    }
+   ],
+   "reason": "Relative weakness ahead of the closed-door House interview Dec 1, but it keeps grinding up with the chip rally (149.26, low 146.87), calls lead 1.9 to 1 and options volume is only normal, so cut to 44. Below 145.39 (Friday low) targets 141.17; above 150.49 (gap fill) cancels it."
+  },
+  {
+   "symbol": "TSLA",
+   "name": "Tesla",
+   "direction": "put",
+   "confidence": 43,
+   "price": 408.42,
+   "breakout": 411.8,
+   "breakdown": 404.11,
+   "target_up": 417.0,
+   "target_down": 400.0,
+   "levels_up": [
+    {
+     "price": 411.8,
+     "why": "pre-market pullback low"
+    },
+    {
+     "price": 414.23,
+     "why": "13-week high"
+    },
+    {
+     "price": 417.0,
+     "why": "intraday high"
+    }
+   ],
+   "levels_down": [
+    {
+     "price": 406.86,
+     "why": "opening low (retaken)"
+    },
+    {
+     "price": 405.83,
+     "why": "pre-market low (retaken)"
+    },
+    {
+     "price": 404.11,
+     "why": "intraday low"
+    },
+    {
+     "price": 400.0,
+     "why": "gap fill to Friday close, round"
+    }
+   ],
+   "reason": "Failed 415 open at the 414.23 13-week high, but it bounced off 404.11 back above the 405.83 pre-market low, and options run about 4x normal pace with calls leading 1.7 to 1 (IV 95th percentile), so cut to 43. Below 404.11 targets 400; above 411.80 cancels it."
+  }
+ ],
+ "sources": [
+  "IBKR market data",
+  "https://unusualwhales.com/news/premarket-brief-stocks-futures-ai-shares-steady-2026-11-30",
+  "https://forbes.com/sites/siladityaray/2026/11/30/stock-futures-rise-as-ai-shares-extend-recovery-but-nvidia-dips-ahead-of-ceo-congressional-testimony",
+  "https://finwire.io/news/stock-markets-news/nasdaq-futures-jump-300-points-5-things-to-know-before-wall-street-opens",
+  "https://www.benzinga.com/markets/tech/26/11/63695652/micron-stock-rises-4-as-chipmakers-rebound-ahead-of-key-december-earnings"
+ ]
+}
