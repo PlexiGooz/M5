@@ -1,16 +1,16 @@
 {
- "generated_at": 1796063789,
+ "generated_at": 1796064702,
  "date": "2026-11-30",
  "model": "claude-opus-5-5 (routine)",
- "run": "update 10:35 PT",
- "summary": "Tape eased off its highs: SPY 732.88 (high 735.27), QQQ 659.01 (high 661.74), a routine midday pullback with no breaking news. Since 10:20 GOOGL slipped to 291.55 off its 293.03 high (54 to 52), MU 698.25 (53 to 52), NVDA 151.02 (45 to 44), AAPL rolled back to 354.63 from its 355.64 cancel level (50 to 51); TSLA still pinned at 414.23. Jobs report Fri Dec 4, FOMC Dec 9. IBKR data REALTIME.",
+ "run": "update 10:51 PT",
+ "summary": "Tape bounced back toward its highs: SPY 733.98 (high 735.27), QQQ 660.03 (high 661.74), no breaking news. Since 10:35 TSLA edged through its 414.23 13-week high to 414.45 (breakout now 417, 48 to 50), GOOGL firmed to 292.46 (52 to 53), AMZN 258.14 (45 to 46), AAPL rose to 355.42 just under its 355.64 cancel level (51 to 50); MU, NVDA steady. Jobs report Fri Dec 4, FOMC Dec 9. IBKR data REALTIME.",
  "picks": [
   {
    "symbol": "GOOGL",
    "name": "Alphabet",
    "direction": "call",
-   "confidence": 52,
-   "price": 291.55,
+   "confidence": 53,
+   "price": 292.46,
    "breakout": 293.03,
    "breakdown": 285.14,
    "target_up": 295.43,
@@ -39,14 +39,14 @@
      "why": "Nov 20 high"
     }
    ],
-   "reason": "Mega-cap tech leader, no specific catalyst: eased to 291.55 with the tape after the 293.03 high; calls 2.3x puts and options pace about 2.2x normal, but the move is about 2x the implied move, trimmed to 52. Above 293.03 targets 295.43, below 285.14 targets 281.45."
+   "reason": "Mega-cap tech leader, no specific catalyst: firmed back to 292.46 just under the 293.03 high as the tape bounced; calls 2.3x puts and options pace about 2.2x normal, but the move is about 2x the implied move, so only 53. Above 293.03 targets 295.43, below 285.14 targets 281.45."
   },
   {
    "symbol": "MU",
    "name": "Micron Technology",
    "direction": "call",
    "confidence": 52,
-   "price": 698.25,
+   "price": 699.25,
    "breakout": 703.5,
    "breakdown": 675.0,
    "target_up": 707.7,
@@ -83,14 +83,14 @@
      "why": "opening price"
     }
    ],
-   "reason": "Memory/chip rebound on HBM demand: fading under 700 (698.25) after the 703.50 high; calls 1.6x puts at about 1.1x normal options pace; IV at the 95th percentile (13 weeks), trimmed to 52. Above 703.50 targets 707.70, below 675 (open) targets 669.84. Earnings Dec 17."
+   "reason": "Memory/chip rebound on HBM demand: holding 699.25 just under 700 after the 703.50 high; calls 1.6x puts at about 1.1x normal options pace; IV at the 97th percentile (13 weeks), so 52. Above 703.50 targets 707.70, below 675 (open) targets 669.84. Earnings Dec 17."
   },
   {
    "symbol": "AAPL",
    "name": "Apple",
    "direction": "put",
-   "confidence": 51,
-   "price": 354.63,
+   "confidence": 50,
+   "price": 355.42,
    "breakout": 355.64,
    "breakdown": 350.0,
    "target_up": 357.0,
@@ -123,26 +123,22 @@
      "why": "Nov 23 close"
     }
    ],
-   "reason": "Relative weakness with no specific catalyst: rejected again just under the 355.64 Friday-low cancel level and slipped to 354.63 as the tape eased; puts and calls even at about 1.3x normal pace, IV cheap, nudged to 51. Below 350 targets 346.47; above 355.64 cancels it."
+   "reason": "Relative weakness with no specific catalyst, but the tape bounce lifted it to 355.42, right under the 355.64 Friday-low cancel level; puts and calls even at about 1.3x normal pace, IV cheap, trimmed to 50. Below 350 targets 346.47; above 355.64 cancels it."
   },
   {
    "symbol": "TSLA",
    "name": "Tesla",
    "direction": "call",
-   "confidence": 48,
-   "price": 414.0,
-   "breakout": 414.23,
+   "confidence": 50,
+   "price": 414.45,
+   "breakout": 417.0,
    "breakdown": 404.11,
-   "target_up": 417.0,
+   "target_up": 420.0,
    "target_down": 400.0,
    "levels_up": [
     {
-     "price": 414.23,
-     "why": "13-week high"
-    },
-    {
      "price": 417.0,
-     "why": "intraday high"
+     "why": "intraday high, opening print"
     },
     {
      "price": 420.0,
@@ -150,6 +146,10 @@
     }
    ],
    "levels_down": [
+    {
+     "price": 414.23,
+     "why": "13-week high (passed)"
+    },
     {
      "price": 411.8,
      "why": "pre-market pullback low (passed)"
@@ -159,22 +159,18 @@
      "why": "opening low"
     },
     {
-     "price": 405.83,
-     "why": "pre-market low"
-    },
-    {
      "price": 404.11,
      "why": "intraday low"
     }
    ],
-   "reason": "Call after the failed put: TSLA holds 414.00 right at the 414.23 13-week high even as the tape dips; calls 2x puts and options pace about 1.6x normal, but IV at the 84th percentile and the failed 417 open cap it at 48. Above 414.23 targets 417; below 404.11 targets 400."
+   "reason": "Edged through the 414.23 13-week high to 414.45 as the tape bounced; calls 2x puts and options pace about 1.5x normal, but IV at the 86th percentile and the failed 417 open keep it at 50. Above 417 targets 420; below 404.11 targets 400."
   },
   {
    "symbol": "AMZN",
    "name": "Amazon",
    "direction": "call",
-   "confidence": 45,
-   "price": 257.26,
+   "confidence": 46,
+   "price": 258.14,
    "breakout": 259.97,
    "breakdown": 255.28,
    "target_up": 262.48,
@@ -211,14 +207,14 @@
      "why": "gap fill to Friday close"
     }
    ],
-   "reason": "Cyber Monday (online spending forecast about $15.1B, +6%): holding 257.26 above the 257.02 opening-range high despite the tape dip; calls 2.4x puts but only about 0.8x normal options pace, 45. Above 259.97 targets 262.48; losing 255.28 cancels it."
+   "reason": "Cyber Monday (online spending forecast about $15.1B, +6%): firmed to 258.14 near the 258.84 intraday high; calls 2.4x puts but only about 0.8x normal options pace, 46. Above 259.97 targets 262.48; losing 255.28 cancels it."
   },
   {
    "symbol": "NVDA",
    "name": "Nvidia",
    "direction": "call",
    "confidence": 44,
-   "price": 151.02,
+   "price": 150.99,
    "breakout": 152.18,
    "breakdown": 149.3,
    "target_up": 156.54,
