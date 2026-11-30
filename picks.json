@@ -1,25 +1,21 @@
 {
- "generated_at": 1796057529,
+ "generated_at": 1796058442,
  "date": "2026-11-30",
  "model": "claude-opus-5-5 (routine)",
- "run": "update 08:51 PT",
- "summary": "Tape fading: SPY 730.52 (high 733.52), QQQ 655.78 (high 659.40). Since 08:35 AAPL broke 352.60 to a new low (put up to 57), NVDA tagged its 150.49 cancel level then slipped (put cut to 34), AMZN made a new low (call 43), TSLA lost the 406.86 opening low (put 44); GOOGL and MU unchanged. Jobs report Fri Dec 4, FOMC Dec 9. IBKR data REALTIME.",
+ "run": "update 09:06 PT",
+ "summary": "Tape bouncing: SPY 732.19 (high 733.52), QQQ 657.88 (high 659.40). Since 08:51 GOOGL and MU broke to new highs (breakouts raised), AAPL reclaimed 352.60 (put cut to 54), NVDA held above the 150.60 cancel level so the put is flipped to a call (45), TSLA back over its opening low (put 42). No breaking news found. Jobs report Fri Dec 4, FOMC Dec 9. IBKR data REALTIME.",
  "picks": [
   {
    "symbol": "AAPL",
    "name": "Apple",
    "direction": "put",
-   "confidence": 57,
-   "price": 352.31,
+   "confidence": 54,
+   "price": 353.44,
    "breakout": 355.64,
    "breakdown": 350.0,
    "target_up": 357.0,
    "target_down": 346.47,
    "levels_up": [
-    {
-     "price": 352.6,
-     "why": "Nov 23 high (passed)"
-    },
     {
      "price": 353.63,
      "why": "implied move -1.4% today (passed)"
@@ -35,6 +31,10 @@
    ],
    "levels_down": [
     {
+     "price": 352.6,
+     "why": "Nov 23 high (passed)"
+    },
+    {
      "price": 350.0,
      "why": "round number"
     },
@@ -45,29 +45,21 @@
     {
      "price": 346.47,
      "why": "Nov 19 low"
-    },
-    {
-     "price": 345.13,
-     "why": "Nov 25 low"
     }
    ],
-   "reason": "Relative weakness with no specific catalyst: broke the 352.60 Nov 23 high to a new low 352.21 while SPY eases; puts at about 1.6x normal pace and leading calls 1.4 to 1, IV cheap, Dec 4 ATM puts tight, so up to 57. Below 350 targets the 346.47 Nov 19 low; back above 355.64 (Friday low) cancels it."
+   "reason": "Relative weakness with no specific catalyst, but the 352.21 low was bought and AAPL reclaimed the 352.60 Nov 23 high (353.44) as SPY bounced; puts still lead calls 1.3 to 1 at about 1.4x normal pace, IV cheap, trimmed to 54. Below 350 targets 346.47; above 355.64 (Friday low) cancels it."
   },
   {
    "symbol": "GOOGL",
    "name": "Alphabet",
    "direction": "call",
-   "confidence": 53,
-   "price": 290.12,
-   "breakout": 290.86,
+   "confidence": 54,
+   "price": 291.04,
+   "breakout": 292.02,
    "breakdown": 285.14,
-   "target_up": 292.02,
+   "target_up": 295.43,
    "target_down": 281.45,
    "levels_up": [
-    {
-     "price": 290.86,
-     "why": "intraday high"
-    },
     {
      "price": 292.02,
      "why": "Nov 10 high"
@@ -79,12 +71,12 @@
    ],
    "levels_down": [
     {
-     "price": 290.0,
-     "why": "round number (passed)"
+     "price": 290.86,
+     "why": "earlier intraday high (passed)"
     },
     {
-     "price": 289.07,
-     "why": "earlier intraday high (passed)"
+     "price": 290.0,
+     "why": "round number (passed)"
     },
     {
      "price": 285.14,
@@ -95,23 +87,19 @@
      "why": "Nov 20 high"
     }
    ],
-   "reason": "Mega-cap tech leader with no specific catalyst found: made a new high 290.86 and eased to 290.12 with the tape; calls about 3.3x normal pace (3.2x puts), held at 53; move is about 2x the implied move and IV at the 73rd percentile, so below 55. Above 290.86 targets 292.02, below 285.14 targets 281.45."
+   "reason": "Mega-cap tech leader with no specific catalyst found: broke 290.86 to a new high 291.45; calls about 3.1x normal pace and 3x puts, nudged to 54, but the move is about 2x the implied move with IV at the 63rd percentile. Above 292.02 targets 295.43, below 285.14 targets 281.45."
   },
   {
    "symbol": "MU",
    "name": "Micron Technology",
    "direction": "call",
-   "confidence": 52,
-   "price": 690.2,
-   "breakout": 692.76,
+   "confidence": 53,
+   "price": 693.25,
+   "breakout": 700.0,
    "breakdown": 675.0,
-   "target_up": 700.0,
+   "target_up": 707.7,
    "target_down": 669.84,
    "levels_up": [
-    {
-     "price": 692.76,
-     "why": "intraday high"
-    },
     {
      "price": 700.0,
      "why": "round number"
@@ -123,8 +111,8 @@
    ],
    "levels_down": [
     {
-     "price": 684.65,
-     "why": "pre-market high (passed)"
+     "price": 692.76,
+     "why": "earlier intraday high (passed)"
     },
     {
      "price": 680.55,
@@ -139,58 +127,58 @@
      "why": "opening low"
     }
    ],
-   "reason": "Memory/chip rebound on HBM demand: holding 690.20 just under the 692.76 high; calls 1.6x puts at about 1.35x normal options pace; IV at the 95th percentile (13 weeks) keeps it at 52, under 55. Above 692.76 targets 700, below 675 (open) targets 669.84. Earnings Dec 17."
+   "reason": "Memory/chip rebound on HBM demand: broke 692.76 to a new high 694.57; calls 1.6x puts at about 1.4x normal options pace; IV at the 95th percentile (13 weeks) keeps it at 53. Above 700 targets 707.70, below 675 (open) targets 669.84. Earnings Dec 17."
   },
   {
-   "symbol": "TSLA",
-   "name": "Tesla",
-   "direction": "put",
-   "confidence": 44,
-   "price": 406.42,
-   "breakout": 411.8,
-   "breakdown": 404.11,
-   "target_up": 417.0,
-   "target_down": 400.0,
+   "symbol": "NVDA",
+   "name": "Nvidia",
+   "direction": "call",
+   "confidence": 45,
+   "price": 151.07,
+   "breakout": 152.0,
+   "breakdown": 149.3,
+   "target_up": 156.54,
+   "target_down": 146.87,
    "levels_up": [
     {
-     "price": 406.86,
-     "why": "opening low (lost again)"
-    },
-    {
-     "price": 411.8,
-     "why": "pre-market pullback low"
-    },
-    {
-     "price": 414.23,
-     "why": "13-week high"
-    },
-    {
-     "price": 417.0,
+     "price": 151.77,
      "why": "intraday high"
+    },
+    {
+     "price": 152.0,
+     "why": "pre-market high, Friday high"
+    },
+    {
+     "price": 156.54,
+     "why": "implied move +4.0% today"
     }
    ],
    "levels_down": [
     {
-     "price": 405.83,
-     "why": "pre-market low"
+     "price": 150.6,
+     "why": "earlier day high, gap fill 150.49 (passed)"
     },
     {
-     "price": 404.11,
+     "price": 149.3,
+     "why": "Wednesday close"
+    },
+    {
+     "price": 146.87,
      "why": "intraday low"
     },
     {
-     "price": 400.0,
-     "why": "gap fill to Friday close, round"
+     "price": 146.25,
+     "why": "pre-market low"
     }
    ],
-   "reason": "Failed 415 open at the 414.23 13-week high and slipped back under the 406.86 opening low to 406.42; options about 1.8x normal pace with calls leading 1.8 to 1 (IV 84th percentile), nudged to 44. Below 404.11 targets 400; above 411.80 cancels it."
+   "reason": "Flipped from put: held above the 150.49 gap fill and 150.60 (the put's cancel level) to a new high 151.77; calls lead puts 1.8 to 1 but only about 0.7x normal options pace and IV at the 86th percentile, and the closed-door House interview is Dec 1, so 45. Above 152 targets 156.54; below 149.30 cancels it."
   },
   {
    "symbol": "AMZN",
    "name": "Amazon",
    "direction": "call",
-   "confidence": 43,
-   "price": 255.78,
+   "confidence": 44,
+   "price": 256.98,
    "breakout": 259.97,
    "breakdown": 255.28,
    "target_up": 262.48,
@@ -227,47 +215,51 @@
      "why": "gap fill to Friday close"
     }
    ],
-   "reason": "Cyber Monday (online spending forecast about $15.1B, +6%): faded to a new low 255.63, just above the 255.28 Friday high; calls 2.5x puts but only about 1.0x normal options pace, so trimmed to 43. Above 259.97 targets 262.48; losing 255.28 cancels it."
+   "reason": "Cyber Monday (online spending forecast about $15.1B, +6%): held the 255.63 low above the 255.28 Friday high and bounced to 256.98 with the tape; calls 2.6x puts but only about 1.1x normal options pace, 44. Above 259.97 targets 262.48; losing 255.28 cancels it."
   },
   {
-   "symbol": "NVDA",
-   "name": "Nvidia",
+   "symbol": "TSLA",
+   "name": "Tesla",
    "direction": "put",
-   "confidence": 34,
-   "price": 150.32,
-   "breakout": 150.6,
-   "breakdown": 145.39,
-   "target_up": 152.0,
-   "target_down": 141.17,
+   "confidence": 42,
+   "price": 407.76,
+   "breakout": 411.8,
+   "breakdown": 404.11,
+   "target_up": 417.0,
+   "target_down": 400.0,
    "levels_up": [
     {
-     "price": 150.6,
-     "why": "day high, tagged gap fill 150.49"
+     "price": 411.8,
+     "why": "pre-market pullback low"
     },
     {
-     "price": 152.0,
-     "why": "pre-market high, Friday high"
+     "price": 414.23,
+     "why": "13-week high"
     },
     {
-     "price": 156.54,
-     "why": "implied move +4.0% today"
+     "price": 417.0,
+     "why": "intraday high"
     }
    ],
    "levels_down": [
     {
-     "price": 149.3,
-     "why": "Wednesday close (passed)"
+     "price": 406.86,
+     "why": "opening low (reclaimed)"
     },
     {
-     "price": 146.87,
+     "price": 405.83,
+     "why": "pre-market low"
+    },
+    {
+     "price": 404.11,
      "why": "intraday low"
     },
     {
-     "price": 146.25,
-     "why": "pre-market low"
+     "price": 400.0,
+     "why": "gap fill to Friday close, round"
     }
    ],
-   "reason": "Weak into the closed-door House interview Dec 1, but tagged the 150.49 gap fill (high 150.60) before slipping to 150.32; calls lead puts 1.7 to 1 at only about 0.6x normal options pace, so cut to 34. Below 145.39 (Friday low) targets 141.17; a hold above 150.60 ends the put."
+   "reason": "Failed 415 open at the 414.23 13-week high, but bounced off the 404.11 low back over the 406.86 opening low to 407.76; options about 1.7x normal pace with calls leading 1.8 to 1 (IV 86th percentile), trimmed to 42. Below 404.11 targets 400; above 411.80 cancels it."
   }
  ],
  "sources": [
