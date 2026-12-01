@@ -1,16 +1,16 @@
 {
- "generated_at": 1796148434,
+ "generated_at": 1796149263,
  "date": "2026-12-01",
  "model": "claude-opus-5-5 (routine)",
- "run": "update 10:05 PT",
- "summary": "Risk-on tape holding but stalling: SPY 738.61 and QQQ 667.49 just under their 739.62 / 668.58 highs; jobs report Friday, no new breaking news. Changes: GOOGL broke 300.43 to a 301.27 high (52 to 54), AMZN spiked to 261.99 through the Monday high then slipped back to 260.05 (54 to 53), NVDA sagging toward its 156.20 pullback low (50 to 48), AAPL drifting lower (45 to 46). IBKR data REALTIME.",
+ "run": "update 10:20 PT",
+ "summary": "Risk-on tape flat near highs: SPY 738.29 and QQQ 667.55 just under their 739.62 / 668.58 highs; jobs report Friday, no new breaking news. Changes: AMZN slid from 261.99 back under 258.26 (53 to 49), GOOGL tagged the 301.68 implied move and eased (54 to 53, breakout raised to 301.68), AAPL broke under 350 (46 to 47); TSLA, NVDA, MSTR unchanged. IBKR data REALTIME.",
  "picks": [
   {
    "symbol": "TSLA",
    "name": "Tesla",
    "direction": "call",
    "confidence": 55,
-   "price": 422.45,
+   "price": 422.31,
    "breakout": 425.66,
    "breakdown": 417.8,
    "target_up": 428.74,
@@ -47,22 +47,22 @@
      "why": "gap fill to Monday close"
     }
    ],
-   "reason": "Faded to 422.45, under the 423.75 morning high but still above 422; calls 2.3x puts, options about 1.1x normal pace, so down 1 to 55. Above the 425.66 day high targets 428.74; back below 417.80 cancels it."
+   "reason": "Holding 422.31, under the 423.75 morning high and above 422; calls 2.3x puts, options about 1.1x normal pace, unchanged at 55. Above the 425.66 day high targets 428.74; back below 417.80 cancels it."
   },
   {
    "symbol": "GOOGL",
    "name": "Alphabet",
    "direction": "call",
-   "confidence": 54,
-   "price": 301.23,
-   "breakout": 301.27,
+   "confidence": 53,
+   "price": 300.64,
+   "breakout": 301.68,
    "breakdown": 298.0,
    "target_up": 302.56,
    "target_down": 296.0,
    "levels_up": [
     {
      "price": 301.68,
-     "why": "implied move +2.2% today"
+     "why": "day high, implied move +2.2% today"
     },
     {
      "price": 302.56,
@@ -91,19 +91,27 @@
      "why": "Monday high"
     }
    ],
-   "reason": "Broke the 300.43 high and printed 301.27, holding 301.23; calls 3x puts, options about 0.9x pace, RVOL about 1.3x, so up 2 to 54. Above 301.27 targets the 302.56 Nov 12 high; back below 298 cancels it."
+   "reason": "Tagged the 301.68 implied-move level and eased to 300.64, still above the 300.43 old high; calls 3x puts, options about 0.95x pace, so down 1 to 53. Above 301.68 targets the 302.56 Nov 12 high; back below 298 cancels it."
   },
   {
    "symbol": "AMZN",
    "name": "Amazon",
    "direction": "call",
-   "confidence": 53,
-   "price": 260.05,
+   "confidence": 49,
+   "price": 258.24,
    "breakout": 261.99,
-   "breakdown": 258.26,
+   "breakdown": 256.8,
    "target_up": 264.31,
    "target_down": 255.0,
    "levels_up": [
+    {
+     "price": 258.26,
+     "why": "earlier day high (passed back below)"
+    },
+    {
+     "price": 258.74,
+     "why": "Monday close"
+    },
     {
      "price": 261.19,
      "why": "Monday high"
@@ -111,42 +119,30 @@
     {
      "price": 261.99,
      "why": "day high"
-    },
-    {
-     "price": 262.48,
-     "why": "Nov 23 high"
-    },
-    {
-     "price": 264.31,
-     "why": "implied move +2.2% today"
     }
    ],
    "levels_down": [
     {
-     "price": 258.74,
-     "why": "gap fill to Monday close (passed)"
-    },
-    {
-     "price": 258.26,
-     "why": "earlier day high (passed)"
-    },
-    {
      "price": 256.8,
-     "why": "post-news pre-market high (passed)"
+     "why": "post-news pre-market high"
     },
     {
      "price": 255.0,
      "why": "round number, 255 strike"
+    },
+    {
+     "price": 251.11,
+     "why": "day low"
     }
    ],
-   "reason": "Spiked to 261.99 through the 261.19 Monday high, then slipped back to 260.05; calls 2.7x puts, options about 1.1x pace, RVOL about 1.6x, so down 1 to 53 on the failed push. Above 261.99 targets the 264.31 implied move; below 258.26 cancels it."
+   "reason": "Failed push at 261.99 and slid to 258.24, back under the 258.26 earlier high and Monday's 258.74 close; calls 2.7x puts but options only about 1.1x pace, so down 4 to 49. Back above 261.99 targets 264.31; below 256.80 opens 255."
   },
   {
    "symbol": "NVDA",
    "name": "Nvidia",
    "direction": "call",
    "confidence": 48,
-   "price": 156.63,
+   "price": 156.54,
    "breakout": 160.75,
    "breakdown": 155.83,
    "target_up": 163.92,
@@ -187,22 +183,26 @@
      "why": "gap fill to Monday close"
     }
    ],
-   "reason": "Government-stake report faded under the 160 call wall (high 159.98); now 156.63, slipping toward the 156.20 pullback low and 155.83 opening low. Calls 2x puts but options only about 0.5x pace and IV at the 94th percentile, so down 2 to 48. Above 160.75 targets 163.92; below 155.83 cancels it."
+   "reason": "Stake-report pop faded under the 160 call wall (high 159.98); 156.54, holding just above the 156.20 pullback low and 155.83 opening low. Options only about 0.5x pace and IV at the 94th percentile, unchanged at 48. Above 160.75 targets 163.92; below 155.83 cancels it."
   },
   {
    "symbol": "AAPL",
    "name": "Apple",
    "direction": "put",
-   "confidence": 46,
-   "price": 350.09,
+   "confidence": 47,
+   "price": 349.74,
    "breakout": 354.0,
    "breakdown": 348.45,
    "target_up": 356.75,
    "target_down": 346.47,
    "levels_up": [
     {
+     "price": 350.0,
+     "why": "round number (passed)"
+    },
+    {
      "price": 351.64,
-     "why": "pre-market low (passed)"
+     "why": "pre-market low"
     },
     {
      "price": 354.0,
@@ -211,17 +211,9 @@
     {
      "price": 355.64,
      "why": "Friday low"
-    },
-    {
-     "price": 359.44,
-     "why": "Monday high"
     }
    ],
    "levels_down": [
-    {
-     "price": 350.0,
-     "why": "round number"
-    },
     {
      "price": 348.45,
      "why": "opening low"
@@ -235,14 +227,14 @@
      "why": "Nov 25 low"
     }
    ],
-   "reason": "Still weak under Monday's 352.11 low, drifting to 350.09 near the 350 round number (range 348.45-351.72) while SPY sits near highs; calls and puts near even, options about 0.65x pace, so up 1 to 46. Below 348.45 targets 346.47; above 354 cancels it."
+   "reason": "Slipped under the 350 round number to 349.74 while SPY sits near highs, relative weakness intact; options about 0.65x pace, puts and calls near even, so up 1 to 47. Below 348.45 targets 346.47; above 354 cancels it."
   },
   {
    "symbol": "MSTR",
    "name": "Strategy",
    "direction": "call",
    "confidence": 41,
-   "price": 85.15,
+   "price": 85.4,
    "breakout": 87.41,
    "breakdown": 82.18,
    "target_up": 90.29,
@@ -279,7 +271,7 @@
      "why": "gap fill to Monday close"
     }
    ],
-   "reason": "Flat at 85.15, under the 87.41 day high and above the 84.20 low; options about 0.65x normal pace and IV still high, so it stays 41. Above 87.41 targets 90.29; below 82.18 fills the gap to 79.55."
+   "reason": "Flat at 85.40 inside the 84.20-87.41 range; options about 0.6x normal pace and IV still high, so it stays 41. Above 87.41 targets 90.29; below 82.18 fills the gap to 79.55."
   }
  ],
  "sources": [
