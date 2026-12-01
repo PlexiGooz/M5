@@ -1,18 +1,18 @@
 {
- "generated_at": 1796135788,
+ "generated_at": 1796136732,
  "date": "2026-12-01",
  "model": "claude-opus-5-5 (routine)",
- "run": "update 06:35 PT",
- "summary": "Flat open: SPY 735.07 (+0.3% vs 732.92), QQQ 660.66 (+0.4%); ISM manufacturing at 10:00 ET, jobs report Fri. Changes: TSLA broke its 417.80 pre-market high (calls 2.2x puts), AMZN and AAPL undercut their breakdowns then bounced, NVDA faded to 157.36. IBKR data REALTIME.",
+ "run": "update 06:51 PT",
+ "summary": "Mild risk-on: SPY 737.19 (+0.6%), QQQ 664.25 (+0.9%), with ISM manufacturing at 10:00 ET and the jobs report Friday. Changes: GOOGL and AMZN broke their put cancel levels and flipped to calls (50, 48); NVDA's breakdown moved to the 155.83 opening low; the others are unchanged. IBKR data REALTIME.",
  "picks": [
   {
    "symbol": "NVDA",
    "name": "Nvidia",
    "direction": "call",
    "confidence": 55,
-   "price": 157.36,
+   "price": 157.93,
    "breakout": 160.75,
-   "breakdown": 156.2,
+   "breakdown": 155.83,
    "target_up": 163.92,
    "target_down": 153.47,
    "levels_up": [
@@ -39,26 +39,26 @@
      "why": "pre-market pullback low"
     },
     {
+     "price": 155.83,
+     "why": "opening low"
+    },
+    {
      "price": 153.47,
      "why": "Monday high"
     },
     {
      "price": 152.55,
      "why": "gap fill to Monday close"
-    },
-    {
-     "price": 150.0,
-     "why": "150 put wall, round number"
     }
    ],
-   "reason": "Fresh catalyst: report that a US government stake should be taken seriously; calls 2.7x puts in the opening minutes (3.6% of a normal day's options already). Faded from 160.75 pre-market to 157.36, IV at the 94th percentile and Huang testifying today, so 55; below 156.20 cancels it."
+   "reason": "Fresh catalyst: report that a US government stake should be taken seriously; calls 2.3x puts. Dipped to 155.83 and recovered to 157.93, but IV at the 94th percentile, Huang testifying and ISM at 10:00 ET, so held at 55; below 155.83 cancels it."
   },
   {
    "symbol": "TSLA",
    "name": "Tesla",
    "direction": "call",
    "confidence": 53,
-   "price": 418.69,
+   "price": 418.5,
    "breakout": 420.0,
    "breakdown": 413.13,
    "target_up": 428.74,
@@ -95,26 +95,66 @@
      "why": "Monday low"
     }
    ],
-   "reason": "Broke the 417.80 pre-market high and the 417 13-week high, at the day high 418.70; calls 2.2x puts, options volume already 4.6% of a normal day. No specific catalyst and IV at the 77th percentile (13 weeks); above 420 targets 428.74, below 413.13 cancels it."
+   "reason": "Holding above the 417.80 pre-market high (day high 419.93) with calls 2.9x puts and options running about 2.7x normal pace. No specific catalyst, IV 77th percentile (13 weeks), ISM at 10:00 ET; above 420 targets 428.74, below 413.13 cancels it."
+  },
+  {
+   "symbol": "GOOGL",
+   "name": "Alphabet",
+   "direction": "call",
+   "confidence": 50,
+   "price": 298.33,
+   "breakout": 300.0,
+   "breakdown": 296.0,
+   "target_up": 302.56,
+   "target_down": 293.8,
+   "levels_up": [
+    {
+     "price": 300.0,
+     "why": "round number"
+    },
+    {
+     "price": 300.92,
+     "why": "implied move +2.3% today"
+    },
+    {
+     "price": 302.56,
+     "why": "Nov 12 high"
+    }
+   ],
+   "levels_down": [
+    {
+     "price": 298.0,
+     "why": "pre-market high (passed)"
+    },
+    {
+     "price": 296.0,
+     "why": "Monday high (passed)"
+    },
+    {
+     "price": 293.8,
+     "why": "pre-market low"
+    },
+    {
+     "price": 290.0,
+     "why": "round number"
+    }
+   ],
+   "reason": "Flipped to call: the put failed. It broke Monday's 296 high and the 298 pre-market high (day high 298.41), with calls 3.8x puts and options about 2x normal pace. No new news and ISM is at 10:00 ET, so 50; above 300 targets 302.56, below 296 cancels it."
   },
   {
    "symbol": "AMZN",
    "name": "Amazon",
-   "direction": "put",
-   "confidence": 52,
-   "price": 254.5,
-   "breakout": 256.75,
-   "breakdown": 251.11,
+   "direction": "call",
+   "confidence": 48,
+   "price": 256.66,
+   "breakout": 256.8,
+   "breakdown": 255.0,
    "target_up": 258.74,
-   "target_down": 247.88,
+   "target_down": 251.11,
    "levels_up": [
     {
-     "price": 255.0,
-     "why": "round number, 255 strike"
-    },
-    {
-     "price": 256.75,
-     "why": "post-news pre-market high"
+     "price": 256.8,
+     "why": "day high, post-news pre-market high"
     },
     {
      "price": 258.74,
@@ -127,6 +167,10 @@
    ],
    "levels_down": [
     {
+     "price": 255.0,
+     "why": "round number, 255 strike (passed)"
+    },
+    {
      "price": 253.03,
      "why": "pre-market low"
     },
@@ -137,20 +181,16 @@
     {
      "price": 250.53,
      "why": "Nov 24 low"
-    },
-    {
-     "price": 247.88,
-     "why": "implied move -2.2% today"
     }
    ],
-   "reason": "$13B convertible offering still weighs, but it undercut 252.29 to 251.11 at the open and bounced to 254.50 with calls 1.9x puts; failed breakdown cuts it to 52. Below 251.11 targets 247.88; above 256.75 cancels it."
+   "reason": "Flipped to call: the put failed. The 251.11 breakdown was bought back to 256.66, tagging the 256.75 cancel level, with calls 1.8x puts. The $13B convertible overhang caps it at 48; above 256.80 targets the 258.74 gap fill, below 255 cancels it."
   },
   {
    "symbol": "MSTR",
    "name": "Strategy",
    "direction": "call",
    "confidence": 46,
-   "price": 85.63,
+   "price": 86.49,
    "breakout": 87.76,
    "breakdown": 82.18,
    "target_up": 90.29,
@@ -187,14 +227,14 @@
      "why": "Monday low"
     }
    ],
-   "reason": "Crypto rebound (MSTR +7%, COIN +7% pre-market) after a long downtrend; gap 1.2x the implied move and already fading from 87.76, IV at the 95th percentile, so 46. Above 87.76 targets 90.29; below 82.18 fills the gap to 79.55."
+   "reason": "Crypto rebound (MSTR +7% pre-market). It undercut 84.62 to 84.20 and recovered to 86.49, but the gap is 1.2x the implied move and IV is at the 91st percentile, so 46. Above 87.76 targets 90.29; below 82.18 fills the gap to 79.55."
   },
   {
    "symbol": "AAPL",
    "name": "Apple",
    "direction": "put",
    "confidence": 45,
-   "price": 351.12,
+   "price": 350.82,
    "breakout": 354.0,
    "breakdown": 348.45,
    "target_up": 356.75,
@@ -235,55 +275,7 @@
      "why": "Nov 25 low"
     }
    ],
-   "reason": "Relative weakness under Monday's 352.11 low, but the dip through 350 to 348.45 was bought back to 351.12; light, balanced flow and cheap options (IV 6th-12th percentile). Below 348.45 targets 346.47; above 354 cancels it."
-  },
-  {
-   "symbol": "GOOGL",
-   "name": "Alphabet",
-   "direction": "put",
-   "confidence": 43,
-   "price": 295.87,
-   "breakout": 298.0,
-   "breakdown": 290.0,
-   "target_up": 302.56,
-   "target_down": 285.14,
-   "levels_up": [
-    {
-     "price": 296.0,
-     "why": "Monday high"
-    },
-    {
-     "price": 298.0,
-     "why": "pre-market high"
-    },
-    {
-     "price": 300.92,
-     "why": "implied move +2.3% today"
-    },
-    {
-     "price": 302.56,
-     "why": "Nov 12 high"
-    }
-   ],
-   "levels_down": [
-    {
-     "price": 293.8,
-     "why": "pre-market low"
-    },
-    {
-     "price": 290.0,
-     "why": "round number"
-    },
-    {
-     "price": 285.14,
-     "why": "Nov 23 high"
-    },
-    {
-     "price": 282.1,
-     "why": "Nov 23 close"
-    }
-   ],
-   "reason": "Digesting Monday's +7.3% spike with no new news, but held 294.55 and is testing Monday's 296 high with calls 2.8x puts, so 43. Below 290 targets 285.14; above 298 cancels it."
+   "reason": "Relative weakness under Monday's 352.11 low, pinned near 350 (348.45 to 351.72); calls and puts are dead even (55k each) and options are cheap (IV 2nd percentile). Below 348.45 targets 346.47; above 354 cancels it."
   }
  ],
  "sources": [
