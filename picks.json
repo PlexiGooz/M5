@@ -1,23 +1,23 @@
 {
- "generated_at": 1796143895,
+ "generated_at": 1796144823,
  "date": "2026-12-01",
  "model": "claude-opus-5-5 (routine)",
- "run": "update 08:50 PT",
- "summary": "Risk-on holding: SPY 739.04 and QQQ 667.93 pressing their 739.62/668.15 day highs; jobs report Friday. Changes: GOOGL cleared the 298 pre-market high to 298.98 (49 to 50), TSLA firmed to 424.39 under its 425.56 high, others little changed. IBKR data REALTIME.",
+ "run": "update 09:06 PT",
+ "summary": "Risk-on holding: QQQ tagged a new 668.47 high and SPY 739.62 before both eased slightly (738.20 / 666.64); jobs report Friday. Changes: TSLA set a new 425.66 high (breakout moved up), others drifted a little lower within their ranges; confidence unchanged. IBKR data REALTIME.",
  "picks": [
   {
    "symbol": "TSLA",
    "name": "Tesla",
    "direction": "call",
    "confidence": 56,
-   "price": 424.39,
-   "breakout": 425.56,
+   "price": 424.66,
+   "breakout": 425.66,
    "breakdown": 417.8,
    "target_up": 428.74,
    "target_down": 413.73,
    "levels_up": [
     {
-     "price": 425.56,
+     "price": 425.66,
      "why": "day high"
     },
     {
@@ -47,14 +47,14 @@
      "why": "gap fill to Monday close"
     }
    ],
-   "reason": "Holding 424.39 just under the 425.56 day high after breaking 423.75; calls 2.6x puts, options about 1.4x normal pace, so it stays 56. Above 425.56 targets 428.74; back below 417.80 cancels it."
+   "reason": "Tagged a new 425.66 high and is holding 424.66 just under it; calls 2.5x puts, options about 1.4x normal pace, so it stays 56. Above 425.66 targets 428.74; back below 417.80 cancels it."
   },
   {
    "symbol": "NVDA",
    "name": "Nvidia",
    "direction": "call",
    "confidence": 50,
-   "price": 157.62,
+   "price": 156.9,
    "breakout": 160.75,
    "breakdown": 155.83,
    "target_up": 163.92,
@@ -95,14 +95,14 @@
      "why": "gap fill to Monday close"
     }
    ],
-   "reason": "Report of a possible US government stake, but capped under the 160 call wall (high 159.98) and flat near 157.6; options only about 0.6x normal pace and IV at the 94th percentile, so it stays 50. Above 160.75 targets 163.92; below 155.83 cancels it."
+   "reason": "Report of a possible US government stake, but rejected under the 160 call wall (high 159.98) and easing to 156.90, about a dollar over the 155.83 opening low; options only about 0.6x normal pace and IV at the 94th percentile, so it stays 50. Above 160.75 targets 163.92; below 155.83 cancels it."
   },
   {
    "symbol": "GOOGL",
    "name": "Alphabet",
    "direction": "call",
    "confidence": 50,
-   "price": 298.98,
+   "price": 298.88,
    "breakout": 300.0,
    "breakdown": 296.0,
    "target_up": 302.56,
@@ -139,14 +139,14 @@
      "why": "pre-market low"
     }
    ],
-   "reason": "Cleared the 298 pre-market high to 298.98 as QQQ presses its day high; calls 3.4x puts, options about 1.1x pace, no new news, so 49 to 50. Above 300 targets 302.56; below 296 cancels it."
+   "reason": "Holding 298.88 above the 298 pre-market high with the 299.80 day high just above; calls 3.4x puts, options about 1.0x pace, no new news, so it stays 50. Above 300 targets 302.56; below 296 cancels it."
   },
   {
    "symbol": "AMZN",
    "name": "Amazon",
    "direction": "call",
    "confidence": 49,
-   "price": 256.47,
+   "price": 255.77,
    "breakout": 258.26,
    "breakdown": 255.0,
    "target_up": 258.74,
@@ -179,14 +179,14 @@
      "why": "pre-market low"
     }
    ],
-   "reason": "Holding near the 256.80 post-news high after failing at 258.26; calls 2.1x puts, options about 1.0x pace, 13B convertible overhang, so it stays 49. Above 258.26 targets the 258.74 gap fill; below 255 cancels it."
+   "reason": "Slipped to 255.77, under the 256.80 post-news high but above 255; calls 2.1x puts, options about 1.0x pace, 13B convertible overhang, so it stays 49. Above 258.26 targets the 258.74 gap fill; below 255 cancels it."
   },
   {
    "symbol": "AAPL",
    "name": "Apple",
    "direction": "put",
    "confidence": 45,
-   "price": 351.04,
+   "price": 350.77,
    "breakout": 354.0,
    "breakdown": 348.45,
    "target_up": 356.75,
@@ -227,14 +227,14 @@
      "why": "Nov 25 low"
     }
    ],
-   "reason": "Still weak under Monday's 352.11 low and pinned near 350-351 (348.45 to 351.72) while SPY holds near highs; calls and puts near even, options about 0.8x pace and cheap (IV low percentile), so it stays 45. Below 348.45 targets 346.47; above 354 cancels it."
+   "reason": "Still weak under Monday's 352.11 low and pinned at 350.77 (range 348.45-351.72) while SPY holds near highs; calls and puts near even, options about 0.75x pace and cheap, so it stays 45. Below 348.45 targets 346.47; above 354 cancels it."
   },
   {
    "symbol": "MSTR",
    "name": "Strategy",
    "direction": "call",
    "confidence": 41,
-   "price": 86.27,
+   "price": 85.96,
    "breakout": 87.41,
    "breakdown": 82.18,
    "target_up": 90.29,
@@ -271,7 +271,7 @@
      "why": "gap fill to Monday close"
     }
    ],
-   "reason": "Drifting up to 86.27 but still under the 87.41 day high; options about 0.8x normal pace and IV near the 86th-88th percentile, so it stays 41. Above 87.41 targets 90.29; below 82.18 fills the gap to 79.55."
+   "reason": "Eased to 85.96, still under the 87.41 day high; options about 0.75x normal pace and IV near the 86th-88th percentile, so it stays 41. Above 87.41 targets 90.29; below 82.18 fills the gap to 79.55."
   }
  ],
  "sources": [
