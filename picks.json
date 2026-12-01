@@ -1,16 +1,16 @@
 {
- "generated_at": 1796139391,
+ "generated_at": 1796140272,
  "date": "2026-12-01",
  "model": "claude-opus-5-5 (routine)",
- "run": "update 07:35 PT",
- "summary": "Risk-on firmed: SPY 736.69 (up from 734.79 at the last update, day high 738.61), QQQ 663.93 near its 666.66 high; jobs report Friday. Changes: TSLA slipped back under 421.07 after a 422.00 high (54 to 52); AMZN held 255 and bounced (47 to 48); MSTR pressing its 87.41 high (42 to 44). IBKR data REALTIME.",
+ "run": "update 07:50 PT",
+ "summary": "Risk-on holding: SPY 737.69 (up from 736.69, day high 738.61), QQQ 665.28 near its 666.66 high; jobs report Friday. Changes: AMZN pushed through its 257.64 morning high toward 258.24 (48 to 50); MSTR rejected at 87.41 and slipped to 85.95 (44 to 42); others little changed. IBKR data REALTIME.",
  "picks": [
   {
    "symbol": "TSLA",
    "name": "Tesla",
    "direction": "call",
    "confidence": 52,
-   "price": 419.38,
+   "price": 419.23,
    "breakout": 422.0,
    "breakdown": 413.13,
    "target_up": 428.74,
@@ -54,7 +54,7 @@
    "name": "Nvidia",
    "direction": "call",
    "confidence": 52,
-   "price": 157.8,
+   "price": 158.3,
    "breakout": 160.75,
    "breakdown": 155.83,
    "target_up": 163.92,
@@ -95,14 +95,14 @@
      "why": "gap fill to Monday close"
     }
    ],
-   "reason": "Fresh catalyst: report that a US government stake should be taken seriously; calls 2.1x puts. Bounced to 157.80 but still under the 160 call wall, options under normal pace (about 0.9x) and IV at the 94th percentile, so 52. Above 160.75 targets 163.92; below 155.83 cancels it."
+   "reason": "Fresh catalyst: report that a US government stake should be taken seriously; calls 2.1x puts. Day high 159.98 stalled just under the 160 call wall, options under normal pace (about 0.8x) and IV at the 94th percentile, so 52. Above 160.75 targets 163.92; below 155.83 cancels it."
   },
   {
    "symbol": "GOOGL",
    "name": "Alphabet",
    "direction": "call",
    "confidence": 50,
-   "price": 297.4,
+   "price": 297.35,
    "breakout": 300.0,
    "breakdown": 296.0,
    "target_up": 302.56,
@@ -149,17 +149,13 @@
    "symbol": "AMZN",
    "name": "Amazon",
    "direction": "call",
-   "confidence": 48,
-   "price": 256.41,
+   "confidence": 50,
+   "price": 257.54,
    "breakout": 258.24,
    "breakdown": 255.0,
    "target_up": 258.74,
    "target_down": 251.11,
    "levels_up": [
-    {
-     "price": 257.64,
-     "why": "morning high"
-    },
     {
      "price": 258.24,
      "why": "day high"
@@ -174,6 +170,10 @@
     }
    ],
    "levels_down": [
+    {
+     "price": 257.64,
+     "why": "morning high (passed)"
+    },
     {
      "price": 256.8,
      "why": "post-news pre-market high (passed)"
@@ -191,14 +191,14 @@
      "why": "opening low"
     }
    ],
-   "reason": "Held the 255 breakdown and bounced to 256.41 as QQQ firmed; calls 2x puts, options about 1.5x pace. The $13B convertible overhang keeps it at 48 (from 47); above 258.24 targets 258.74, below 255 cancels it."
+   "reason": "Bounce from the 255 hold extended to 257.54 through the 257.64 morning high, pressing the 258.24 day high as QQQ firms; calls 2.1x puts, options about 1.35x pace, so 48 to 50. The $13B convertible overhang caps it; above 258.24 targets 258.74 gap fill, below 255 cancels it."
   },
   {
    "symbol": "AAPL",
    "name": "Apple",
    "direction": "put",
    "confidence": 45,
-   "price": 350.79,
+   "price": 351.12,
    "breakout": 354.0,
    "breakdown": 348.45,
    "target_up": 356.75,
@@ -245,8 +245,8 @@
    "symbol": "MSTR",
    "name": "Strategy",
    "direction": "call",
-   "confidence": 44,
-   "price": 86.98,
+   "confidence": 42,
+   "price": 85.95,
    "breakout": 87.41,
    "breakdown": 82.18,
    "target_up": 90.29,
@@ -268,7 +268,7 @@
    "levels_down": [
     {
      "price": 84.62,
-     "why": "pre-market low (reclaimed)"
+     "why": "pre-market low"
     },
     {
      "price": 84.2,
@@ -283,7 +283,7 @@
      "why": "gap fill to Monday close"
     }
    ],
-   "reason": "Crypto rebound recovered from 84.20 to 86.98, pressing the 87.41 day high, so 42 to 44; options only about 1.1x normal pace and IV at the 86th percentile keep it low. Above 87.41 targets 90.29; below 82.18 fills the gap to 79.55."
+   "reason": "Rejected at the 87.41 day high and slipped to 85.95, so 44 to 42; options only about 1.1x normal pace and IV at the 86th percentile keep it low. Above 87.41 targets 90.29; below 82.18 fills the gap to 79.55."
   }
  ],
  "sources": [
