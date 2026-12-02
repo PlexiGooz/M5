@@ -1,9 +1,9 @@
 {
- "generated_at": 1796231226,
+ "generated_at": 1796232064,
  "date": "2026-12-02",
  "model": "claude-opus-5-5 (routine)",
- "run": "update 09:06 PT",
- "summary": "Tape flat in midday chop: QQQ 666.03 (range 662.01-669.61), SPY 739.07 (low 736.75) on light options volume (~0.4x); 10-year above 5% and Brent near 95 remain the backdrop. Since 08:50 only MRVL moved: it poked 5 cents over its 151.19 cancel level, so its put was trimmed 3 points and its breakout moved to the 153.67 gap fill; no new market news found, no pick at 55+. IBKR data REALTIME.",
+ "run": "update 09:20 PT",
+ "summary": "Tape still flat midday: QQQ 666.03 (range 662.01-669.61), SPY 738.84 (range 736.75-741.32) on light options volume (~0.45x); 10-year above 5% and Brent near 95 remain the backdrop. Since 09:06 MRVL pushed to 152.41 (put trimmed 4 to 35, cancel at 153.67), AVGO bounced toward its 341.86 cancel (trimmed 2), TSLA slipped to its 422 cancel (trimmed 1), AMZN faded toward its low (+1); no new market news, no pick at 55+. IBKR data REALTIME.",
  "picks": [
   {
    "symbol": "QQQ",
@@ -51,14 +51,14 @@
      "why": "Tuesday low"
     }
    ],
-   "reason": "Rejection at 669.61 made a 662.01 low, but it has drifted back to 666.6 with calls and puts even on light options volume (0.40x), so the put is trimmed 2 points. Under 662.01 targets 659.50; above 670.01 cancels it."
+   "reason": "Still pinned mid-range at 666 after the 669.61 rejection and 662.01 low, calls and puts even on light options volume (0.44x), so unchanged. Under 662.01 targets 659.50; above 670.01 cancels it."
   },
   {
    "symbol": "NVDA",
    "name": "Nvidia",
    "direction": "put",
    "confidence": 41,
-   "price": 151.64,
+   "price": 151.43,
    "breakout": 153.27,
    "breakdown": 149.22,
    "target_up": 155.43,
@@ -95,14 +95,14 @@
      "why": "Monday low"
     }
    ],
-   "reason": "The failed break of 150 (low 149.22) keeps getting bought, now 151.9 with calls 1.8x puts and IV at the 94th percentile, so the put is trimmed 1 point. A new low under 149.22 targets 146.92; over 153.27 cancels it."
+   "reason": "Holding 151.4 above the 149.22 failed-break low, calls 1.75x puts on light options volume (0.37x) and IV at the 94th percentile, so unchanged. A new low under 149.22 targets 146.92; over 153.27 cancels it."
   },
   {
    "symbol": "TSLA",
    "name": "Tesla",
    "direction": "call",
-   "confidence": 40,
-   "price": 422.85,
+   "confidence": 39,
+   "price": 422.24,
    "breakout": 424.59,
    "breakdown": 422.0,
    "target_up": 425.66,
@@ -143,54 +143,14 @@
      "why": "Monday close"
     }
    ],
-   "reason": "Held the 422 cancel level and is back at 423.3 under the 424.59 high; calls 1.5x puts on 0.52x options volume, so up 1 point. Over 424.59 targets 425.66; under 422 cancels it."
-  },
-  {
-   "symbol": "MRVL",
-   "name": "Marvell Technology",
-   "direction": "put",
-   "confidence": 39,
-   "price": 151.24,
-   "breakout": 153.67,
-   "breakdown": 148.23,
-   "target_up": 154.88,
-   "target_down": 144.61,
-   "levels_up": [
-    {
-     "price": 153.67,
-     "why": "gap fill to Tuesday close"
-    },
-    {
-     "price": 154.88,
-     "why": "day high, rejection"
-    }
-   ],
-   "levels_down": [
-    {
-     "price": 151.19,
-     "why": "opening high (passed)"
-    },
-    {
-     "price": 148.9,
-     "why": "VWAP"
-    },
-    {
-     "price": 148.23,
-     "why": "Monday high"
-    },
-    {
-     "price": 144.61,
-     "why": "open"
-    }
-   ],
-   "reason": "The failed beat-and-raise reversal has edged over 151.19 to 151.24 with calls 1.7x puts on normal options volume (1.1x), so the put is trimmed 3 more points and is close to failing. Back under 151.19 and 148.23 targets the 144.61 open; over 153.67 cancels it."
+   "reason": "Slipped back to 422.2, right on the 422 cancel level and under the 424.59 high; calls 1.4x puts on 0.57x options volume, so trimmed 1 point. Over 424.59 targets 425.66; under 422 cancels it."
   },
   {
    "symbol": "AMZN",
    "name": "Amazon",
    "direction": "put",
-   "confidence": 37,
-   "price": 262.58,
+   "confidence": 38,
+   "price": 261.93,
    "breakout": 262.96,
    "breakdown": 261.41,
    "target_up": 267.0,
@@ -227,14 +187,54 @@
      "why": "implied move -2.1% today"
     }
    ],
-   "reason": "The new 261.41 low was bought straight back to 262.7, just under the 262.96 cancel level, and calls are 3.2x puts on 0.69x options volume, so the put gives back 3 points. Under 261.41 targets 260.94; over 262.96 cancels it."
+   "reason": "Faded from 262.7 back toward the 261.41 day low, below the 262.96 cancel level, though calls are still 3.1x puts on 0.75x options volume, so up 1 point. Under 261.41 targets 260.94; over 262.96 cancels it."
+  },
+  {
+   "symbol": "MRVL",
+   "name": "Marvell Technology",
+   "direction": "put",
+   "confidence": 35,
+   "price": 152.41,
+   "breakout": 153.67,
+   "breakdown": 148.23,
+   "target_up": 154.88,
+   "target_down": 144.61,
+   "levels_up": [
+    {
+     "price": 153.67,
+     "why": "gap fill to Tuesday close"
+    },
+    {
+     "price": 154.88,
+     "why": "day high, rejection"
+    }
+   ],
+   "levels_down": [
+    {
+     "price": 151.19,
+     "why": "opening high (passed)"
+    },
+    {
+     "price": 148.9,
+     "why": "VWAP"
+    },
+    {
+     "price": 148.23,
+     "why": "Monday high"
+    },
+    {
+     "price": 144.61,
+     "why": "open"
+    }
+   ],
+   "reason": "The failed beat-and-raise reversal keeps grinding higher to 152.4, now 1.2 over the 151.19 opening high, with calls 1.7x puts on 1.2x normal options volume, so the put is trimmed 4 more points and is near failing. Back under 151.19 and 148.23 targets the 144.61 open; over 153.67 cancels it."
   },
   {
    "symbol": "AVGO",
    "name": "Broadcom",
    "direction": "put",
-   "confidence": 36,
-   "price": 339.27,
+   "confidence": 34,
+   "price": 340.6,
    "breakout": 341.86,
    "breakdown": 334.93,
    "target_up": 346.06,
@@ -275,7 +275,7 @@
      "why": "implied move -3.4% today"
     }
    ],
-   "reason": "Bounced off the 334.93 low to 339.7 with the Nasdaq, puts and calls even on very light options volume (0.27x), so the put is trimmed 2 points. Under 334.93 targets 330; above 341.86 cancels it."
+   "reason": "Bounced further to 340.6, just under the 341.7 day high and 341.86 cancel level, on very light options volume (0.30x, puts and calls even), so the put is trimmed 2 points. Under 334.93 targets 330; above 341.86 cancels it."
   }
  ],
  "sources": [
