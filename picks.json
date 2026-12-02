@@ -1,16 +1,16 @@
 {
- "generated_at": 1796233892,
+ "generated_at": 1796234827,
  "date": "2026-12-02",
  "model": "claude-opus-5-5 (routine)",
- "run": "update 09:51 PT",
- "summary": "Tape still grinding up: SPY 740.70 just under its 741.32 high, QQQ 668.39 (range 662.01-669.61) on light options volume (~0.5x); 10-year above 5% and Brent near 95 remain the backdrop. Since 09:35 AVGO made a new 343.09 high and MRVL/TSLA pushed toward their highs, so the calls gained 1 point and the puts lost 1; no pick at 55+. IBKR data REALTIME.",
+ "run": "update 10:06 PT",
+ "summary": "Tape steady near highs: SPY 740.58 (high 741.32), QQQ 668.32 under its 669.61 high, options volume light (~0.5x); 10-year above 5% and Brent near 95 remain the backdrop. Since 09:51 TSLA broke its 424.59 high (+2), AMZN slipped back toward its low (+1 for the put), NVDA reclaimed its Monday close (-1 for the put); no pick at 55+. IBKR data REALTIME.",
  "picks": [
   {
    "symbol": "QQQ",
    "name": "Invesco QQQ Trust",
    "direction": "put",
    "confidence": 46,
-   "price": 668.39,
+   "price": 668.32,
    "breakout": 670.01,
    "breakdown": 662.01,
    "target_up": 671.01,
@@ -51,14 +51,14 @@
      "why": "Tuesday low"
     }
    ],
-   "reason": "Edged up to 668.39 toward the 669.61 rejection high with SPY near its day high, calls and puts even on light options volume (0.50x), so trimmed 1 point. Under 662.01 targets 659.50; above 670.01 cancels it."
+   "reason": "Flat at 668.32 under the 669.61 rejection high, calls and puts even on light options volume (0.54x), so unchanged. Under 662.01 targets 659.50; above 670.01 cancels it."
   },
   {
    "symbol": "MRVL",
    "name": "Marvell Technology",
    "direction": "call",
    "confidence": 45,
-   "price": 154.36,
+   "price": 154.24,
    "breakout": 154.88,
    "breakdown": 151.19,
    "target_up": 157.68,
@@ -99,30 +99,26 @@
      "why": "Monday high"
     }
    ],
-   "reason": "Post-earnings dip fully reversed from 144 to 154.4, holding above the 153.67 gap fill and pressing the 154.88 high, call volume 1.6x its average and calls 1.6x puts, so up 1 point. Over 154.88 targets 157.68; back under 151.19 cancels it."
+   "reason": "Post-earnings reversal from 144 holding at 154.2 above the 153.67 gap fill, just under the 154.88 high; options volume 1.4x average with calls 1.65x puts, so unchanged. Over 154.88 targets 157.68; back under 151.19 cancels it."
   },
   {
    "symbol": "TSLA",
    "name": "Tesla",
    "direction": "call",
-   "confidence": 41,
-   "price": 423.84,
-   "breakout": 424.59,
+   "confidence": 43,
+   "price": 425.34,
+   "breakout": 425.66,
    "breakdown": 422.0,
-   "target_up": 425.66,
+   "target_up": 430.0,
    "target_down": 417.0,
    "levels_up": [
     {
-     "price": 424.46,
-     "why": "gap fill to Tuesday close (tagged)"
-    },
-    {
-     "price": 424.59,
-     "why": "day high"
-    },
-    {
      "price": 425.66,
      "why": "Tuesday high, 13-week high"
+    },
+    {
+     "price": 430.0,
+     "why": "round number"
     },
     {
      "price": 433.6,
@@ -131,37 +127,37 @@
    ],
    "levels_down": [
     {
+     "price": 424.59,
+     "why": "earlier day high (passed)"
+    },
+    {
+     "price": 424.46,
+     "why": "gap fill to Tuesday close (passed)"
+    },
+    {
      "price": 422.0,
      "why": "prior day high"
     },
     {
      "price": 417.0,
      "why": "Monday high"
-    },
-    {
-     "price": 415.43,
-     "why": "day low"
-    },
-    {
-     "price": 413.73,
-     "why": "Monday close"
     }
    ],
-   "reason": "Holding above 422 and pressing the 424.59 day high at 423.8, calls 1.4x puts on 0.61x options volume, so up 1 point. Over 424.59 targets 425.66; under 422 cancels it."
+   "reason": "Broke the 424.59 day high to 425.40 and sits right under the 425.66 Tuesday/13-week high, calls 1.4x puts on 0.66x options volume, so up 2 points. Over 425.66 targets 430; under 422 cancels it."
   },
   {
    "symbol": "AVGO",
    "name": "Broadcom",
    "direction": "call",
    "confidence": 41,
-   "price": 342.71,
-   "breakout": 343.09,
+   "price": 342.9,
+   "breakout": 343.88,
    "breakdown": 340.2,
    "target_up": 346.06,
    "target_down": 334.93,
    "levels_up": [
     {
-     "price": 343.09,
+     "price": 343.88,
      "why": "new day high"
     },
     {
@@ -191,23 +187,19 @@
      "why": "day low"
     }
    ],
-   "reason": "Made a new 343.09 high and holds above the 341.86 Tuesday close, but options volume is very light (0.37x, calls and puts even), so only up 1 point. Over 343.09 targets 346.06; back under 340.2 open cancels it."
+   "reason": "Tagged a new 343.88 high then eased to 342.9, still above the 341.86 Tuesday close, but options volume is very light (0.39x, calls and puts even), so unchanged. Over 343.88 targets 346.06; back under 340.2 open cancels it."
   },
   {
    "symbol": "NVDA",
    "name": "Nvidia",
    "direction": "put",
-   "confidence": 39,
-   "price": 152.38,
+   "confidence": 38,
+   "price": 152.59,
    "breakout": 153.27,
    "breakdown": 149.22,
    "target_up": 155.43,
    "target_down": 146.92,
    "levels_up": [
-    {
-     "price": 152.55,
-     "why": "Monday close"
-    },
     {
      "price": 153.27,
      "why": "opening high"
@@ -223,6 +215,10 @@
    ],
    "levels_down": [
     {
+     "price": 152.55,
+     "why": "Monday close (passed)"
+    },
+    {
      "price": 150.0,
      "why": "round number"
     },
@@ -235,19 +231,23 @@
      "why": "Monday low"
     }
    ],
-   "reason": "Firmed further to 152.38 with the tape, well above the 149.22 failed-break low, calls 1.7x puts on light options volume (0.39x) and IV at the 93rd percentile, so trimmed 1 point. A new low under 149.22 targets 146.92; over 153.27 cancels it."
+   "reason": "Back above the 152.55 Monday close at 152.59, near the 153.27 cancel level, calls 1.7x puts on light options volume (0.41x) and IV at the 93rd percentile, so trimmed 1 point. A new low under 149.22 targets 146.92; over 153.27 cancels it."
   },
   {
    "symbol": "AMZN",
    "name": "Amazon",
    "direction": "put",
-   "confidence": 36,
-   "price": 262.47,
+   "confidence": 37,
+   "price": 261.85,
    "breakout": 262.96,
    "breakdown": 261.41,
    "target_up": 267.0,
    "target_down": 260.94,
    "levels_up": [
+    {
+     "price": 262.48,
+     "why": "Tuesday close, gap fill (lost again)"
+    },
     {
      "price": 262.96,
      "why": "Tuesday high"
@@ -263,10 +263,6 @@
    ],
    "levels_down": [
     {
-     "price": 262.48,
-     "why": "gap fill to Tuesday close (passed)"
-    },
-    {
      "price": 261.41,
      "why": "day low"
     },
@@ -279,7 +275,7 @@
      "why": "implied move -2.1% today"
     }
    ],
-   "reason": "Recovered to 262.47, back at the Tuesday close and just under the 262.96 cancel level, calls 3.1x puts on 0.78x options volume, so trimmed 1 point. Under 261.41 targets 260.94; over 262.96 cancels it."
+   "reason": "Slipped back under the 262.48 Tuesday close to 261.85, just above the 261.41 day low, but calls still 3x puts on 0.82x options volume, so only up 1 point. Under 261.41 targets 260.94; over 262.96 cancels it."
   }
  ],
  "sources": [
