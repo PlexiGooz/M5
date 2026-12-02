@@ -1,16 +1,16 @@
 {
- "generated_at": 1796226700,
+ "generated_at": 1796227622,
  "date": "2026-12-02",
  "model": "claude-opus-5-5 (routine)",
- "run": "update 07:51 PT",
- "summary": "Nasdaq still heavy but stalled: QQQ 664.25 holds above its 662.01 low, SPY 738.13 (low 736.75); 10-year above 5% and Brent near 95 remain the backdrop. Since 07:36: MRVL bounced to 150.65 above VWAP so its put is trimmed, AMZN reclaimed the 262.48 gap fill (put trimmed), TSLA tagged 424.59 without follow-through; QQQ, NVDA, AVGO unchanged. IBKR data REALTIME.",
+ "run": "update 08:06 PT",
+ "summary": "Nasdaq still heavy but stalled: QQQ 665.08 holds above its 662.01 low, SPY 738.76 (low 736.75); 10-year above 5% and Brent near 95 remain the backdrop. Since 07:51 little changed: AMZN pressed up to 262.92 just under its 262.96 cancel level (put trimmed to 35); QQQ, MRVL, NVDA, TSLA, AVGO unchanged. No new market news found. IBKR data REALTIME.",
  "picks": [
   {
    "symbol": "QQQ",
    "name": "Invesco QQQ Trust",
    "direction": "put",
    "confidence": 51,
-   "price": 664.25,
+   "price": 665.08,
    "breakout": 670.01,
    "breakdown": 662.01,
    "target_up": 671.01,
@@ -51,14 +51,14 @@
      "why": "Tuesday low"
     }
    ],
-   "reason": "Rejection at 669.61 made a 662.01 low; now holding 664 with puts and calls even and options volume light (0.27x), so confidence is unchanged. Under 662.01 targets 659.50; above 670.01 cancels it."
+   "reason": "Rejection at 669.61 made a 662.01 low; now drifting at 665 with puts and calls even and options volume light (0.31x), so confidence is unchanged. Under 662.01 targets 659.50; above 670.01 cancels it."
   },
   {
    "symbol": "MRVL",
    "name": "Marvell Technology",
    "direction": "put",
    "confidence": 44,
-   "price": 150.65,
+   "price": 150.5,
    "breakout": 151.19,
    "breakdown": 148.23,
    "target_up": 153.67,
@@ -102,7 +102,7 @@
    "name": "Nvidia",
    "direction": "put",
    "confidence": 44,
-   "price": 151.01,
+   "price": 150.94,
    "breakout": 153.27,
    "breakdown": 149.22,
    "target_up": 155.43,
@@ -146,7 +146,7 @@
    "name": "Tesla",
    "direction": "call",
    "confidence": 41,
-   "price": 423.71,
+   "price": 423.2,
    "breakout": 424.59,
    "breakdown": 422.0,
    "target_up": 425.66,
@@ -187,14 +187,14 @@
      "why": "Monday close"
     }
    ],
-   "reason": "Tagged the 424.46 gap fill at 424.59 but slipped back to 423.7 with no follow-through; calls 1.6x puts on 0.4x options volume, so confidence trimmed. Over 424.59 targets 425.66; back under 422 cancels it."
+   "reason": "Tagged the 424.46 gap fill at 424.59 but slipped back to 423.2 with no follow-through; calls 1.6x puts on 0.44x options volume, so confidence stays trimmed. Over 424.59 targets 425.66; back under 422 cancels it."
   },
   {
    "symbol": "AVGO",
    "name": "Broadcom",
    "direction": "put",
    "confidence": 38,
-   "price": 337.38,
+   "price": 338.13,
    "breakout": 341.86,
    "breakdown": 334.93,
    "target_up": 346.06,
@@ -235,14 +235,14 @@
      "why": "implied move -3.4% today"
     }
    ],
-   "reason": "Call failed: broke 336.51 to 334.93 with the chip fade, so flipped to a put; it bounced to 337.6 and options volume is thin (0.15x), so confidence stays low. Under 334.93 targets 330; over 341.86 cancels it."
+   "reason": "Call failed: broke 336.51 to 334.93 with the chip fade, so flipped to a put; it has bounced to 338 and options volume is thin (0.19x), so confidence stays low. Under 334.93 targets 330; over 341.86 cancels it."
   },
   {
    "symbol": "AMZN",
    "name": "Amazon",
    "direction": "put",
-   "confidence": 37,
-   "price": 262.55,
+   "confidence": 35,
+   "price": 262.92,
    "breakout": 262.96,
    "breakdown": 261.72,
    "target_up": 267.0,
@@ -279,7 +279,7 @@
      "why": "implied move -2.1% today"
     }
    ],
-   "reason": "Put after losing 262.96, but it reclaimed the 262.48 gap fill to 262.55 with calls 3.2x puts, so confidence trimmed further. Under 261.72 targets 260.94; back over 262.96 cancels it."
+   "reason": "Put after losing 262.96, but it is pressing back to 262.92, just under that cancel level, with calls 3.2x puts, so confidence trimmed again. Under 261.72 targets 260.94; over 262.96 cancels it."
   }
  ],
  "sources": [
