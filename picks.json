@@ -1,16 +1,16 @@
 {
- "generated_at": 1796230285,
+ "generated_at": 1796231226,
  "date": "2026-12-02",
  "model": "claude-opus-5-5 (routine)",
- "run": "update 08:50 PT",
- "summary": "Tape bounced off the lows: QQQ 666.58 (low 662.01), SPY 739.27 (low 736.75); 10-year above 5% and Brent near 95 remain the backdrop. Since 08:36 the tech names lifted, so the puts were trimmed 1-3 points (AMZN 40 to 37 after its new 261.41 low reversed) and TSLA rose 1; no new market news found, no pick at 55+. IBKR data REALTIME.",
+ "run": "update 09:06 PT",
+ "summary": "Tape flat in midday chop: QQQ 666.03 (range 662.01-669.61), SPY 739.07 (low 736.75) on light options volume (~0.4x); 10-year above 5% and Brent near 95 remain the backdrop. Since 08:50 only MRVL moved: it poked 5 cents over its 151.19 cancel level, so its put was trimmed 3 points and its breakout moved to the 153.67 gap fill; no new market news found, no pick at 55+. IBKR data REALTIME.",
  "picks": [
   {
    "symbol": "QQQ",
    "name": "Invesco QQQ Trust",
    "direction": "put",
    "confidence": 49,
-   "price": 666.58,
+   "price": 666.03,
    "breakout": 670.01,
    "breakdown": 662.01,
    "target_up": 671.01,
@@ -54,55 +54,11 @@
    "reason": "Rejection at 669.61 made a 662.01 low, but it has drifted back to 666.6 with calls and puts even on light options volume (0.40x), so the put is trimmed 2 points. Under 662.01 targets 659.50; above 670.01 cancels it."
   },
   {
-   "symbol": "MRVL",
-   "name": "Marvell Technology",
-   "direction": "put",
-   "confidence": 42,
-   "price": 151.02,
-   "breakout": 151.19,
-   "breakdown": 148.23,
-   "target_up": 153.67,
-   "target_down": 144.61,
-   "levels_up": [
-    {
-     "price": 151.19,
-     "why": "opening high (reclaim)"
-    },
-    {
-     "price": 153.67,
-     "why": "gap fill to Tuesday close"
-    },
-    {
-     "price": 154.88,
-     "why": "day high, rejection"
-    }
-   ],
-   "levels_down": [
-    {
-     "price": 148.9,
-     "why": "VWAP"
-    },
-    {
-     "price": 148.23,
-     "why": "Monday high"
-    },
-    {
-     "price": 144.61,
-     "why": "open"
-    },
-    {
-     "price": 144.0,
-     "why": "day low"
-    }
-   ],
-   "reason": "The failed beat-and-raise reversal is pressing the 151.19 cancel level with calls 1.8x puts on normal options volume (1.1x), so the put is trimmed 2 more points. Under 148.23 targets the 144.61 open; above 151.19 cancels it."
-  },
-  {
    "symbol": "NVDA",
    "name": "Nvidia",
    "direction": "put",
    "confidence": 41,
-   "price": 151.89,
+   "price": 151.64,
    "breakout": 153.27,
    "breakdown": 149.22,
    "target_up": 155.43,
@@ -146,7 +102,7 @@
    "name": "Tesla",
    "direction": "call",
    "confidence": 40,
-   "price": 423.31,
+   "price": 422.85,
    "breakout": 424.59,
    "breakdown": 422.0,
    "target_up": 425.66,
@@ -190,11 +146,51 @@
    "reason": "Held the 422 cancel level and is back at 423.3 under the 424.59 high; calls 1.5x puts on 0.52x options volume, so up 1 point. Over 424.59 targets 425.66; under 422 cancels it."
   },
   {
+   "symbol": "MRVL",
+   "name": "Marvell Technology",
+   "direction": "put",
+   "confidence": 39,
+   "price": 151.24,
+   "breakout": 153.67,
+   "breakdown": 148.23,
+   "target_up": 154.88,
+   "target_down": 144.61,
+   "levels_up": [
+    {
+     "price": 153.67,
+     "why": "gap fill to Tuesday close"
+    },
+    {
+     "price": 154.88,
+     "why": "day high, rejection"
+    }
+   ],
+   "levels_down": [
+    {
+     "price": 151.19,
+     "why": "opening high (passed)"
+    },
+    {
+     "price": 148.9,
+     "why": "VWAP"
+    },
+    {
+     "price": 148.23,
+     "why": "Monday high"
+    },
+    {
+     "price": 144.61,
+     "why": "open"
+    }
+   ],
+   "reason": "The failed beat-and-raise reversal has edged over 151.19 to 151.24 with calls 1.7x puts on normal options volume (1.1x), so the put is trimmed 3 more points and is close to failing. Back under 151.19 and 148.23 targets the 144.61 open; over 153.67 cancels it."
+  },
+  {
    "symbol": "AMZN",
    "name": "Amazon",
    "direction": "put",
    "confidence": 37,
-   "price": 262.74,
+   "price": 262.58,
    "breakout": 262.96,
    "breakdown": 261.41,
    "target_up": 267.0,
@@ -238,7 +234,7 @@
    "name": "Broadcom",
    "direction": "put",
    "confidence": 36,
-   "price": 339.66,
+   "price": 339.27,
    "breakout": 341.86,
    "breakdown": 334.93,
    "target_up": 346.06,
