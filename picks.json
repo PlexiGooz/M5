@@ -1,16 +1,16 @@
 {
- "generated_at": 1796228499,
+ "generated_at": 1796229394,
  "date": "2026-12-02",
  "model": "claude-opus-5-5 (routine)",
- "run": "update 08:21 PT",
- "summary": "Nasdaq still heavy but stalled: QQQ 664.92 above its 662.01 low, SPY 738.66 (low 736.75); 10-year above 5% and Brent near 95 remain the backdrop. Since 08:06: AMZN was rejected under 262.96 and slipped to 262.27 (put 37), NVDA bounced to 151.67 (put 42), TSLA faded to 422.45 (call 39); QQQ, MRVL, AVGO unchanged. No new market news found. IBKR data REALTIME.",
+ "run": "update 08:36 PT",
+ "summary": "Nasdaq still heavy but stalled: QQQ 664.83 above its 662.01 low, SPY 738.74 (low 736.75); 10-year above 5% and Brent near 95 remain the backdrop. Since 08:21: AMZN slipped to a new 261.60 low (put 37 to 40); QQQ, MRVL, NVDA, TSLA, AVGO little changed. No new market news found. IBKR data REALTIME.",
  "picks": [
   {
    "symbol": "QQQ",
    "name": "Invesco QQQ Trust",
    "direction": "put",
    "confidence": 51,
-   "price": 664.92,
+   "price": 664.83,
    "breakout": 670.01,
    "breakdown": 662.01,
    "target_up": 671.01,
@@ -58,7 +58,7 @@
    "name": "Marvell Technology",
    "direction": "put",
    "confidence": 44,
-   "price": 150.16,
+   "price": 150.35,
    "breakout": 151.19,
    "breakdown": 148.23,
    "target_up": 153.67,
@@ -102,7 +102,7 @@
    "name": "Nvidia",
    "direction": "put",
    "confidence": 42,
-   "price": 151.67,
+   "price": 151.35,
    "breakout": 153.27,
    "breakdown": 149.22,
    "target_up": 155.43,
@@ -142,11 +142,55 @@
    "reason": "The failed break of 150 (low 149.22) has been bought to 151.67, with calls 1.8x puts and IV at the 94th percentile, so the put is trimmed 2 points. A new low under 149.22 targets 146.92; over 153.27 cancels it."
   },
   {
+   "symbol": "AMZN",
+   "name": "Amazon",
+   "direction": "put",
+   "confidence": 40,
+   "price": 261.72,
+   "breakout": 262.96,
+   "breakdown": 261.6,
+   "target_up": 267.0,
+   "target_down": 260.94,
+   "levels_up": [
+    {
+     "price": 262.48,
+     "why": "gap fill to Tuesday close (lost again)"
+    },
+    {
+     "price": 262.96,
+     "why": "Tuesday high"
+    },
+    {
+     "price": 267.0,
+     "why": "day high"
+    },
+    {
+     "price": 268.07,
+     "why": "implied move +2.1% today"
+    }
+   ],
+   "levels_down": [
+    {
+     "price": 261.6,
+     "why": "day low (new)"
+    },
+    {
+     "price": 260.94,
+     "why": "pre-market high"
+    },
+    {
+     "price": 256.99,
+     "why": "implied move -2.1% today"
+    }
+   ],
+   "reason": "Rejection under the 262.96 cancel level has carried to a new 261.60 day low, so the put gets 3 points; calls still 3.2x puts on 0.65x options volume keep it low. Under 261.60 targets 260.94; over 262.96 cancels it."
+  },
+  {
    "symbol": "TSLA",
    "name": "Tesla",
    "direction": "call",
    "confidence": 39,
-   "price": 422.45,
+   "price": 422.63,
    "breakout": 424.59,
    "breakdown": 422.0,
    "target_up": 425.66,
@@ -194,7 +238,7 @@
    "name": "Broadcom",
    "direction": "put",
    "confidence": 38,
-   "price": 337.4,
+   "price": 337.95,
    "breakout": 341.86,
    "breakdown": 334.93,
    "target_up": 346.06,
@@ -236,50 +280,6 @@
     }
    ],
    "reason": "Call failed and flipped to a put after the break to 334.93; it is holding 337 with very thin options volume (0.20x), so confidence stays low. Under 334.93 targets 330; over 341.86 cancels it."
-  },
-  {
-   "symbol": "AMZN",
-   "name": "Amazon",
-   "direction": "put",
-   "confidence": 37,
-   "price": 262.27,
-   "breakout": 262.96,
-   "breakdown": 261.72,
-   "target_up": 267.0,
-   "target_down": 260.94,
-   "levels_up": [
-    {
-     "price": 262.48,
-     "why": "gap fill to Tuesday close (lost again)"
-    },
-    {
-     "price": 262.96,
-     "why": "Tuesday high"
-    },
-    {
-     "price": 267.0,
-     "why": "day high"
-    },
-    {
-     "price": 268.07,
-     "why": "implied move +2.1% today"
-    }
-   ],
-   "levels_down": [
-    {
-     "price": 261.72,
-     "why": "day low"
-    },
-    {
-     "price": 260.94,
-     "why": "pre-market high"
-    },
-    {
-     "price": 256.99,
-     "why": "implied move -2.1% today"
-    }
-   ],
-   "reason": "Rejected just under the 262.96 cancel level and slipped back below the 262.48 gap fill to 262.27, near the 261.72 day low, so the put gets 2 points back; calls still 3.2x puts. Under 261.72 targets 260.94; over 262.96 cancels it."
   }
  ],
  "sources": [
