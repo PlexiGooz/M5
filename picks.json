@@ -1,29 +1,292 @@
-{"generated_at": 1796225828, "date": "2026-12-02", "model": "claude-opus-5-5 (routine)", "run": "update 07:36 PT",
-"summary": "Nasdaq fade continues: QQQ broke its 663.27 low to 662.01 and sits at 664.37, SPY 737.73 (low 736.75); 10-year above 5% and Brent near 95 remain the backdrop. Since 07:20: QQQ put firmer on the new low, AMZN lost 262.48 so its call is flipped to a low-confidence put, AVGO broke 336.51 to 334.93 so its call is flipped to a put, NVDA's dip to 149.22 was bought back (put trimmed). IBKR data REALTIME.",
-"picks": [
-{"symbol": "QQQ", "name": "Invesco QQQ Trust", "direction": "put", "confidence": 51, "price": 664.37, "breakout": 670.01, "breakdown": 662.01, "target_up": 671.01, "target_down": 659.50,
- "levels_up": [{"price": 669.61, "why": "day high, rejection"}, {"price": 670.01, "why": "gap fill to Tuesday close"}, {"price": 671.01, "why": "Tuesday high"}, {"price": 676.49, "why": "Nov 19 high"}],
- "levels_down": [{"price": 662.01, "why": "day low"}, {"price": 661.76, "why": "Monday high"}, {"price": 660.10, "why": "implied move -1.5% today"}, {"price": 659.50, "why": "Tuesday low"}],
- "reason": "Rejection at 669.61 extended to a new 662.01 low below the old 663.27 low; puts and calls are even, so confidence moves up only slightly. Under 662.01 targets 659.50; above 670.01 cancels it."},
-{"symbol": "MRVL", "name": "Marvell Technology", "direction": "put", "confidence": 47, "price": 148.86, "breakout": 151.19, "breakdown": 148.23, "target_up": 153.67, "target_down": 144.61,
- "levels_up": [{"price": 151.19, "why": "opening high (reclaim)"}, {"price": 153.67, "why": "gap fill to Tuesday close"}, {"price": 154.88, "why": "day high, rejection"}],
- "levels_down": [{"price": 148.23, "why": "Monday high"}, {"price": 144.61, "why": "open"}, {"price": 144.00, "why": "day low"}],
- "reason": "The failed beat-and-raise reversal is holding under VWAP near 148.9, but calls still lead puts 1.9x on heavy options volume (0.85x a full day), which keeps confidence modest. Under 148.23 targets the 144.61 open; above 151.19 cancels it."},
-{"symbol": "NVDA", "name": "Nvidia", "direction": "put", "confidence": 44, "price": 150.86, "breakout": 153.27, "breakdown": 149.22, "target_up": 155.43, "target_down": 146.92,
- "levels_up": [{"price": 152.55, "why": "Monday close"}, {"price": 153.27, "why": "opening high"}, {"price": 155.43, "why": "pre-market high"}, {"price": 156.67, "why": "gap fill to Tuesday close"}],
- "levels_down": [{"price": 150.00, "why": "round number"}, {"price": 149.22, "why": "day low"}, {"price": 146.92, "why": "Monday low"}],
- "reason": "The break of 150 to 149.22 was bought back to 150.86, a failed breakdown, with calls still 1.9x puts and IV at the 94th percentile, so confidence is trimmed. A new low under 149.22 targets 146.92; over 153.27 cancels it."},
-{"symbol": "TSLA", "name": "Tesla", "direction": "call", "confidence": 43, "price": 423.95, "breakout": 424.46, "breakdown": 422.00, "target_up": 425.66, "target_down": 417.00,
- "levels_up": [{"price": 424.18, "why": "day high"}, {"price": 424.46, "why": "gap fill to Tuesday close"}, {"price": 425.66, "why": "Tuesday high, 13-week high"}, {"price": 433.60, "why": "26-week high"}],
- "levels_down": [{"price": 422.00, "why": "prior day high (passed)"}, {"price": 417.00, "why": "Monday high"}, {"price": 415.43, "why": "day low"}, {"price": 413.73, "why": "Monday close"}],
- "reason": "Keeps making highs (424.18) against a falling Nasdaq, calls 1.6x puts; still capped just under the 424.46 gap fill. Over 424.46 targets 425.66; back under 422 cancels it."},
-{"symbol": "AMZN", "name": "Amazon", "direction": "put", "confidence": 40, "price": 262.26, "breakout": 262.96, "breakdown": 261.78, "target_up": 267.00, "target_down": 260.94,
- "levels_up": [{"price": 262.48, "why": "gap fill to Tuesday close (passed)"}, {"price": 262.96, "why": "Tuesday high (passed)"}, {"price": 267.00, "why": "day high"}, {"price": 268.07, "why": "implied move +2.1% today"}],
- "levels_down": [{"price": 261.78, "why": "day low"}, {"price": 260.94, "why": "pre-market high"}, {"price": 256.99, "why": "implied move -2.1% today"}],
- "reason": "Call failed: lost the 262.96 Tuesday high and the 262.48 gap fill to a 261.78 low as QQQ broke down, so flipped to a put; calls still 3.5x puts, so confidence is low. Under 261.78 targets 260.94; back over 262.96 cancels it."},
-{"symbol": "AVGO", "name": "Broadcom", "direction": "put", "confidence": 38, "price": 337.61, "breakout": 341.86, "breakdown": 334.93, "target_up": 346.06, "target_down": 330.00,
- "levels_up": [{"price": 341.70, "why": "day high"}, {"price": 341.86, "why": "Tuesday close"}, {"price": 346.06, "why": "Tuesday high"}, {"price": 351.35, "why": "implied move +3.4% today"}],
- "levels_down": [{"price": 336.51, "why": "earlier day low (passed)"}, {"price": 334.93, "why": "day low"}, {"price": 330.00, "why": "Tuesday low"}, {"price": 328.51, "why": "implied move -3.4% today"}],
- "reason": "Call failed: broke 336.51 to 334.93 with the chip fade, so flipped to a put; it bounced to 337.6 and options volume is thin (0.15x), so confidence stays low. Under 334.93 targets 330; over 341.86 cancels it."}
-],
-"sources": ["IBKR market data", "IBKR earnings insight: Marvell Q3 FY27 recap", "https://journalarta.com/en/2026/12/02/stock-market-today-dow-futures-rise-as-nasdaq-contracts-fall/", "https://piqmarkets.com/story/nasdaq-100-futures-fall-1-as-ai-share-rebound-stalls", "https://premarketdaily.com/2026/12/02/marvells-soft-outlook-and-95-oil-put-nasdaq-futures-on-the-defensive/"]}
+{
+ "generated_at": 1796226700,
+ "date": "2026-12-02",
+ "model": "claude-opus-5-5 (routine)",
+ "run": "update 07:51 PT",
+ "summary": "Nasdaq still heavy but stalled: QQQ 664.25 holds above its 662.01 low, SPY 738.13 (low 736.75); 10-year above 5% and Brent near 95 remain the backdrop. Since 07:36: MRVL bounced to 150.65 above VWAP so its put is trimmed, AMZN reclaimed the 262.48 gap fill (put trimmed), TSLA tagged 424.59 without follow-through; QQQ, NVDA, AVGO unchanged. IBKR data REALTIME.",
+ "picks": [
+  {
+   "symbol": "QQQ",
+   "name": "Invesco QQQ Trust",
+   "direction": "put",
+   "confidence": 51,
+   "price": 664.25,
+   "breakout": 670.01,
+   "breakdown": 662.01,
+   "target_up": 671.01,
+   "target_down": 659.5,
+   "levels_up": [
+    {
+     "price": 669.61,
+     "why": "day high, rejection"
+    },
+    {
+     "price": 670.01,
+     "why": "gap fill to Tuesday close"
+    },
+    {
+     "price": 671.01,
+     "why": "Tuesday high"
+    },
+    {
+     "price": 676.49,
+     "why": "Nov 19 high"
+    }
+   ],
+   "levels_down": [
+    {
+     "price": 662.01,
+     "why": "day low"
+    },
+    {
+     "price": 661.76,
+     "why": "Monday high"
+    },
+    {
+     "price": 660.1,
+     "why": "implied move -1.5% today"
+    },
+    {
+     "price": 659.5,
+     "why": "Tuesday low"
+    }
+   ],
+   "reason": "Rejection at 669.61 made a 662.01 low; now holding 664 with puts and calls even and options volume light (0.27x), so confidence is unchanged. Under 662.01 targets 659.50; above 670.01 cancels it."
+  },
+  {
+   "symbol": "MRVL",
+   "name": "Marvell Technology",
+   "direction": "put",
+   "confidence": 44,
+   "price": 150.65,
+   "breakout": 151.19,
+   "breakdown": 148.23,
+   "target_up": 153.67,
+   "target_down": 144.61,
+   "levels_up": [
+    {
+     "price": 151.19,
+     "why": "opening high (reclaim)"
+    },
+    {
+     "price": 153.67,
+     "why": "gap fill to Tuesday close"
+    },
+    {
+     "price": 154.88,
+     "why": "day high, rejection"
+    }
+   ],
+   "levels_down": [
+    {
+     "price": 148.9,
+     "why": "VWAP"
+    },
+    {
+     "price": 148.23,
+     "why": "Monday high"
+    },
+    {
+     "price": 144.61,
+     "why": "open"
+    },
+    {
+     "price": 144.0,
+     "why": "day low"
+    }
+   ],
+   "reason": "The failed beat-and-raise reversal bounced back above VWAP to 150.65 with calls 2x puts on 0.93x normal options volume, so the put is trimmed. Under 148.23 targets the 144.61 open; above 151.19 cancels it."
+  },
+  {
+   "symbol": "NVDA",
+   "name": "Nvidia",
+   "direction": "put",
+   "confidence": 44,
+   "price": 151.01,
+   "breakout": 153.27,
+   "breakdown": 149.22,
+   "target_up": 155.43,
+   "target_down": 146.92,
+   "levels_up": [
+    {
+     "price": 152.55,
+     "why": "Monday close"
+    },
+    {
+     "price": 153.27,
+     "why": "opening high"
+    },
+    {
+     "price": 155.43,
+     "why": "pre-market high"
+    },
+    {
+     "price": 156.67,
+     "why": "gap fill to Tuesday close"
+    }
+   ],
+   "levels_down": [
+    {
+     "price": 150.0,
+     "why": "round number"
+    },
+    {
+     "price": 149.22,
+     "why": "day low"
+    },
+    {
+     "price": 146.92,
+     "why": "Monday low"
+    }
+   ],
+   "reason": "The break of 150 to 149.22 was bought back to 151, a failed breakdown, with calls 1.9x puts and IV at the 94th percentile, so confidence stays low. A new low under 149.22 targets 146.92; over 153.27 cancels it."
+  },
+  {
+   "symbol": "TSLA",
+   "name": "Tesla",
+   "direction": "call",
+   "confidence": 41,
+   "price": 423.71,
+   "breakout": 424.59,
+   "breakdown": 422.0,
+   "target_up": 425.66,
+   "target_down": 417.0,
+   "levels_up": [
+    {
+     "price": 424.46,
+     "why": "gap fill to Tuesday close (tagged)"
+    },
+    {
+     "price": 424.59,
+     "why": "day high"
+    },
+    {
+     "price": 425.66,
+     "why": "Tuesday high, 13-week high"
+    },
+    {
+     "price": 433.6,
+     "why": "26-week high"
+    }
+   ],
+   "levels_down": [
+    {
+     "price": 422.0,
+     "why": "prior day high (passed)"
+    },
+    {
+     "price": 417.0,
+     "why": "Monday high"
+    },
+    {
+     "price": 415.43,
+     "why": "day low"
+    },
+    {
+     "price": 413.73,
+     "why": "Monday close"
+    }
+   ],
+   "reason": "Tagged the 424.46 gap fill at 424.59 but slipped back to 423.7 with no follow-through; calls 1.6x puts on 0.4x options volume, so confidence trimmed. Over 424.59 targets 425.66; back under 422 cancels it."
+  },
+  {
+   "symbol": "AVGO",
+   "name": "Broadcom",
+   "direction": "put",
+   "confidence": 38,
+   "price": 337.38,
+   "breakout": 341.86,
+   "breakdown": 334.93,
+   "target_up": 346.06,
+   "target_down": 330.0,
+   "levels_up": [
+    {
+     "price": 341.7,
+     "why": "day high"
+    },
+    {
+     "price": 341.86,
+     "why": "Tuesday close"
+    },
+    {
+     "price": 346.06,
+     "why": "Tuesday high"
+    },
+    {
+     "price": 351.35,
+     "why": "implied move +3.4% today"
+    }
+   ],
+   "levels_down": [
+    {
+     "price": 336.51,
+     "why": "earlier day low (passed)"
+    },
+    {
+     "price": 334.93,
+     "why": "day low"
+    },
+    {
+     "price": 330.0,
+     "why": "Tuesday low"
+    },
+    {
+     "price": 328.51,
+     "why": "implied move -3.4% today"
+    }
+   ],
+   "reason": "Call failed: broke 336.51 to 334.93 with the chip fade, so flipped to a put; it bounced to 337.6 and options volume is thin (0.15x), so confidence stays low. Under 334.93 targets 330; over 341.86 cancels it."
+  },
+  {
+   "symbol": "AMZN",
+   "name": "Amazon",
+   "direction": "put",
+   "confidence": 37,
+   "price": 262.55,
+   "breakout": 262.96,
+   "breakdown": 261.72,
+   "target_up": 267.0,
+   "target_down": 260.94,
+   "levels_up": [
+    {
+     "price": 262.96,
+     "why": "Tuesday high"
+    },
+    {
+     "price": 267.0,
+     "why": "day high"
+    },
+    {
+     "price": 268.07,
+     "why": "implied move +2.1% today"
+    }
+   ],
+   "levels_down": [
+    {
+     "price": 262.48,
+     "why": "gap fill to Tuesday close (reclaimed)"
+    },
+    {
+     "price": 261.72,
+     "why": "day low"
+    },
+    {
+     "price": 260.94,
+     "why": "pre-market high"
+    },
+    {
+     "price": 256.99,
+     "why": "implied move -2.1% today"
+    }
+   ],
+   "reason": "Put after losing 262.96, but it reclaimed the 262.48 gap fill to 262.55 with calls 3.2x puts, so confidence trimmed further. Under 261.72 targets 260.94; back over 262.96 cancels it."
+  }
+ ],
+ "sources": [
+  "IBKR market data",
+  "IBKR earnings insight: Marvell Q3 FY27 recap",
+  "https://journalarta.com/en/2026/12/02/stock-market-today-dow-futures-rise-as-nasdaq-contracts-fall/",
+  "https://piqmarkets.com/story/nasdaq-100-futures-fall-1-as-ai-share-rebound-stalls",
+  "https://premarketdaily.com/2026/12/02/marvells-soft-outlook-and-95-oil-put-nasdaq-futures-on-the-defensive/"
+ ]
+}
