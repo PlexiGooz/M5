@@ -1,25 +1,21 @@
 {
- "generated_at": 1796322973,
+ "generated_at": 1796323941,
  "date": "2026-12-03",
  "model": "claude-opus-5-5 (routine)",
- "run": "update 10:35 PT",
- "summary": "Tape flat since last update: SPY 738.22 under its 740.73 high, QQQ 671.09 sitting on 671.01, no new headlines found. Changes: MU slipped under 759.72 (breakdown moved to 751.59, 49 to 46), CRM pressing its 179.86 high 53 to 54, NET 46 to 45; all picks still below 55. IBKR data REALTIME.",
+ "run": "update 10:51 PT",
+ "summary": "Tape flat: SPY 738.13 under its 740.73 high, QQQ 670.92 slipping just under 671.01 toward VWAP, no new headlines found. Changes: CRM broke above 179.86 to a new 180.47 high, 54 to 56 (now tradable); QQQ 49 to 47, NVDA 45 to 43 and SNOW 44 to 42 as both puts bounced. IBKR data REALTIME.",
  "picks": [
   {
    "symbol": "CRM",
    "name": "Salesforce",
    "direction": "call",
-   "confidence": 54,
-   "price": 179.55,
-   "breakout": 179.86,
+   "confidence": 56,
+   "price": 180.38,
+   "breakout": 180.47,
    "breakdown": 177.66,
    "target_up": 182.0,
    "target_down": 175.74,
    "levels_up": [
-    {
-     "price": 179.95,
-     "why": "13-week low, now resistance"
-    },
     {
      "price": 182.0,
      "why": "round number"
@@ -31,11 +27,11 @@
    ],
    "levels_down": [
     {
-     "price": 177.66,
-     "why": "earlier day high (passed)"
+     "price": 179.95,
+     "why": "13-week low (passed)"
     },
     {
-     "price": 177.37,
+     "price": 177.66,
      "why": "earlier day high (passed)"
     },
     {
@@ -47,19 +43,23 @@
      "why": "opening high"
     }
    ],
-   "reason": "Guide-slowdown selloff reversal pressing the 179.86 high under 179.95 13-week-low resistance; options 2.5x average with calls 3x their norm, volume ~4x normal, IV cheap. 53 to 54. Over 179.86 targets 182; under 177.66 cancels it."
+   "reason": "Guide-slowdown selloff reversal broke the 179.86 high and the 179.95 13-week low (new high 180.47); options 2.6x average with calls 3.2x their norm, volume ~4x normal, IV cheap (45th pct), Dec 11 180 call spread ~7%. 54 to 56. Over 180.47 targets 182; under 177.66 cancels it."
   },
   {
    "symbol": "QQQ",
    "name": "Invesco QQQ Trust",
    "direction": "call",
-   "confidence": 49,
-   "price": 671.09,
+   "confidence": 47,
+   "price": 670.92,
    "breakout": 675.47,
-   "breakdown": 671.01,
+   "breakdown": 670.0,
    "target_up": 676.49,
    "target_down": 666.26,
    "levels_up": [
+    {
+     "price": 671.01,
+     "why": "Dec 1 high (lost)"
+    },
     {
      "price": 674.87,
      "why": "earlier day high"
@@ -71,16 +71,12 @@
     {
      "price": 676.49,
      "why": "Nov 19 high"
-    },
-    {
-     "price": 680.95,
-     "why": "Nov 10 high"
     }
    ],
    "levels_down": [
     {
-     "price": 671.01,
-     "why": "Dec 1 high (passed)"
+     "price": 670.0,
+     "why": "round number, session VWAP ~670.1"
     },
     {
      "price": 666.26,
@@ -91,14 +87,14 @@
      "why": "opening low"
     }
    ],
-   "reason": "QQQ faded from 675.47 to 671.5 and briefly dipped under 671.01; still above VWAP ~670.1, options 0.57x a full day, puts slightly ahead. 52 to 49. Over 675.47 targets 676.49; under 671.01 targets 666.26."
+   "reason": "QQQ slipped just under 671.01 after fading from 675.47, now testing 670/VWAP; puts slightly ahead of calls, options 0.64x a full day. 49 to 47. Over 675.47 targets 676.49; under 670 targets 666.26."
   },
   {
    "symbol": "MU",
    "name": "Micron Technology",
    "direction": "call",
    "confidence": 46,
-   "price": 759.53,
+   "price": 758.07,
    "breakout": 774.8,
    "breakdown": 751.59,
    "target_up": 778.31,
@@ -106,7 +102,7 @@
    "levels_up": [
     {
      "price": 759.72,
-     "why": "Wednesday high (passed)"
+     "why": "Wednesday high (lost)"
     },
     {
      "price": 770.0,
@@ -142,7 +138,7 @@
    "name": "Cloudflare",
    "direction": "call",
    "confidence": 45,
-   "price": 378.8,
+   "price": 379.22,
    "breakout": 389.0,
    "breakdown": 378.0,
    "target_up": 390.33,
@@ -181,17 +177,13 @@
    "symbol": "NVDA",
    "name": "Nvidia",
    "direction": "put",
-   "confidence": 45,
-   "price": 149.56,
+   "confidence": 43,
+   "price": 149.93,
    "breakout": 150.66,
    "breakdown": 149.15,
    "target_up": 151.72,
    "target_down": 147.45,
    "levels_up": [
-    {
-     "price": 149.61,
-     "why": "session VWAP"
-    },
     {
      "price": 150.0,
      "why": "round number (lost)"
@@ -207,6 +199,10 @@
    ],
    "levels_down": [
     {
+     "price": 149.61,
+     "why": "session VWAP (passed)"
+    },
+    {
      "price": 149.15,
      "why": "afternoon low, Wednesday low 149.22 just above"
     },
@@ -219,23 +215,19 @@
      "why": "day low, opening area"
     }
    ],
-   "reason": "Call setup failed: rebound rolled over from 152.33 and lost 150 and VWAP ~149.6, flipped to put. Options only 0.34x a full day (calls still 1.9x puts) and IV high, so modest 45. Under 149.15 targets 147.45; back over 150.66 cancels it."
+   "reason": "Put after the rebound rolled over from 152.33, but price is back above VWAP ~149.6 just under 150; options only 0.36x a full day with calls 1.9x puts, IV high (88th pct 26-week). 45 to 43. Under 149.15 targets 147.45; back over 150.66 cancels it."
   },
   {
    "symbol": "SNOW",
    "name": "Snowflake",
    "direction": "put",
-   "confidence": 44,
-   "price": 286.1,
+   "confidence": 42,
+   "price": 287.72,
    "breakout": 291.25,
    "breakdown": 280.55,
    "target_up": 298.75,
    "target_down": 276.99,
    "levels_up": [
-    {
-     "price": 286.34,
-     "why": "midday bounce high (passed)"
-    },
     {
      "price": 291.25,
      "why": "Wednesday low"
@@ -251,8 +243,12 @@
    ],
    "levels_down": [
     {
+     "price": 286.34,
+     "why": "midday bounce high"
+    },
+    {
      "price": 283.66,
-     "why": "prior morning low (reclaimed)"
+     "why": "prior morning low"
     },
     {
      "price": 282.36,
@@ -263,7 +259,7 @@
      "why": "Nov 30 low, 280.55 day low just under"
     }
    ],
-   "reason": "Failed raised-outlook gap (305 open) drifting back toward the 280.55 low with the tape softening; options 2.3x average but calls 1.8x puts, volume ~3x normal. 43 to 44. Under 280.55 targets 276.99; over 291.25 cancels it."
+   "reason": "Failed raised-outlook gap (305 open) bouncing to 287.7 off the 280.55 low; options 2.5x average but calls 1.8x puts, volume ~3x normal. 44 to 42 on the bounce. Under 280.55 targets 276.99; over 291.25 cancels it."
   }
  ],
  "sources": [
