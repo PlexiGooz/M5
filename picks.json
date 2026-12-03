@@ -1,16 +1,16 @@
 {
- "generated_at": 1796322094,
+ "generated_at": 1796322973,
  "date": "2026-12-03",
  "model": "claude-opus-5-5 (routine)",
- "run": "update 10:21 PT",
- "summary": "Tape softening: SPY 738.21 off its 740.73 high, QQQ 671.53 testing 671.01 just above VWAP ~670.1. Changes: NVDA lost 150 and VWAP, call failed, flipped to put at 45; QQQ 52 to 49, MU 51 to 49, NET 48 to 46, CRM 54 to 53, SNOW put 43 to 44. All picks below 55. IBKR data REALTIME.",
+ "run": "update 10:35 PT",
+ "summary": "Tape flat since last update: SPY 738.22 under its 740.73 high, QQQ 671.09 sitting on 671.01, no new headlines found. Changes: MU slipped under 759.72 (breakdown moved to 751.59, 49 to 46), CRM pressing its 179.86 high 53 to 54, NET 46 to 45; all picks still below 55. IBKR data REALTIME.",
  "picks": [
   {
    "symbol": "CRM",
    "name": "Salesforce",
    "direction": "call",
-   "confidence": 53,
-   "price": 178.96,
+   "confidence": 54,
+   "price": 179.55,
    "breakout": 179.86,
    "breakdown": 177.66,
    "target_up": 182.0,
@@ -47,14 +47,14 @@
      "why": "opening high"
     }
    ],
-   "reason": "Guide-slowdown selloff reversal holding near 179 under the 179.86 high and 179.95 13-week-low resistance; options 2.45x average with calls leading, volume ~4x normal, IV cheap. Softer tape: 54 to 53. Over 179.86 targets 182; under 177.66 cancels it."
+   "reason": "Guide-slowdown selloff reversal pressing the 179.86 high under 179.95 13-week-low resistance; options 2.5x average with calls 3x their norm, volume ~4x normal, IV cheap. 53 to 54. Over 179.86 targets 182; under 177.66 cancels it."
   },
   {
    "symbol": "QQQ",
    "name": "Invesco QQQ Trust",
    "direction": "call",
    "confidence": 49,
-   "price": 671.53,
+   "price": 671.09,
    "breakout": 675.47,
    "breakdown": 671.01,
    "target_up": 676.49,
@@ -97,13 +97,17 @@
    "symbol": "MU",
    "name": "Micron Technology",
    "direction": "call",
-   "confidence": 49,
-   "price": 761.15,
+   "confidence": 46,
+   "price": 759.53,
    "breakout": 774.8,
-   "breakdown": 759.72,
+   "breakdown": 751.59,
    "target_up": 778.31,
    "target_down": 745.64,
    "levels_up": [
+    {
+     "price": 759.72,
+     "why": "Wednesday high (passed)"
+    },
     {
      "price": 770.0,
      "why": "round number"
@@ -115,17 +119,9 @@
     {
      "price": 774.8,
      "why": "day high"
-    },
-    {
-     "price": 778.31,
-     "why": "Nov 13 close"
     }
    ],
    "levels_down": [
-    {
-     "price": 759.72,
-     "why": "Wednesday high (passed)"
-    },
     {
      "price": 751.59,
      "why": "opening high"
@@ -133,16 +129,20 @@
     {
      "price": 745.64,
      "why": "intraday support"
+    },
+    {
+     "price": 738.5,
+     "why": "opening price"
     }
    ],
-   "reason": "Goldman upgrade follow-through slipping from the 774.80 high to 761 (still +3% from the open), now just above 759.72; calls 1.9x puts but options only 0.52x a full day, IV 88th pct (13-week). 51 to 49. Over 774.80 targets 778.31; under 759.72 cancels it."
+   "reason": "Goldman upgrade follow-through slipped back under the 759.72 Wednesday high (774.80 day high), still +2.8% from the open; calls 1.9x puts but options only 0.54x a full day, IV 88th pct (13-week). 49 to 46. Back over 774.80 targets 778.31; under 751.59 targets 745.64."
   },
   {
    "symbol": "NET",
    "name": "Cloudflare",
    "direction": "call",
-   "confidence": 46,
-   "price": 380.52,
+   "confidence": 45,
+   "price": 378.8,
    "breakout": 389.0,
    "breakdown": 378.0,
    "target_up": 390.33,
@@ -175,14 +175,14 @@
      "why": "52-week high, opening price"
     }
    ],
-   "reason": "Post-quantum breakout keeps fading from 389.00 to 380.5, under the 380.77 implied-move level; options still 1.9x average with calls 2.5x puts, but price trend lower. 48 to 46. Back over 389.00 targets 390.33; under 378.00 targets 370."
+   "reason": "Post-quantum breakout fading from 389.00 to 378.8, just above the 378.00 opening high; options 1.9x average with calls 2.4x puts, but price trend lower. 46 to 45. Back over 389.00 targets 390.33; under 378.00 targets 370."
   },
   {
    "symbol": "NVDA",
    "name": "Nvidia",
    "direction": "put",
    "confidence": 45,
-   "price": 149.52,
+   "price": 149.56,
    "breakout": 150.66,
    "breakdown": 149.15,
    "target_up": 151.72,
@@ -226,7 +226,7 @@
    "name": "Snowflake",
    "direction": "put",
    "confidence": 44,
-   "price": 285.99,
+   "price": 286.1,
    "breakout": 291.25,
    "breakdown": 280.55,
    "target_up": 298.75,
