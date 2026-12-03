@@ -1,16 +1,16 @@
 {
- "generated_at": 1796327513,
+ "generated_at": 1796328396,
  "date": "2026-12-03",
  "model": "claude-opus-5-5 (routine)",
- "run": "update 11:51 PT",
- "summary": "Tape flat to soft: SPY 737.39 (740.73 high), QQQ 670.00 sitting on its 670/VWAP breakdown; no new headlines found. Since 11:35: NVDA broke the 149.15 afternoon low (put up 2 to 47, next 147.45); NET reclaimed 380.77 (+1 to 45); QQQ -1 to 45 at its breakdown; CRM, MU, SNOW unchanged. IBKR data REALTIME.",
+ "run": "update 12:05 PT",
+ "summary": "Tape flat: SPY 738.00 (740.73 high), QQQ 671.00 back over its 670/VWAP breakdown; no new headlines found. Since 11:51: NVDA's break of 149.15 failed (put -2 to 45); SNOW slid to 286.91 near its 286.34 breakdown (put +2 to 44); QQQ and MU bounced (+1 each to 46); NET slipped under 380.77 (-1 to 44); CRM unchanged 58. IBKR data REALTIME.",
  "picks": [
   {
    "symbol": "CRM",
    "name": "Salesforce",
    "direction": "call",
    "confidence": 58,
-   "price": 180.93,
+   "price": 180.85,
    "breakout": 182.0,
    "breakdown": 179.95,
    "target_up": 186.45,
@@ -43,54 +43,14 @@
      "why": "earlier day high (passed)"
     }
    ],
-   "reason": "Guide-slowdown selloff reversal holding under the 182.00 high; calls 3.6x their average (options 2.9x overall), volume ~4x normal, IV cheap (45th pct). Unchanged 58. Over 182 targets 186.45 (Nov 18 low); under 179.95 targets 177.66."
-  },
-  {
-   "symbol": "NVDA",
-   "name": "Nvidia",
-   "direction": "put",
-   "confidence": 47,
-   "price": 148.45,
-   "breakout": 150.66,
-   "breakdown": 147.45,
-   "target_up": 151.72,
-   "target_down": 146.1,
-   "levels_up": [
-    {
-     "price": 149.15,
-     "why": "afternoon low (passed)"
-    },
-    {
-     "price": 149.61,
-     "why": "session VWAP (lost)"
-    },
-    {
-     "price": 150.0,
-     "why": "round number"
-    },
-    {
-     "price": 151.72,
-     "why": "Wednesday close"
-    }
-   ],
-   "levels_down": [
-    {
-     "price": 147.45,
-     "why": "morning pullback low"
-    },
-    {
-     "price": 146.1,
-     "why": "day low, opening area"
-    }
-   ],
-   "reason": "Put working: NVDA broke the 149.15 afternoon low (Wednesday low 149.22) after rolling over from 152.33, now under VWAP; options only 0.41x a full day with calls 1.8x puts, IV high (88th pct 26-week). Up 2 to 47. Under 147.45 targets the 146.10 day low; back over 150.66 cancels it."
+   "reason": "Guide-slowdown selloff reversal holding under the 182.00 high; calls 3.7x their average (options 3.0x overall), volume ~4x normal, IV cheap (44th pct 13-week). Unchanged 58. Over 182 targets 186.45 (Nov 18 low); under 179.95 targets 177.66."
   },
   {
    "symbol": "QQQ",
    "name": "Invesco QQQ Trust",
    "direction": "call",
-   "confidence": 45,
-   "price": 670.0,
+   "confidence": 46,
+   "price": 671.0,
    "breakout": 675.47,
    "breakdown": 670.0,
    "target_up": 676.49,
@@ -98,7 +58,7 @@
    "levels_up": [
     {
      "price": 671.01,
-     "why": "Dec 1 high (lost)"
+     "why": "Dec 1 high (retesting)"
     },
     {
      "price": 674.87,
@@ -127,14 +87,14 @@
      "why": "opening low"
     }
    ],
-   "reason": "QQQ drifting on the 670/VWAP area after failing at 675.47; options 0.74x a full day, puts slightly ahead of calls. Down 1 to 45 as it presses the breakdown. Over 675.47 targets 676.49; under 670 targets 666.26."
+   "reason": "QQQ held the 670/VWAP area and is back at the 671.01 Dec 1 high after failing at 675.47; options 0.76x a full day, puts slightly ahead of calls. Up 1 to 46 as the breakdown held. Over 675.47 targets 676.49; under 670 targets 666.26."
   },
   {
    "symbol": "MU",
    "name": "Micron Technology",
    "direction": "call",
-   "confidence": 45,
-   "price": 755.38,
+   "confidence": 46,
+   "price": 758.4,
    "breakout": 774.8,
    "breakdown": 751.59,
    "target_up": 778.31,
@@ -142,7 +102,7 @@
    "levels_up": [
     {
      "price": 759.72,
-     "why": "Wednesday high (lost)"
+     "why": "Wednesday high"
     },
     {
      "price": 770.0,
@@ -171,19 +131,63 @@
      "why": "opening price"
     }
    ],
-   "reason": "Goldman upgrade follow-through holding just above the 751.59 opening high (774.80 day high); calls 1.7x puts but options only 0.61x a full day, IV 91st pct (13-week). Unchanged 45. Back over 774.80 targets 778.31; under 751.59 targets 745.64."
+   "reason": "Goldman upgrade follow-through bounced off the 751.59 opening high back toward the 759.72 Wednesday high (774.80 day high); calls 1.7x puts but options only 0.63x a full day, IV 86th pct (13-week). Up 1 to 46. Back over 774.80 targets 778.31; under 751.59 targets 745.64."
+  },
+  {
+   "symbol": "NVDA",
+   "name": "Nvidia",
+   "direction": "put",
+   "confidence": 45,
+   "price": 149.16,
+   "breakout": 150.66,
+   "breakdown": 147.45,
+   "target_up": 151.72,
+   "target_down": 146.1,
+   "levels_up": [
+    {
+     "price": 149.61,
+     "why": "session VWAP"
+    },
+    {
+     "price": 150.0,
+     "why": "round number"
+    },
+    {
+     "price": 151.72,
+     "why": "Wednesday close"
+    }
+   ],
+   "levels_down": [
+    {
+     "price": 149.15,
+     "why": "afternoon low (reclaimed)"
+    },
+    {
+     "price": 147.45,
+     "why": "morning pullback low"
+    },
+    {
+     "price": 146.1,
+     "why": "day low, opening area"
+    }
+   ],
+   "reason": "NVDA bounced back to the 149.15 afternoon low it broke, still under VWAP and the 152.33 high; options only 0.42x a full day with calls 1.8x puts, IV high (88th pct 26-week). Down 2 to 45 as the break failed to follow through. Under 147.45 targets the 146.10 day low; over 150.66 cancels it."
   },
   {
    "symbol": "NET",
    "name": "Cloudflare",
    "direction": "call",
-   "confidence": 45,
-   "price": 381.31,
+   "confidence": 44,
+   "price": 380.45,
    "breakout": 389.0,
    "breakdown": 378.0,
    "target_up": 390.33,
    "target_down": 370.0,
    "levels_up": [
+    {
+     "price": 380.77,
+     "why": "implied move +4% level (lost again)"
+    },
     {
      "price": 383.84,
      "why": "prior day high"
@@ -199,10 +203,6 @@
    ],
    "levels_down": [
     {
-     "price": 380.77,
-     "why": "implied move +4% level (reclaimed)"
-    },
-    {
      "price": 378.0,
      "why": "opening high"
     },
@@ -215,14 +215,14 @@
      "why": "day low"
     }
    ],
-   "reason": "Post-quantum breakout back over 380.77 after holding the 378.00 opening high; options 2.1x average with calls 2.5x puts. Up 1 to 45. Over 383.84 the 389.00 high comes back into play (target 390.33); under 378.00 targets 370."
+   "reason": "Post-quantum breakout slipped back under 380.77 but holds the 378.00 opening high; options 2.2x average with calls 2.5x puts. Down 1 to 44. Over 383.84 the 389.00 high comes back into play (target 390.33); under 378.00 targets 370."
   },
   {
    "symbol": "SNOW",
    "name": "Snowflake",
    "direction": "put",
-   "confidence": 42,
-   "price": 288.82,
+   "confidence": 44,
+   "price": 286.91,
    "breakout": 291.25,
    "breakdown": 286.34,
    "target_up": 294.67,
@@ -259,7 +259,7 @@
      "why": "day low"
     }
    ],
-   "reason": "Failed raised-outlook gap: SNOW back under 290.30 support and slipping under the 289.24 midday high (-3% on the day, volume ~3x normal). Kept low at 42 because calls still lead (3.1x their average, 2x puts). Under 286.34 targets 282.36; back over 291.25 cancels it."
+   "reason": "Failed raised-outlook gap: SNOW slid from 288.82 to sit just above the 286.34 breakdown (-6.8% from the 307.98 high, volume ~3x normal). Up 2 to 44; kept low because calls still lead (3.2x their average, 2x puts). Under 286.34 targets 282.36; back over 291.25 cancels it."
   }
  ],
  "sources": [
