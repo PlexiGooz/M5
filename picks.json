@@ -1,16 +1,16 @@
 {
- "generated_at": 1796310421,
+ "generated_at": 1796311304,
  "date": "2026-12-03",
  "model": "claude-opus-5-5 (routine)",
- "run": "update 07:06 PT",
- "summary": "Tape firm after the 10:00 ET ISM services release: SPY 735.79 and QQQ 667.37 near day highs (QQQ broke 667.92 to 669.00). Changes: QQQ call +2 to 50 on the breakout; SNOW undercut 285.56 to 285.00 and bounced (48); CRM squeezed to 174.42 through its put cancel level then faded (42); NET put 47. All picks below 55. IBKR data REALTIME.",
+ "run": "update 07:20 PT",
+ "summary": "Risk-on tape holds: SPY 736.13 and QQQ 668.75 near day highs (QQQ tagged 669.70). Changes: NET reclaimed 371.01, so its put is cancelled and it flips to a call (48) on calls 3.8x puts; SNOW made a new low at 283.66 (put up 2 to 50); NVDA tagged 150.11 and stalled; MU 750 (+1); CRM squeezing toward 174.42 (put cut to 40). All picks below 55. IBKR data REALTIME.",
  "picks": [
   {
    "symbol": "QQQ",
    "name": "Invesco QQQ Trust",
    "direction": "call",
    "confidence": 50,
-   "price": 667.37,
+   "price": 668.75,
    "breakout": 669.0,
    "breakdown": 663.42,
    "target_up": 671.01,
@@ -47,16 +47,16 @@
      "why": "660 put wall"
     }
    ],
-   "reason": "Gap filled and broke 667.92 to 669.00 after ISM services, with SPY also at its high; options on pace for ~1.4x normal, puts and calls even. Up 2 to 50. Over 669.00 targets 671.01; under 663.42 cancels it."
+   "reason": "Holding the 669.00 breakout area after ISM services (high 669.70), with SPY at its high; options ~1.1x normal pace, puts and calls even. Held at 50. Over 669.00 targets 671.01; under 663.42 cancels it."
   },
   {
    "symbol": "SNOW",
    "name": "Snowflake",
    "direction": "put",
-   "confidence": 48,
-   "price": 289.44,
+   "confidence": 50,
+   "price": 286.06,
    "breakout": 298.75,
-   "breakdown": 285.0,
+   "breakdown": 283.66,
    "target_up": 306.0,
    "target_down": 280.82,
    "levels_up": [
@@ -79,8 +79,8 @@
    ],
    "levels_down": [
     {
-     "price": 285.0,
-     "why": "day low (opening low 285.56 undercut)"
+     "price": 283.66,
+     "why": "day low (285.00 undercut)"
     },
     {
      "price": 280.82,
@@ -95,27 +95,19 @@
      "why": "Nov 23 close"
     }
    ],
-   "reason": "Failed raised-outlook gap (-6% from the 307.98 high), but the break of 285.56 only reached 285.00 and bounced to 289; calls 1.8x puts, options ~0.9x a normal day already. Trimmed to 48. Under 285.00 targets 280.82; back over 298.75 cancels it."
+   "reason": "Failed raised-outlook gap: made a new low at 283.66 (-8% from the 307.98 high); options already 1.2x a full day, calls 1.6x puts. Up 2 to 50. Under 283.66 targets 280.82; back over 298.75 cancels it."
   },
   {
    "symbol": "NET",
    "name": "Cloudflare",
-   "direction": "put",
-   "confidence": 47,
-   "price": 367.81,
-   "breakout": 371.01,
-   "breakdown": 363.09,
-   "target_up": 378.0,
-   "target_down": 356.5,
+   "direction": "call",
+   "confidence": 48,
+   "price": 373.63,
+   "breakout": 378.0,
+   "breakdown": 370.0,
+   "target_up": 380.77,
+   "target_down": 363.09,
    "levels_up": [
-    {
-     "price": 370.0,
-     "why": "52-week high, now resistance"
-    },
-    {
-     "price": 371.01,
-     "why": "pre-market high"
-    },
     {
      "price": 378.0,
      "why": "opening high"
@@ -123,9 +115,21 @@
     {
      "price": 380.77,
      "why": "implied move +4%"
+    },
+    {
+     "price": 390.33,
+     "why": "implied move +4.5% from here"
     }
    ],
    "levels_down": [
+    {
+     "price": 371.01,
+     "why": "pre-market high (passed)"
+    },
+    {
+     "price": 370.0,
+     "why": "52-week high, reclaimed"
+    },
     {
      "price": 363.09,
      "why": "opening low"
@@ -133,28 +137,68 @@
     {
      "price": 356.5,
      "why": "pre-market retest low"
-    },
-    {
-     "price": 348.27,
-     "why": "implied move -4.6% from here"
     }
    ],
-   "reason": "Post-quantum breakout failed from 378 back under the 370 52-week high, gap (+10.6%) over 2x the implied move; but the 363.09 low held and calls are 3.9x puts, so 47. Under 363.09 targets 356.50; back over 371.01 cancels it."
+   "reason": "Post-quantum breakout reclaimed 370/371.01 after holding 363.09, which cancels the put; calls 3.8x puts, options ~0.7x a full day already. Gap over 2x the implied move keeps it at 48. Over 378.00 targets 380.77; under 370.00 cancels it."
+  },
+  {
+   "symbol": "MU",
+   "name": "Micron Technology",
+   "direction": "call",
+   "confidence": 48,
+   "price": 750.2,
+   "breakout": 756.06,
+   "breakdown": 736.01,
+   "target_up": 759.72,
+   "target_down": 731.58,
+   "levels_up": [
+    {
+     "price": 751.59,
+     "why": "opening high"
+    },
+    {
+     "price": 756.06,
+     "why": "day high"
+    },
+    {
+     "price": 759.72,
+     "why": "Wednesday high"
+    }
+   ],
+   "levels_down": [
+    {
+     "price": 745.64,
+     "why": "Nov 10 high (passed)"
+    },
+    {
+     "price": 737.89,
+     "why": "opening low"
+    },
+    {
+     "price": 736.01,
+     "why": "day low"
+    },
+    {
+     "price": 731.58,
+     "why": "Dec 1 close"
+    }
+   ],
+   "reason": "Goldman upgrade, back up to 750 in the 736-756 range with SPY at its high; calls 2.3x puts, options ~1.5x normal pace. IV 94th percentile (13-week) caps it at 48. Over 756.06 targets 759.72; under 736.01 cancels it."
   },
   {
    "symbol": "NVDA",
    "name": "Nvidia",
    "direction": "call",
    "confidence": 47,
-   "price": 148.84,
-   "breakout": 149.56,
+   "price": 148.93,
+   "breakout": 150.11,
    "breakdown": 146.1,
    "target_up": 151.72,
    "target_down": 144.61,
    "levels_up": [
     {
-     "price": 150.0,
-     "why": "round number"
+     "price": 150.11,
+     "why": "day high, 150 round number"
     },
     {
      "price": 151.67,
@@ -183,62 +227,14 @@
      "why": "implied move -4.7% this week"
     }
    ],
-   "reason": "Bounced off 146.10 and poked 149.56 but stalled under 150; calls 2x puts, options at normal pace. Huang's Senate testimony is a two-way risk and IV is at the 94th percentile, so held at 47. Over 149.56 targets 151.72 gap fill; under 146.10 cancels it."
-  },
-  {
-   "symbol": "MU",
-   "name": "Micron Technology",
-   "direction": "call",
-   "confidence": 47,
-   "price": 745.25,
-   "breakout": 756.06,
-   "breakdown": 736.01,
-   "target_up": 759.72,
-   "target_down": 731.58,
-   "levels_up": [
-    {
-     "price": 745.64,
-     "why": "Nov 10 high"
-    },
-    {
-     "price": 751.59,
-     "why": "opening high"
-    },
-    {
-     "price": 756.06,
-     "why": "day high"
-    },
-    {
-     "price": 759.72,
-     "why": "Wednesday high"
-    }
-   ],
-   "levels_down": [
-    {
-     "price": 737.89,
-     "why": "opening low"
-    },
-    {
-     "price": 736.01,
-     "why": "day low"
-    },
-    {
-     "price": 731.58,
-     "why": "Dec 1 close"
-    },
-    {
-     "price": 720.74,
-     "why": "pre-market low"
-    }
-   ],
-   "reason": "Goldman upgrade, chopping between 736 and 756 (now 745); calls 2.3x puts, options pace ~1.8x normal. IV 94th percentile (13-week) keeps it at 47. Over 756.06 targets 759.72; under 736.01 cancels it."
+   "reason": "Tagged 150.11 and slipped back to 148.9; calls 2x puts, options at normal pace. Huang's Senate testimony is a two-way risk and IV is at the 94th percentile, so held at 47. Over 150.11 targets 151.72 gap fill; under 146.10 cancels it."
   },
   {
    "symbol": "CRM",
    "name": "Salesforce",
    "direction": "put",
-   "confidence": 42,
-   "price": 171.86,
+   "confidence": 40,
+   "price": 173.11,
    "breakout": 174.42,
    "breakdown": 167.88,
    "target_up": 177.0,
@@ -279,7 +275,7 @@
      "why": "round number"
     }
    ],
-   "reason": "Guide-slowdown selloff: a squeeze took out the 173.25 cancel level to 174.42 before fading to 171.86; calls now outnumber puts and options are already 1.1x a full day. Cut to 42. Under 167.88 targets 165; over 174.42 cancels it."
+   "reason": "Guide-slowdown selloff, but it is grinding back toward the 174.42 day high; calls now outnumber puts and options are 1.2x a full day. Cut to 40. Under 167.88 targets 165; over 174.42 cancels it."
   }
  ],
  "sources": [
