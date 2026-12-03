@@ -1,16 +1,16 @@
 {
- "generated_at": 1796315796,
+ "generated_at": 1796316691,
  "date": "2026-12-03",
  "model": "claude-opus-5-5 (routine)",
- "run": "update 08:35 PT",
- "summary": "Risk-on tape firm: SPY 738.71 near its 739.56 high, QQQ 673.01 under its 674.87 high. Changes: MU reclaimed 770 with a new 774.80 high (51 to 52); NVDA is basing at 150 instead of breaking down (45 to 42, levels tightened to 149.33/150.66); CRM and NET made new highs (175.74, 383.84) and moved their breakouts. All picks below 55. IBKR data REALTIME.",
+ "run": "update 08:51 PT",
+ "summary": "Risk-on tape firm: SPY new high 739.73 (739.4), QQQ 674.3 just under its 674.87 high. Changes: NVDA broke over 150.66, put failed and flipped to a call (45); CRM broke out to a new 177.37 high (50 to 52, levels moved up); SNOW bounced to 286.3 off its low (46 to 44). All picks below 55. IBKR data REALTIME.",
  "picks": [
   {
    "symbol": "QQQ",
    "name": "Invesco QQQ Trust",
    "direction": "call",
    "confidence": 53,
-   "price": 673.01,
+   "price": 674.29,
    "breakout": 674.87,
    "breakdown": 671.01,
    "target_up": 676.49,
@@ -47,14 +47,14 @@
      "why": "opening low"
     }
    ],
-   "reason": "Breakout still pending: high 674.87 holds, price firmed to 673.0 with SPY 738.7 near its 739.56 high; options ~1.2x normal pace, calls and puts even. Stays 53. Over 674.87 targets 676.49; back under 671.01 cancels it."
+   "reason": "Breakout still pending: QQQ 674.3 just under its 674.87 high while SPY made a new 739.73 high; options ~0.8x normal pace, calls and puts even. Stays 53. Over 674.87 targets 676.49; back under 671.01 cancels it."
   },
   {
    "symbol": "NET",
    "name": "Cloudflare",
    "direction": "call",
    "confidence": 53,
-   "price": 381.23,
+   "price": 383.33,
    "breakout": 383.84,
    "breakdown": 378.0,
    "target_up": 390.33,
@@ -91,14 +91,14 @@
      "why": "opening low"
     }
    ],
-   "reason": "Post-quantum breakout edged to a new 383.84 high and holds over 378 (+15.5% on the day); options 1.3x a full day, calls 3.1x puts. Gap over 2x the implied move caps it; stays 53. Over 383.84 targets 390.33; under 378 cancels it."
+   "reason": "Post-quantum breakout holds near its 383.84 high (+16% on the day); options 1.4x a full day, calls 2.9x puts. Gap over 2x the implied move caps it; stays 53. Over 383.84 targets 390.33; under 378 cancels it."
   },
   {
    "symbol": "MU",
    "name": "Micron Technology",
    "direction": "call",
    "confidence": 52,
-   "price": 771.1,
+   "price": 771.42,
    "breakout": 774.8,
    "breakdown": 759.72,
    "target_up": 778.31,
@@ -135,30 +135,26 @@
      "why": "Nov 10 high"
     }
    ],
-   "reason": "Goldman upgrade follow-through: reclaimed 770 and made a new 774.80 high; calls 2.3x puts, options ~1.2x normal pace, IV at the 89th pct (13-week). Up 1 to 52. Over 774.80 targets 778.31; back under 759.72 cancels it."
+   "reason": "Goldman upgrade follow-through holds over 770 under the 774.80 high; calls 2.2x puts, options ~0.8x normal pace, IV at the 89th pct (13-week). Stays 52. Over 774.80 targets 778.31; back under 759.72 cancels it."
   },
   {
    "symbol": "CRM",
    "name": "Salesforce",
    "direction": "call",
-   "confidence": 50,
-   "price": 174.36,
-   "breakout": 175.74,
-   "breakdown": 173.25,
-   "target_up": 177.0,
-   "target_down": 169.6,
+   "confidence": 52,
+   "price": 176.86,
+   "breakout": 177.37,
+   "breakdown": 175.74,
+   "target_up": 179.95,
+   "target_down": 173.25,
    "levels_up": [
-    {
-     "price": 175.74,
-     "why": "new day high"
-    },
-    {
-     "price": 177.0,
-     "why": "pre-market high"
-    },
     {
      "price": 179.95,
      "why": "13-week low, now resistance"
+    },
+    {
+     "price": 182.0,
+     "why": "round number"
     },
     {
      "price": 186.45,
@@ -167,79 +163,35 @@
    ],
    "levels_down": [
     {
+     "price": 177.0,
+     "why": "pre-market high (passed)"
+    },
+    {
+     "price": 175.74,
+     "why": "earlier day high (passed)"
+    },
+    {
      "price": 173.25,
      "why": "opening high"
     },
     {
      "price": 169.6,
      "why": "opening price"
-    },
-    {
-     "price": 167.88,
-     "why": "opening low"
     }
    ],
-   "reason": "Guide-slowdown selloff reversal tagged a new 175.74 high, then eased to 174.4; options 1.8x a full day with calls 1.3x puts, volume ~4x normal, IV cheap (44th pct 13-week). Stays 50. Over 175.74 targets 177; under 173.25 cancels it."
-  },
-  {
-   "symbol": "SNOW",
-   "name": "Snowflake",
-   "direction": "put",
-   "confidence": 46,
-   "price": 283.41,
-   "breakout": 291.25,
-   "breakdown": 280.55,
-   "target_up": 298.75,
-   "target_down": 276.99,
-   "levels_up": [
-    {
-     "price": 283.66,
-     "why": "prior morning low (passed)"
-    },
-    {
-     "price": 291.25,
-     "why": "Wednesday low"
-    },
-    {
-     "price": 298.75,
-     "why": "Wednesday close"
-    },
-    {
-     "price": 305.15,
-     "why": "opening price"
-    }
-   ],
-   "levels_down": [
-    {
-     "price": 282.36,
-     "why": "earlier day low"
-    },
-    {
-     "price": 280.82,
-     "why": "Nov 30 low, 280.55 day low just under"
-    },
-    {
-     "price": 276.99,
-     "why": "Nov 27 high"
-    }
-   ],
-   "reason": "Failed raised-outlook gap (305 open to 283.4) slipped under 283.66 but no new low under 280.55; options 1.9x a full day with calls 1.7x puts, volume ~3x normal, risk-on tape holding it up. Stays 46. Under 280.55 targets 276.99; over 291.25 cancels it."
+   "reason": "Guide-slowdown selloff reversal broke 175.74 and the 177 pre-market high to a new 177.37 high; options 1.9x a full day with calls 1.3x puts, volume ~4x normal, IV cheap. Up 2 to 52. Over 177.37 targets 179.95; back under 175.74 cancels it."
   },
   {
    "symbol": "NVDA",
    "name": "Nvidia",
-   "direction": "put",
-   "confidence": 42,
-   "price": 150.14,
-   "breakout": 150.66,
-   "breakdown": 149.33,
-   "target_up": 152.16,
-   "target_down": 146.1,
+   "direction": "call",
+   "confidence": 45,
+   "price": 151.17,
+   "breakout": 152.16,
+   "breakdown": 150.0,
+   "target_up": 153.43,
+   "target_down": 149.22,
    "levels_up": [
-    {
-     "price": 150.66,
-     "why": "30-min range high"
-    },
     {
      "price": 151.72,
      "why": "gap fill to Wednesday close"
@@ -255,8 +207,12 @@
    ],
    "levels_down": [
     {
-     "price": 150.11,
-     "why": "morning high, 150 round number (passed)"
+     "price": 150.66,
+     "why": "30-min range high (passed)"
+    },
+    {
+     "price": 150.0,
+     "why": "round number"
     },
     {
      "price": 149.22,
@@ -265,13 +221,53 @@
     {
      "price": 146.27,
      "why": "opening price"
-    },
-    {
-     "price": 146.1,
-     "why": "opening low"
     }
    ],
-   "reason": "After the 152.16 top during Huang's testimony, NVDA is basing at 149.3-150.7 instead of breaking down and is back at 150; options only ~0.75x normal pace, IV at the 94th pct (52-week). Down 3 to 42. Under 149.33 targets 146.10; over 150.66 cancels the put."
+   "reason": "Put setup failed: NVDA broke over 150.66 to 151.2, so the pick flips to a call on the base at 150 with SPY at a new high; calls 2x puts but options only ~0.5x normal pace and IV 94th pct cap it at 45. Over 152.16 targets 153.43; under 150 cancels it."
+  },
+  {
+   "symbol": "SNOW",
+   "name": "Snowflake",
+   "direction": "put",
+   "confidence": 44,
+   "price": 286.34,
+   "breakout": 291.25,
+   "breakdown": 280.55,
+   "target_up": 298.75,
+   "target_down": 276.99,
+   "levels_up": [
+    {
+     "price": 291.25,
+     "why": "Wednesday low"
+    },
+    {
+     "price": 298.75,
+     "why": "Wednesday close"
+    },
+    {
+     "price": 305.15,
+     "why": "opening price"
+    }
+   ],
+   "levels_down": [
+    {
+     "price": 283.66,
+     "why": "prior morning low (reclaimed)"
+    },
+    {
+     "price": 282.36,
+     "why": "earlier day low"
+    },
+    {
+     "price": 280.82,
+     "why": "Nov 30 low, 280.55 day low just under"
+    },
+    {
+     "price": 276.99,
+     "why": "Nov 27 high"
+    }
+   ],
+   "reason": "Failed raised-outlook gap (305 open) bounced from 280.55 to 286.3 with SPY at a new high; options 1.9x a full day with calls 1.8x puts, volume ~3x normal. Down 2 to 44. Under 280.55 targets 276.99; over 291.25 cancels it."
   }
  ],
  "sources": [
