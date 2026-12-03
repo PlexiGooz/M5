@@ -1,16 +1,16 @@
 {
- "generated_at": 1796324823,
+ "generated_at": 1796325683,
  "date": "2026-12-03",
  "model": "claude-opus-5-5 (routine)",
- "run": "update 11:06 PT",
- "summary": "Tape firm: SPY 738.75 near its 740.73 high, QQQ 671.45 back over 671.01; no new headlines found. Changes: CRM reached 182 (new high), 56 to 58 with new breakout 182; SNOW put cancelled over 291.25 and flipped to a call at 46; QQQ 47 to 48, NET 45 to 46. IBKR data REALTIME.",
+ "run": "update 11:20 PT",
+ "summary": "Tape steady: SPY 738.55 just under its 740.73 high, QQQ 671.50 holding above 671.01; no new headlines found. No change since 11:06: all picks hold their levels (SNOW eased to 292.00, still over 290.30; CRM 181.79 just under the 182 breakout). IBKR data REALTIME.",
  "picks": [
   {
    "symbol": "CRM",
    "name": "Salesforce",
    "direction": "call",
    "confidence": 58,
-   "price": 181.91,
+   "price": 181.79,
    "breakout": 182.0,
    "breakdown": 179.95,
    "target_up": 186.45,
@@ -43,14 +43,14 @@
      "why": "earlier day high (passed)"
     }
    ],
-   "reason": "Guide-slowdown selloff reversal extended to a 182.00 high (round-number target reached); calls 3.3x their average (options 2.7x overall), volume ~4x normal, IV cheap (45th pct). 56 to 58. Over 182 targets 186.45 (Nov 18 low); under 179.95 targets 177.66."
+   "reason": "Guide-slowdown selloff reversal extended to a 182.00 high (round-number target reached); calls 3.3x their average (options 2.7x overall), volume ~4x normal, IV cheap (45th pct). Unchanged 58. Over 182 targets 186.45 (Nov 18 low); under 179.95 targets 177.66."
   },
   {
    "symbol": "QQQ",
    "name": "Invesco QQQ Trust",
    "direction": "call",
    "confidence": 48,
-   "price": 671.45,
+   "price": 671.5,
    "breakout": 675.47,
    "breakdown": 670.0,
    "target_up": 676.49,
@@ -87,14 +87,14 @@
      "why": "opening low"
     }
    ],
-   "reason": "QQQ reclaimed 671.01 after holding the 670/VWAP test, 675.47 day high overhead; options 0.66x a full day, puts slightly ahead of calls. 47 to 48. Over 675.47 targets 676.49; under 670 targets 666.26."
+   "reason": "QQQ reclaimed 671.01 after holding the 670/VWAP test, 675.47 day high overhead; options 0.66x a full day, puts slightly ahead of calls. Unchanged 48. Over 675.47 targets 676.49; under 670 targets 666.26."
   },
   {
    "symbol": "MU",
    "name": "Micron Technology",
    "direction": "call",
    "confidence": 46,
-   "price": 756.63,
+   "price": 757.5,
    "breakout": 774.8,
    "breakdown": 751.59,
    "target_up": 778.31,
@@ -138,7 +138,7 @@
    "name": "Cloudflare",
    "direction": "call",
    "confidence": 46,
-   "price": 381.59,
+   "price": 382.4,
    "breakout": 389.0,
    "breakdown": 378.0,
    "target_up": 390.33,
@@ -171,14 +171,14 @@
      "why": "52-week high, opening price"
     }
    ],
-   "reason": "Post-quantum breakout bounced off the 378.00 opening high back to 381.6; options 2.0x average with calls 2.4x puts. 45 to 46. Over 383.84 the 389.00 high comes back into play (target 390.33); under 378.00 targets 370."
+   "reason": "Post-quantum breakout bounced off the 378.00 opening high back to 381.6; options 2.0x average with calls 2.4x puts. Unchanged 46. Over 383.84 the 389.00 high comes back into play (target 390.33); under 378.00 targets 370."
   },
   {
    "symbol": "SNOW",
    "name": "Snowflake",
    "direction": "call",
    "confidence": 46,
-   "price": 293.24,
+   "price": 292.0,
    "breakout": 294.67,
    "breakdown": 290.3,
    "target_up": 298.75,
@@ -226,7 +226,7 @@
    "name": "Nvidia",
    "direction": "put",
    "confidence": 43,
-   "price": 149.82,
+   "price": 149.73,
    "breakout": 150.66,
    "breakdown": 149.15,
    "target_up": 151.72,
