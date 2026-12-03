@@ -1,272 +1,39 @@
-{
- "generated_at": 1796243800,
- "date": "2026-12-02",
- "model": "claude-opus-5-5 (routine)",
- "run": "update 12:36 PT",
- "summary": "Tape flat near the highs: SPY 740.26 (high 741.32), QQQ 668.31 under its 669.61 rejection, index options volume light (~0.73x); 10-year above 5% and Brent near 95 remain the backdrop. Since 12:21: MRVL slipped back under its 153.67 Tuesday close (-1), others unchanged; no fresh news, no pick at 55+. IBKR data REALTIME.",
- "picks": [
-  {
-   "symbol": "TSLA",
-   "name": "Tesla",
-   "direction": "call",
-   "confidence": 49,
-   "price": 426.87,
-   "breakout": 430.0,
-   "breakdown": 424.46,
-   "target_up": 433.6,
-   "target_down": 422.0,
-   "levels_up": [
-    {
-     "price": 427.09,
-     "why": "earlier day high, retest"
-    },
-    {
-     "price": 427.86,
-     "why": "new day high"
-    },
-    {
-     "price": 430.0,
-     "why": "round number"
-    },
-    {
-     "price": 433.6,
-     "why": "26-week high"
-    }
-   ],
-   "levels_down": [
-    {
-     "price": 426.25,
-     "why": "earlier day high (passed)"
-    },
-    {
-     "price": 425.66,
-     "why": "Tuesday high, 13-week high (passed)"
-    },
-    {
-     "price": 422.0,
-     "why": "prior day high"
-    }
-   ],
-   "reason": "Holding 426.87 just under the 427.86 day high, unchanged; options volume 1.00x with calls 1.35x puts. Over 430 targets the 433.60 26-week high; back under the 424.46 Tuesday close cancels it."
-  },
-  {
-   "symbol": "MRVL",
-   "name": "Marvell Technology",
-   "direction": "call",
-   "confidence": 44,
-   "price": 153.42,
-   "breakout": 155.58,
-   "breakdown": 151.19,
-   "target_up": 157.68,
-   "target_down": 148.9,
-   "levels_up": [
-    {
-     "price": 153.67,
-     "why": "Tuesday close, gap fill (lost again)"
-    },
-    {
-     "price": 154.88,
-     "why": "earlier rejection high"
-    },
-    {
-     "price": 155.19,
-     "why": "new day high"
-    },
-    {
-     "price": 155.58,
-     "why": "Tuesday high"
-    }
-   ],
-   "levels_down": [
-    {
-     "price": 151.19,
-     "why": "opening high"
-    },
-    {
-     "price": 148.9,
-     "why": "VWAP"
-    }
-   ],
-   "reason": "Post-earnings reversal from 144 faded to 153.42, back under the 153.67 Tuesday close, so -1; options volume 1.64x average with calls 1.69x puts still supports it. Over the 155.58 Tuesday high targets 157.68; under 151.19 cancels it."
-  },
-  {
-   "symbol": "QQQ",
-   "name": "Invesco QQQ Trust",
-   "direction": "put",
-   "confidence": 44,
-   "price": 668.31,
-   "breakout": 670.01,
-   "breakdown": 662.01,
-   "target_up": 671.01,
-   "target_down": 659.5,
-   "levels_up": [
-    {
-     "price": 669.61,
-     "why": "day high, rejection"
-    },
-    {
-     "price": 670.01,
-     "why": "gap fill to Tuesday close"
-    },
-    {
-     "price": 671.01,
-     "why": "Tuesday high"
-    },
-    {
-     "price": 676.49,
-     "why": "Nov 19 high"
-    }
-   ],
-   "levels_down": [
-    {
-     "price": 662.01,
-     "why": "day low"
-    },
-    {
-     "price": 661.76,
-     "why": "Monday high"
-    },
-    {
-     "price": 660.1,
-     "why": "implied move -1.5% today"
-    },
-    {
-     "price": 659.5,
-     "why": "Tuesday low"
-    }
-   ],
-   "reason": "Holding 668.31 just under the 669.61 rejection high with SPY near its high; options volume light (0.75x, calls 1.1x puts), unchanged. Under 662.01 targets 659.50; above 670.01 cancels it."
-  },
-  {
-   "symbol": "AVGO",
-   "name": "Broadcom",
-   "direction": "call",
-   "confidence": 42,
-   "price": 342.66,
-   "breakout": 343.88,
-   "breakdown": 340.2,
-   "target_up": 346.06,
-   "target_down": 334.93,
-   "levels_up": [
-    {
-     "price": 343.88,
-     "why": "day high"
-    },
-    {
-     "price": 346.06,
-     "why": "Tuesday high"
-    },
-    {
-     "price": 350.0,
-     "why": "round number"
-    }
-   ],
-   "levels_down": [
-    {
-     "price": 342.57,
-     "why": "earlier day high (passed)"
-    },
-    {
-     "price": 341.86,
-     "why": "Tuesday close (passed)"
-    },
-    {
-     "price": 340.2,
-     "why": "open"
-    },
-    {
-     "price": 334.93,
-     "why": "day low"
-    }
-   ],
-   "reason": "Stalled at 342.66 under the 343.88 day high; options volume very light (0.52x, calls and puts even), unchanged. Over 343.88 targets 346.06; under the 340.2 open cancels it."
-  },
-  {
-   "symbol": "AMZN",
-   "name": "Amazon",
-   "direction": "put",
-   "confidence": 37,
-   "price": 261.61,
-   "breakout": 262.96,
-   "breakdown": 260.89,
-   "target_up": 267.0,
-   "target_down": 256.99,
-   "levels_up": [
-    {
-     "price": 262.48,
-     "why": "Tuesday close, gap fill"
-    },
-    {
-     "price": 262.96,
-     "why": "Tuesday high"
-    },
-    {
-     "price": 267.0,
-     "why": "day high"
-    }
-   ],
-   "levels_down": [
-    {
-     "price": 261.41,
-     "why": "earlier day low (passed)"
-    },
-    {
-     "price": 260.89,
-     "why": "new day low"
-    },
-    {
-     "price": 256.99,
-     "why": "implied move -2.1% today"
-    }
-   ],
-   "reason": "Flat at 261.61 just above the 260.89 day low; calls 2.8x puts on 1.02x options volume, unchanged. Under 260.89 targets 256.99; over 262.96 cancels it."
-  },
-  {
-   "symbol": "NVDA",
-   "name": "Nvidia",
-   "direction": "put",
-   "confidence": 35,
-   "price": 152.41,
-   "breakout": 153.43,
-   "breakdown": 149.22,
-   "target_up": 155.43,
-   "target_down": 146.92,
-   "levels_up": [
-    {
-     "price": 152.55,
-     "why": "Monday close"
-    },
-    {
-     "price": 153.27,
-     "why": "opening high"
-    },
-    {
-     "price": 153.43,
-     "why": "day high"
-    },
-    {
-     "price": 155.43,
-     "why": "pre-market high"
-    }
-   ],
-   "levels_down": [
-    {
-     "price": 150.0,
-     "why": "round number"
-    },
-    {
-     "price": 149.22,
-     "why": "day low"
-    }
-   ],
-   "reason": "Flat at 152.41 just under the 153.27 opening high; options volume only 0.55x with calls 1.8x puts keeps it low, unchanged. Under 149.22 targets 146.92; over 153.43 cancels it."
-  }
- ],
- "sources": [
-  "IBKR market data",
-  "IBKR earnings insight: Marvell Q3 FY27 recap",
-  "https://journalarta.com/en/2026/12/02/stock-market-today-dow-futures-rise-as-nasdaq-contracts-fall/",
-  "https://piqmarkets.com/story/nasdaq-100-futures-fall-1-as-ai-share-rebound-stalls",
-  "https://premarketdaily.com/2026/12/02/marvells-soft-outlook-and-95-oil-put-nasdaq-futures-on-the-defensive/"
- ]
-}
+{"generated_at": 1796307837, "date": "2026-12-03", "model": "claude-opus-5-5 (routine)", "run": "morning",
+"summary": "Risk-off open: SPY 733.55 (-0.7%) and QQQ 662.89 (-0.5%) pre-market, VIX ~21.7 from 18.4, crypto selling off on post-quantum encryption fears, 10-year near 5% with a Dec 9 hike being priced; Nvidia CEO testifies to the Senate today. Jobless claims 8:30 ET, ISM services 10:00 ET. Leaning puts; only QQQ put rates 55+. IBKR data REALTIME.",
+"picks": [
+{"symbol": "QQQ", "name": "Invesco QQQ Trust", "direction": "put", "confidence": 55, "price": 662.89, "breakout": 666.26, "breakdown": 659.5, "target_up": 669.61, "target_down": 653.39,
+ "levels_up": [{"price": 666.26, "why": "gap fill to Wednesday close"}, {"price": 669.61, "why": "Wednesday high"}, {"price": 671.01, "why": "Dec 1 high"}, {"price": 676.49, "why": "Nov 19 high"}],
+ "levels_down": [{"price": 660.0, "why": "660 put wall (8k OI Fri)"}, {"price": 659.5, "why": "Dec 1 low"}, {"price": 653.39, "why": "Nov 30 low"}, {"price": 649.64, "why": "implied move -2% this week"}],
+ "reason": "Risk-off tape (VIX up ~18%, crypto slide, 10-year near 5%) with pre-market puts 1.45x calls and a gap only a third of the 1.4% implied move, leaving room. Under the 659.50 Dec 1 low targets 653.39; back over 666.26 gap fill cancels it. ISM services at 10:00 ET; weekly puts trade ~3% wide."},
+{"symbol": "NVDA", "name": "Nvidia", "direction": "put", "confidence": 50, "price": 146.94, "breakout": 149.22, "breakdown": 145.12, "target_up": 151.72, "target_down": 141.17,
+ "levels_up": [{"price": 147.95, "why": "pre-market bounce high"}, {"price": 150.0, "why": "round number"}, {"price": 151.67, "why": "pre-market high, gap fill to 151.72 close"}, {"price": 153.43, "why": "Wednesday high"}],
+ "levels_down": [{"price": 145.39, "why": "Nov 27 low"}, {"price": 144.61, "why": "implied move -4.7% this week"}, {"price": 141.17, "why": "Nov 25 low"}],
+ "reason": "Down 3.1% ahead of Huang's Senate testimony on China chip diversion, on heavy pre-market volume (16.9M, ~2x usual); gap about equal to the implied move. Early options flow is call-heavy (2.3x puts) and IV is at the 94th percentile, so held at 50. Under the 145.12 pre-market low targets 141.17; over 149.22 cancels it."},
+{"symbol": "MU", "name": "Micron Technology", "direction": "call", "confidence": 48, "price": 737.0, "breakout": 744.31, "breakdown": 728.03, "target_up": 759.72, "target_down": 720.74,
+ "levels_up": [{"price": 744.31, "why": "pre-market high"}, {"price": 745.64, "why": "Nov 10 high"}, {"price": 759.72, "why": "Wednesday high"}, {"price": 770.6, "why": "implied move +4.6% from here"}],
+ "levels_down": [{"price": 731.58, "why": "Dec 1 close"}, {"price": 720.74, "why": "pre-market low"}, {"price": 719.51, "why": "gap fill to Wednesday close"}, {"price": 712.79, "why": "Wednesday low"}],
+ "reason": "Goldman upgrade to buy; +2.4% is about half the implied move and early calls are 3.3x puts. Weak semis (NVDA) and the risk-off tape hold it under 50. Over the 744.31 pre-market high targets 759.72; under 728 cancels it."},
+{"symbol": "NET", "name": "Cloudflare", "direction": "call", "confidence": 48, "price": 366.17, "breakout": 371.01, "breakdown": 356.5, "target_up": 380.77, "target_down": 350.0,
+ "levels_up": [{"price": 370.0, "why": "52-week high"}, {"price": 371.01, "why": "pre-market high"}, {"price": 380.77, "why": "implied move +4% from here"}, {"price": 390.0, "why": "round number"}],
+ "levels_down": [{"price": 356.5, "why": "pre-market retest low"}, {"price": 354.0, "why": "pre-market low"}, {"price": 350.0, "why": "round number"}, {"price": 338.07, "why": "Dec 1 high, top of gap"}],
+ "reason": "Up 11% after co-signing this morning's NSA/CISA post-quantum encryption statement, with cyber peers CRWD/PANW up in sympathy and heavy pre-market volume. The gap is 2.7x the implied move and sits at the 370 52-week high, so fade risk keeps it under 50. Over 371.01 targets 380.77; under 356.50 cancels it."},
+{"symbol": "SNOW", "name": "Snowflake", "direction": "call", "confidence": 47, "price": 315.06, "breakout": 317.87, "breakdown": 306.0, "target_up": 323.63, "target_down": 301.9,
+ "levels_up": [{"price": 317.87, "why": "pre-market shelf"}, {"price": 323.63, "why": "pre-market consolidation high"}, {"price": 326.85, "why": "pre-market high"}, {"price": 330.27, "why": "Oct 29 close"}],
+ "levels_down": [{"price": 310.3, "why": "pre-market pivot"}, {"price": 306.57, "why": "Dec 1 high, pre-market low 306"}, {"price": 301.9, "why": "Wednesday high"}, {"price": 298.75, "why": "gap fill to Wednesday close"}],
+ "reason": "Raised outlook after Wednesday's close, +5.5% (1.2x the implied move), but already faded from 326.85 to a 306 pre-market low before bouncing; risk-off tape. Over 317.87 targets 323.63; under 306 cancels it."},
+{"symbol": "CRM", "name": "Salesforce", "direction": "put", "confidence": 44, "price": 175.25, "breakout": 177.0, "breakdown": 170.99, "target_up": 179.91, "target_down": 165.0,
+ "levels_up": [{"price": 177.0, "why": "pre-market high"}, {"price": 179.95, "why": "13-week low, now resistance"}, {"price": 182.51, "why": "Nov 19 low"}, {"price": 192.37, "why": "gap fill to Wednesday close"}],
+ "levels_down": [{"price": 170.99, "why": "pre-market low"}, {"price": 169.29, "why": "implied move -3.4% from here"}, {"price": 165.0, "why": "round number"}],
+ "reason": "Down 8.9% despite a beat and raise (EPS 4.14 vs 3.24) as the Q4 guide slows to 8-10% growth and cRPO to ~9%; broke the 179.95 13-week low on heavy pre-market volume. The gap is 2.6x the implied move (fade risk), so only 44. Under 170.99 targets 165; over 177 cancels it."}
+],
+"sources": ["IBKR market data", "IBKR earnings insight: Salesforce Q3 FY27 recap",
+ "https://x.com/marketsday/status/2128468503271526590",
+ "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html",
+ "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-snowflake-five-below-131033861.html",
+ "https://quantmirror.org/news/nvidia-stock-premarket-today-nvda-drops-below-149-before-senate-hearing-ff25fff9",
+ "https://www.tradingkey.com/analysis/stocks/us-stocks/262333276-us-pre-market-trump-jensen-huang-nvidia-ai-chips-xau-wti-oil-gold-btc-eth-adp-tradingkey",
+ "https://www.gurufocus.com/news/9237339/cloudflare-net-stock-jumps-103-premarket-postquantum-encryption-push",
+ "https://www.gurufocus.com/news/9237414/net-cybersecurity-stocks-surge-as-postquantum-encryption-warning-heats-up",
+ "https://home.saxo/content/articles/macro/market-quick-take---jensen-huang-senate-hearing-bessent-katayama-meeting-in-focus---3-december-2026-03122026",
+ "https://www.tipranks.com/news/treasury-yields-above-5-test-u-s-stocks-ahead-of-ism-services-data-and-jobless-claims",
+ "https://www.actionforex.com/action-insight/market-overview/662973-bitcoin-crashes-on-cryptography-fears-five-market-levels-to-watch-for-spillover/"]}
