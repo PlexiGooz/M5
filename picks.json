@@ -1,21 +1,109 @@
 {
- "generated_at": 1796312208,
+ "generated_at": 1796313118,
  "date": "2026-12-03",
  "model": "claude-opus-5-5 (routine)",
- "run": "update 07:36 PT",
- "summary": "Risk-on tape firm: SPY 736.81 (high 737.23) and QQQ 669.81 broke 669 to 670.59. Changes: QQQ breakout triggered (call up 2 to 52); MU cleared 756.06 to 759.38 (up 1 to 49); SNOW undercut 283.66 to 282.36, breakdown moved there; NET, NVDA, CRM unchanged. All picks below 55. IBKR data REALTIME.",
+ "run": "update 07:51 PT",
+ "summary": "Risk-on tape eased: SPY 735.49 off its 737.23 high, QQQ 669.07 back under 669.61. Changes: NET broke 378 to 380.65 (up 4 to 52); SNOW made a new low 281.57 (up 2 to 52); QQQ breakout faded (down 2 to 50); MU stalled under 759.72 (down 2 to 47); CRM poked 174.78 (down 2 to 38); NVDA unchanged. All picks below 55. IBKR data REALTIME.",
  "picks": [
+  {
+   "symbol": "SNOW",
+   "name": "Snowflake",
+   "direction": "put",
+   "confidence": 52,
+   "price": 282.14,
+   "breakout": 298.75,
+   "breakdown": 281.57,
+   "target_up": 306.0,
+   "target_down": 276.99,
+   "levels_up": [
+    {
+     "price": 282.36,
+     "why": "earlier day low (passed)"
+    },
+    {
+     "price": 283.66,
+     "why": "prior morning low (passed)"
+    },
+    {
+     "price": 291.25,
+     "why": "Wednesday low"
+    },
+    {
+     "price": 298.75,
+     "why": "Wednesday close"
+    }
+   ],
+   "levels_down": [
+    {
+     "price": 280.82,
+     "why": "Nov 30 low"
+    },
+    {
+     "price": 276.99,
+     "why": "Nov 27 high"
+    },
+    {
+     "price": 271.27,
+     "why": "Nov 23 close"
+    }
+   ],
+   "reason": "Failed raised-outlook gap: broke 282.36 to a new low at 281.57 and is holding near it; options 1.55x a full day already (calls 1.7x puts, likely bottom-fishing). Up 2 to 52 on the new low. Under 281.57 targets 276.99; back over 298.75 cancels it."
+  },
+  {
+   "symbol": "NET",
+   "name": "Cloudflare",
+   "direction": "call",
+   "confidence": 52,
+   "price": 379.42,
+   "breakout": 380.77,
+   "breakdown": 378.0,
+   "target_up": 390.33,
+   "target_down": 370.0,
+   "levels_up": [
+    {
+     "price": 380.77,
+     "why": "implied move +4%, 380.65 day high just under"
+    },
+    {
+     "price": 390.33,
+     "why": "implied move +4.5% from here"
+    }
+   ],
+   "levels_down": [
+    {
+     "price": 378.0,
+     "why": "opening high (passed)"
+    },
+    {
+     "price": 371.01,
+     "why": "pre-market high (passed)"
+    },
+    {
+     "price": 370.0,
+     "why": "52-week high, reclaimed"
+    },
+    {
+     "price": 363.09,
+     "why": "opening low"
+    }
+   ],
+   "reason": "Post-quantum breakout cleared the 378 opening high to 380.65 (+15% on the day); options already a full day's average with calls 3.7x puts. Gap over 2x the implied move caps it; up 4 to 52. Over 380.77 targets 390.33; back under 378 cancels it."
+  },
   {
    "symbol": "QQQ",
    "name": "Invesco QQQ Trust",
    "direction": "call",
-   "confidence": 52,
-   "price": 669.81,
+   "confidence": 50,
+   "price": 669.07,
    "breakout": 670.59,
    "breakdown": 666.26,
    "target_up": 671.01,
    "target_down": 663.42,
    "levels_up": [
+    {
+     "price": 669.61,
+     "why": "Wednesday high (lost)"
+    },
     {
      "price": 670.59,
      "why": "day high"
@@ -31,10 +119,6 @@
    ],
    "levels_down": [
     {
-     "price": 669.61,
-     "why": "Wednesday high (passed)"
-    },
-    {
      "price": 667.92,
      "why": "prior day high this morning (passed)"
     },
@@ -47,67 +131,23 @@
      "why": "660 put wall"
     }
    ],
-   "reason": "Broke 669.00 and cleared the 669.61 Wednesday high (day high 670.59) with SPY at its high 737.23; options ~1.15x normal pace, calls and puts even. Up 2 to 52. Over 670.59 targets 671.01; back under 666.26 cancels it."
-  },
-  {
-   "symbol": "SNOW",
-   "name": "Snowflake",
-   "direction": "put",
-   "confidence": 50,
-   "price": 284.32,
-   "breakout": 298.75,
-   "breakdown": 282.36,
-   "target_up": 306.0,
-   "target_down": 280.82,
-   "levels_up": [
-    {
-     "price": 283.66,
-     "why": "prior morning low (passed)"
-    },
-    {
-     "price": 291.25,
-     "why": "Wednesday low"
-    },
-    {
-     "price": 298.75,
-     "why": "Wednesday close"
-    },
-    {
-     "price": 307.98,
-     "why": "opening high"
-    }
-   ],
-   "levels_down": [
-    {
-     "price": 282.36,
-     "why": "day low"
-    },
-    {
-     "price": 280.82,
-     "why": "Nov 30 low"
-    },
-    {
-     "price": 276.99,
-     "why": "Nov 27 high"
-    },
-    {
-     "price": 271.27,
-     "why": "Nov 23 close"
-    }
-   ],
-   "reason": "Failed raised-outlook gap: undercut 283.66 to a new low at 282.36 and bounced to 284.3; options 1.4x a full day already, calls 1.6x puts. Held at 50. Under 282.36 targets 280.82; back over 298.75 cancels it."
+   "reason": "Breakout to 670.59 did not hold: back to 669.07, under the 669.61 Wednesday high, with SPY off its 737.23 high to 735.49; options ~1.2x normal pace, calls and puts even. Down 2 to 50. Over 670.59 targets 671.01; under 666.26 cancels it."
   },
   {
    "symbol": "MU",
    "name": "Micron Technology",
    "direction": "call",
-   "confidence": 49,
-   "price": 755.9,
+   "confidence": 47,
+   "price": 753.54,
    "breakout": 759.72,
    "breakdown": 745.64,
    "target_up": 770.0,
    "target_down": 737.89,
    "levels_up": [
+    {
+     "price": 756.06,
+     "why": "morning high (lost)"
+    },
     {
      "price": 759.72,
      "why": "Wednesday high (759.38 day high just under)"
@@ -123,10 +163,6 @@
    ],
    "levels_down": [
     {
-     "price": 756.06,
-     "why": "morning high (passed)"
-    },
-    {
      "price": 751.59,
      "why": "opening high (passed)"
     },
@@ -139,58 +175,14 @@
      "why": "opening low"
     }
    ],
-   "reason": "Goldman upgrade: cleared 756.06 to 759.38, stalling just under the 759.72 Wednesday high; calls 2.3x puts, options ~1.3x normal pace. IV 95th percentile (13-week) caps it; up 1 to 49. Over 759.72 targets 770; under 745.64 cancels it."
-  },
-  {
-   "symbol": "NET",
-   "name": "Cloudflare",
-   "direction": "call",
-   "confidence": 48,
-   "price": 373.4,
-   "breakout": 378.0,
-   "breakdown": 370.0,
-   "target_up": 380.77,
-   "target_down": 363.09,
-   "levels_up": [
-    {
-     "price": 378.0,
-     "why": "opening high"
-    },
-    {
-     "price": 380.77,
-     "why": "implied move +4%"
-    },
-    {
-     "price": 390.33,
-     "why": "implied move +4.5% from here"
-    }
-   ],
-   "levels_down": [
-    {
-     "price": 371.01,
-     "why": "pre-market high (passed)"
-    },
-    {
-     "price": 370.0,
-     "why": "52-week high, reclaimed"
-    },
-    {
-     "price": 363.09,
-     "why": "opening low"
-    },
-    {
-     "price": 356.5,
-     "why": "pre-market retest low"
-    }
-   ],
-   "reason": "Post-quantum breakout holding 373 above reclaimed 370/371.01; calls 3.7x puts, options ~0.85x a full day already. Gap over 2x the implied move keeps it at 48. Over 378.00 targets 380.77; under 370.00 cancels it."
+   "reason": "Goldman upgrade, but stalled at 759.38 under the 759.72 Wednesday high and slipped back to 753.5; calls 2.2x puts, options ~1.3x normal pace, IV 95th percentile. Down 2 to 47. Over 759.72 targets 770; under 745.64 cancels it."
   },
   {
    "symbol": "NVDA",
    "name": "Nvidia",
    "direction": "call",
    "confidence": 47,
-   "price": 149.04,
+   "price": 148.87,
    "breakout": 150.11,
    "breakdown": 146.1,
    "target_up": 151.72,
@@ -227,25 +219,21 @@
      "why": "implied move -4.7% this week"
     }
    ],
-   "reason": "Tagged 150.11 and holding 149; calls 2x puts, options a bit under normal pace. Huang's Senate testimony is a two-way risk and IV is at the 94th percentile (52-week), so held at 47. Over 150.11 targets 151.72 gap fill; under 146.10 cancels it."
+   "reason": "Holding 149 under the 150.11 day high; calls 1.9x puts, options a bit under normal pace. Huang's Senate testimony is a two-way risk and IV is at the 94th percentile (52-week), so held at 47. Over 150.11 targets 151.72 gap fill; under 146.10 cancels it."
   },
   {
    "symbol": "CRM",
    "name": "Salesforce",
    "direction": "put",
-   "confidence": 40,
-   "price": 172.88,
-   "breakout": 174.42,
+   "confidence": 38,
+   "price": 173.28,
+   "breakout": 174.78,
    "breakdown": 167.88,
    "target_up": 177.0,
    "target_down": 165.0,
    "levels_up": [
     {
-     "price": 173.25,
-     "why": "opening high"
-    },
-    {
-     "price": 174.42,
+     "price": 174.78,
      "why": "day high"
     },
     {
@@ -259,6 +247,10 @@
    ],
    "levels_down": [
     {
+     "price": 173.25,
+     "why": "opening high (passed)"
+    },
+    {
      "price": 170.99,
      "why": "pre-market low (passed)"
     },
@@ -269,13 +261,9 @@
     {
      "price": 167.88,
      "why": "opening low"
-    },
-    {
-     "price": 165.0,
-     "why": "round number"
     }
    ],
-   "reason": "Guide-slowdown selloff, but holding 173 just under the 174.42 day high; calls slightly outnumber puts, options 1.3x a full day. Held at 40. Under 167.88 targets 165; over 174.42 cancels it."
+   "reason": "Guide-slowdown selloff keeps bouncing: poked through 174.42 to a 174.78 high, now 173.3; options 1.5x a full day with calls 1.2x puts. Down 2 to 38. Under 167.88 targets 165; over 174.78 cancels it."
   }
  ],
  "sources": [
