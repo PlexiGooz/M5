@@ -1,23 +1,23 @@
 {
- "generated_at": 1796412072,
+ "generated_at": 1796412953,
  "date": "2026-12-04",
  "model": "claude-opus-5-5 (routine)",
- "run": "update 11:20 PT",
- "summary": "Tech-led selloff still easing: SPY 729.57 (range 727.45-736.20), QQQ 657.32 bouncing off its 653.56 low; IBKR data REALTIME; Fed decision Dec 9. Since 11:05: QQQ and AMD reclaimed nearby levels (each put -1 to 45, levels moved to the downside list); S eased to 32.02 under its 32.20 high; CRWV, NVDA, IWM unchanged.",
+ "run": "update 11:35 PT",
+ "summary": "Tech-led selloff stabilizing: SPY 729.39 (range 727.45-736.20), QQQ 657.14 holding over its 653.56 low; IBKR data REALTIME; Fed decision Dec 9. Since 11:20: no change beyond S tagging a new 32.23 high (breakout raised to it); all confidences held.",
  "picks": [
   {
    "symbol": "S",
    "name": "SentinelOne",
    "direction": "call",
    "confidence": 50,
-   "price": 32.02,
-   "breakout": 32.2,
+   "price": 32.05,
+   "breakout": 32.23,
    "breakdown": 30.0,
    "target_up": 32.5,
    "target_down": 29.21,
    "levels_up": [
     {
-     "price": 32.2,
+     "price": 32.23,
      "why": "day high, new 52-week high"
     },
     {
@@ -47,14 +47,14 @@
      "why": "round number, opening price"
     }
    ],
-   "reason": "Q3 beat (EPS 0.11 vs 0.09); new 32.20 high then holding 32.02 just over the 32.00 breakout, options 46.9K vs 14K average (~4.5x pace, calls 2:1), held at 50, kept under 55 on thin option liquidity. Over 32.20 targets 32.50; under 30.00 cancels."
+   "reason": "Q3 beat (EPS 0.11 vs 0.09); tagged a new 32.23 high and holds 32.05 over the 32.00 breakout, options 48K vs 14K average (~4.5x pace, calls 2:1), held at 50, kept under 55 on thin option liquidity. Over 32.23 targets 32.50; under 30.00 cancels."
   },
   {
    "symbol": "CRWV",
    "name": "CoreWeave",
    "direction": "put",
    "confidence": 48,
-   "price": 48.63,
+   "price": 48.39,
    "breakout": 49.01,
    "breakdown": 46.98,
    "target_up": 50.83,
@@ -98,7 +98,7 @@
    "name": "Invesco QQQ Trust",
    "direction": "put",
    "confidence": 45,
-   "price": 657.32,
+   "price": 657.14,
    "breakout": 661.31,
    "breakdown": 653.56,
    "target_up": 663.93,
@@ -138,7 +138,7 @@
    "name": "Advanced Micro Devices",
    "direction": "put",
    "confidence": 45,
-   "price": 453.7,
+   "price": 453.38,
    "breakout": 457.74,
    "breakdown": 441.35,
    "target_up": 466.0,
@@ -182,7 +182,7 @@
    "name": "Nvidia",
    "direction": "put",
    "confidence": 44,
-   "price": 139.11,
+   "price": 139.22,
    "breakout": 141.18,
    "breakdown": 136.51,
    "target_up": 144.0,
@@ -222,7 +222,7 @@
    "name": "iShares Russell 2000 ETF",
    "direction": "call",
    "confidence": 44,
-   "price": 276.39,
+   "price": 276.12,
    "breakout": 278.25,
    "breakdown": 275.55,
    "target_up": 280.0,
