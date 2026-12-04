@@ -1,16 +1,16 @@
 {
- "generated_at": 1796411186,
+ "generated_at": 1796412072,
  "date": "2026-12-04",
  "model": "claude-opus-5-5 (routine)",
- "run": "update 11:05 PT",
- "summary": "Tech-led selloff still easing: SPY 728.90 (range 727.45-736.20), QQQ 656.11 holding above its 653.56 low; IBKR data REALTIME; Fed decision Dec 9. Since 10:50: S broke its 32.00 breakout to a new 32.20 high (call +2 to 50, breakout raised to 32.20); QQQ dipped back under 656.20 (level moved up); others unchanged.",
+ "run": "update 11:20 PT",
+ "summary": "Tech-led selloff still easing: SPY 729.57 (range 727.45-736.20), QQQ 657.32 bouncing off its 653.56 low; IBKR data REALTIME; Fed decision Dec 9. Since 11:05: QQQ and AMD reclaimed nearby levels (each put -1 to 45, levels moved to the downside list); S eased to 32.02 under its 32.20 high; CRWV, NVDA, IWM unchanged.",
  "picks": [
   {
    "symbol": "S",
    "name": "SentinelOne",
    "direction": "call",
    "confidence": 50,
-   "price": 32.16,
+   "price": 32.02,
    "breakout": 32.2,
    "breakdown": 30.0,
    "target_up": 32.5,
@@ -47,14 +47,14 @@
      "why": "round number, opening price"
     }
    ],
-   "reason": "Q3 beat (EPS 0.11 vs 0.09); broke 32.00 to a new 32.20 high against the weak tape, options 43.9K vs 14K average (~4.5x pace, calls 2:1), up 2 to 50 but kept under 55 on thin option liquidity. Over 32.20 targets 32.50; under 30.00 cancels."
+   "reason": "Q3 beat (EPS 0.11 vs 0.09); new 32.20 high then holding 32.02 just over the 32.00 breakout, options 46.9K vs 14K average (~4.5x pace, calls 2:1), held at 50, kept under 55 on thin option liquidity. Over 32.20 targets 32.50; under 30.00 cancels."
   },
   {
    "symbol": "CRWV",
    "name": "CoreWeave",
    "direction": "put",
    "confidence": 48,
-   "price": 48.23,
+   "price": 48.63,
    "breakout": 49.01,
    "breakdown": 46.98,
    "target_up": 50.83,
@@ -91,27 +91,19 @@
      "why": "round number"
     }
    ],
-   "reason": "Neocloud names hit hardest by the OpenAI report; steady at 48.23 over the 47.94 Dec 1 low, puts still lead calls 132K to 111K (~0.9x normal pace), held at 48. Under 46.98 targets 46.60 then 45; back over 49.01 cancels."
+   "reason": "Neocloud names hit hardest by the OpenAI report; bouncing to 48.63 but still under the 49.01 Dec 2 low, puts lead calls 135K to 119K (~0.85x normal pace), held at 48. Under 46.98 targets 46.60 then 45; back over 49.01 cancels."
   },
   {
    "symbol": "QQQ",
    "name": "Invesco QQQ Trust",
    "direction": "put",
-   "confidence": 46,
-   "price": 656.11,
+   "confidence": 45,
+   "price": 657.32,
    "breakout": 661.31,
    "breakdown": 653.56,
    "target_up": 663.93,
    "target_down": 650.0,
    "levels_up": [
-    {
-     "price": 656.2,
-     "why": "earlier breakdown level (passed)"
-    },
-    {
-     "price": 657.25,
-     "why": "morning breakdown level (passed)"
-    },
     {
      "price": 662.01,
      "why": "Dec 2 low"
@@ -123,6 +115,14 @@
    ],
    "levels_down": [
     {
+     "price": 657.25,
+     "why": "morning breakdown level (regained)"
+    },
+    {
+     "price": 656.2,
+     "why": "earlier breakdown level (regained)"
+    },
+    {
      "price": 653.39,
      "why": "Nov 30 low, just under 653.56 day low"
     },
@@ -131,23 +131,19 @@
      "why": "round number, implied move -1.4%"
     }
    ],
-   "reason": "OpenAI revenue miss plus negative payrolls; QQQ's undercut of 653.56 failed and it holds 656.11, flow balanced (calls 3.11M vs puts 2.85M, ~0.95x pace), held at 46. Under 653.56 targets 650; over 661.31 cancels."
+   "reason": "OpenAI revenue miss plus negative payrolls; QQQ's undercut of 653.56 failed and it bounced back over 657.25 to 657.32, flow balanced (calls 3.31M vs puts 3.05M, ~0.9x pace), down 1 to 45. Under 653.56 targets 650; over 661.31 cancels."
   },
   {
    "symbol": "AMD",
    "name": "Advanced Micro Devices",
    "direction": "put",
-   "confidence": 46,
-   "price": 451.38,
+   "confidence": 45,
+   "price": 453.7,
    "breakout": 457.74,
    "breakdown": 441.35,
    "target_up": 466.0,
    "target_down": 434.68,
    "levels_up": [
-    {
-     "price": 452.08,
-     "why": "Dec 2 low (lost again)"
-    },
     {
      "price": 457.74,
      "why": "pre-market low"
@@ -163,6 +159,10 @@
    ],
    "levels_down": [
     {
+     "price": 452.08,
+     "why": "Dec 2 low (regained)"
+    },
+    {
      "price": 443.9,
      "why": "implied move -4.1%"
     },
@@ -175,14 +175,14 @@
      "why": "Dec 1 low"
     }
    ],
-   "reason": "AI-chip selloff on the OpenAI report; AMD's bounce stalled and it slipped back under the 452.08 Dec 2 low to 451.38, options ~0.9x pace (calls 300K vs puts 240K), held at 46. Under 441.35 targets 434.68; over 457.74 cancels."
+   "reason": "AI-chip selloff on the OpenAI report; AMD bounced back over the 452.08 Dec 2 low to 453.70, options ~0.85x pace (calls 315K vs puts 253K), down 1 to 45. Under 441.35 targets 434.68; over 457.74 cancels."
   },
   {
    "symbol": "NVDA",
    "name": "Nvidia",
    "direction": "put",
    "confidence": 44,
-   "price": 138.98,
+   "price": 139.11,
    "breakout": 141.18,
    "breakdown": 136.51,
    "target_up": 144.0,
@@ -215,14 +215,14 @@
      "why": "implied move -3.4%"
     }
    ],
-   "reason": "OpenAI revenue miss: NVDA steady at 138.98, over its 138.84 pre-market low after bouncing off 136.51; calls lead puts 2.39M to 1.49M (~1.0x pace) and IV is at the 97th pct, held at 44. Under 136.51 targets 135; over 141.18 cancels."
+   "reason": "OpenAI revenue miss: NVDA steady at 139.11, over its 138.84 pre-market low after bouncing off 136.51; calls lead puts 2.55M to 1.55M (~0.9x pace) and IV is at the 97th pct, held at 44. Under 136.51 targets 135; over 141.18 cancels."
   },
   {
    "symbol": "IWM",
    "name": "iShares Russell 2000 ETF",
    "direction": "call",
    "confidence": 44,
-   "price": 276.34,
+   "price": 276.39,
    "breakout": 278.25,
    "breakdown": 275.55,
    "target_up": 280.0,
@@ -259,7 +259,7 @@
      "why": "Nov 30 low"
     }
    ],
-   "reason": "Rotation trade on lower yields, but small caps stay under the 276.71 Thursday close at 276.34 (low 275.71), flow put-led (677K vs 526K, ~0.9x pace), held at 44. Over 278.25 targets 280; under 275.55 cancels."
+   "reason": "Rotation trade on lower yields, but small caps stay under the 276.71 Thursday close at 276.39 (low 275.71), flow put-led (714K vs 555K, ~0.85x pace), held at 44. Over 278.25 targets 280; under 275.55 cancels."
   }
  ],
  "sources": [
