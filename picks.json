@@ -1,36 +1,283 @@
-{"generated_at": 1796395006, "date": "2026-12-04", "model": "claude-opus-5-5 (routine)", "run": "update 06:35 PT",
-"summary": "Tech risk-off after the OpenAI revenue-miss report and a -6K November payroll print, but QQQ bounced off the open (662.59, +0.4% from the 659.71 pre-market mark) while SPY holds 735 and IWM stays green; IBKR data REALTIME, Fed decision Dec 9. Since the morning run: AMD and CRWV broke their breakdowns (puts working, levels moved), S ran through every upside level to 31.79 on heavy call flow, QQQ put cut to 52 on the opening bounce, NVDA put cut to 42 on call-heavy flow.",
-"picks": [
-{"symbol": "AMD", "name": "Advanced Micro Devices", "direction": "put", "confidence": 54, "price": 455.19, "breakout": 466.0, "breakdown": 452.08, "target_up": 470.94, "target_down": 443.9,
- "levels_up": [{"price": 467.66, "why": "Dec 1 high"}, {"price": 470.94, "why": "pre-market high"}, {"price": 480.0, "why": "round number"}, {"price": 490.43, "why": "gap fill to Thursday close"}],
- "levels_down": [{"price": 452.08, "why": "Dec 2 low"}, {"price": 443.9, "why": "implied move -4.1%"}, {"price": 434.68, "why": "Dec 1 low"}],
- "reason": "AI-chip selloff on the OpenAI report: faded from the 466 open through the 457.74 pre-market low to a new day low (455). Put volume leads calls 22K to 18K; gap still ~1.4x implied (stretched). Under 452.08 targets 443.90; back over 466 cancels."},
-{"symbol": "QQQ", "name": "Invesco QQQ Trust", "direction": "put", "confidence": 52, "price": 662.59, "breakout": 664.44, "breakdown": 657.25, "target_up": 666.26, "target_down": 653.39,
- "levels_up": [{"price": 666.26, "why": "Dec 2 close"}, {"price": 672.16, "why": "gap fill to Thursday close"}],
- "levels_down": [{"price": 662.01, "why": "Dec 2 low (passed)"}, {"price": 653.39, "why": "Nov 30 low"}, {"price": 650.0, "why": "round number, implied move -1.4%"}, {"price": 644.34, "why": "Nov 19 low"}],
- "reason": "OpenAI revenue miss plus negative payrolls, but QQQ bounced from the 660.08 opening low back over the Dec 2 low, so the put is weaker (cut from 56). Puts lead calls 174K to 159K. Under 657.25 targets 653.39; over 664.44 pre-market high cancels."},
-{"symbol": "IWM", "name": "iShares Russell 2000 ETF", "direction": "call", "confidence": 52, "price": 277.5, "breakout": 278.25, "breakdown": 275.55, "target_up": 280.0, "target_down": 273.63,
- "levels_up": [{"price": 280.0, "why": "round number, implied move +1.1%"}, {"price": 282.2, "why": "Nov 12 high"}, {"price": 283.79, "why": "Nov 9 high"}],
- "levels_down": [{"price": 276.71, "why": "Thursday close"}, {"price": 275.55, "why": "post-payrolls pre-market low"}, {"price": 273.63, "why": "Dec 3 low"}, {"price": 272.28, "why": "Nov 30 low"}],
- "reason": "Rotation trade on lower yields: small caps green while QQQ is red, poked through the Dec 2 high to 278.25. Option flow flipped call-heavy (52K calls vs 37K puts) and IV is cheap (19th pct). Over 278.25 day high targets 280."},
-{"symbol": "S", "name": "SentinelOne", "direction": "call", "confidence": 50, "price": 31.45, "breakout": 31.79, "breakdown": 30.31, "target_up": 33.0, "target_down": 29.21,
- "levels_up": [{"price": 31.79, "why": "day high, new 52-week high"}, {"price": 32.0, "why": "round number"}, {"price": 33.0, "why": "round number"}],
- "levels_down": [{"price": 30.48, "why": "implied move +4.8% (passed)"}, {"price": 30.31, "why": "pre-market high (passed)"}, {"price": 30.0, "why": "round number (passed)"}, {"price": 29.21, "why": "opening price"}],
- "reason": "Q3 beat (EPS 0.11 vs 0.09) squeezed through the pre-market high to 31.79 (+18%); options volume already ~60% of a full day, call-led (5.8K vs 2.9K). Very stretched vs implied and IV 91st pct, so only 50. Over 31.79 targets 33; under 30.31 targets 29.21."},
-{"symbol": "CRWV", "name": "CoreWeave", "direction": "put", "confidence": 50, "price": 48.65, "breakout": 50.83, "breakdown": 47.94, "target_up": 52.11, "target_down": 46.6,
- "levels_up": [{"price": 49.01, "why": "Dec 2 low (passed)"}, {"price": 50.0, "why": "round number"}, {"price": 50.83, "why": "day high"}, {"price": 51.49, "why": "pre-market high"}],
- "levels_down": [{"price": 47.94, "why": "Dec 1 low"}, {"price": 46.6, "why": "implied move -5.9%"}, {"price": 45.0, "why": "round number"}],
- "reason": "Neocloud names hit hardest by the OpenAI report: opened 50.52 and broke the 49.35 pre-market low and 49.01 Dec 2 low, sitting at the day low. Put-led flow (11K puts vs 8K calls); gap stretched ~1.6x+ implied. Under 47.94 targets 46.60."},
-{"symbol": "NVDA", "name": "Nvidia", "direction": "put", "confidence": 42, "price": 140.4, "breakout": 141.18, "breakdown": 138.79, "target_up": 144.0, "target_down": 135.0,
- "levels_up": [{"price": 141.17, "why": "Nov 25 low, day high 141.18"}, {"price": 144.0, "why": "pre-market shelf before 8:55 drop"}, {"price": 145.34, "why": "pre-market high"}, {"price": 146.09, "why": "Thursday low"}],
- "levels_down": [{"price": 138.84, "why": "pre-market low, day low 138.79"}, {"price": 135.0, "why": "round number"}, {"price": 134.54, "why": "implied move -3.4%"}],
- "reason": "OpenAI revenue miss and Huang testimony headlines, but the 2.2x-implied gap is holding: undercut the pre-market low to 138.79 and bounced, with call volume leading puts 311K to 200K (cut from 44). Under 138.79 targets 135; over 141.18 cancels."}
-],
-"sources": ["IBKR market data",
-"https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
-"https://www.tipranks.com/news/stock-market-today-dec-4-markets-await-jobs-report-openai-revenue-miss-weighs-on-sentiment",
-"https://investinglive.com/technical-analysis/morning-kickstart-it-s-jobs-friday-nvidia-stocks-slide-after-huang-s-senate-hearing/",
-"https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html",
-"https://www.benzinga.com/trading-ideas/movers/26/12/63862626/why-sentinelone-shares-are-trading-higher-by-around-14-here-are-20-stocks-moving-premarket",
-"https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-"https://leprivatebanker.com/2026/12/04/us-payrolls-unexpectedly-fall-6000-in-november-as-revisions-cut-78000-jobs-and-treasury-yields-drop-ahead-of-the-fed/"]}
+{
+ "generated_at": 1796395886,
+ "date": "2026-12-04",
+ "model": "claude-opus-5-5 (routine)",
+ "run": "update 06:50 PT",
+ "summary": "Tech selloff deepening: QQQ lost the 657.25 breakdown to 656.20 and SPY slid from 736.20 to 731, put volume leading in both (QQQ 519K puts vs 412K calls); IWM flat at 277. IBKR data REALTIME; Fed decision Dec 9. Since 06:35: AMD hit its 443.90 target, QQQ, NVDA and CRWV broke their breakdowns (puts raised slightly, levels moved), S faded from 31.90 to 30.84 (call cut to 47), IWM call cut to 49 on the weaker tape.",
+ "picks": [
+  {
+   "symbol": "QQQ",
+   "name": "Invesco QQQ Trust",
+   "direction": "put",
+   "confidence": 55,
+   "price": 656.96,
+   "breakout": 660.08,
+   "breakdown": 656.2,
+   "target_up": 663.93,
+   "target_down": 653.39,
+   "levels_up": [
+    {
+     "price": 657.25,
+     "why": "morning breakdown level (passed)"
+    },
+    {
+     "price": 662.01,
+     "why": "Dec 2 low"
+    },
+    {
+     "price": 666.26,
+     "why": "Dec 2 close"
+    },
+    {
+     "price": 672.16,
+     "why": "gap fill to Thursday close"
+    }
+   ],
+   "levels_down": [
+    {
+     "price": 653.39,
+     "why": "Nov 30 low"
+    },
+    {
+     "price": 650.0,
+     "why": "round number, implied move -1.4%"
+    },
+    {
+     "price": 644.34,
+     "why": "Nov 19 low"
+    }
+   ],
+   "reason": "OpenAI revenue miss plus negative payrolls: the opening bounce failed at 663.93 and QQQ broke 657.25 to a new day low; puts lead calls 519K to 412K and SPY is weakening too (raised from 52). Under 656.20 targets 653.39; back over 660.08 cancels."
+  },
+  {
+   "symbol": "AMD",
+   "name": "Advanced Micro Devices",
+   "direction": "put",
+   "confidence": 52,
+   "price": 444.26,
+   "breakout": 452.08,
+   "breakdown": 443.59,
+   "target_up": 457.74,
+   "target_down": 434.68,
+   "levels_up": [
+    {
+     "price": 452.08,
+     "why": "Dec 2 low (passed)"
+    },
+    {
+     "price": 457.74,
+     "why": "pre-market low"
+    },
+    {
+     "price": 466.0,
+     "why": "opening high, day high"
+    },
+    {
+     "price": 470.94,
+     "why": "pre-market high"
+    }
+   ],
+   "levels_down": [
+    {
+     "price": 443.9,
+     "why": "implied move -4.1%, day low 443.59"
+    },
+    {
+     "price": 434.68,
+     "why": "Dec 1 low"
+    },
+    {
+     "price": 430.0,
+     "why": "round number"
+    }
+   ],
+   "reason": "AI-chip selloff on the OpenAI report reached the 443.90 target (low 443.59); puts lead calls 75K to 58K, but the move is now over 2x implied, so trimmed to 52. Under 443.59 targets 434.68 Dec 1 low; back over 452.08 cancels."
+  },
+  {
+   "symbol": "CRWV",
+   "name": "CoreWeave",
+   "direction": "put",
+   "confidence": 52,
+   "price": 48.2,
+   "breakout": 50.83,
+   "breakdown": 47.84,
+   "target_up": 52.11,
+   "target_down": 46.6,
+   "levels_up": [
+    {
+     "price": 49.01,
+     "why": "Dec 2 low (passed)"
+    },
+    {
+     "price": 50.0,
+     "why": "round number"
+    },
+    {
+     "price": 50.83,
+     "why": "day high"
+    },
+    {
+     "price": 51.49,
+     "why": "pre-market high"
+    }
+   ],
+   "levels_down": [
+    {
+     "price": 47.94,
+     "why": "Dec 1 low, day low 47.84"
+    },
+    {
+     "price": 46.6,
+     "why": "implied move -5.9%"
+    },
+    {
+     "price": 45.0,
+     "why": "round number"
+    }
+   ],
+   "reason": "Neocloud names hit hardest by the OpenAI report: tagged 47.84 under the Dec 1 low, and put volume now leads calls 35K to 22K (raised from 50). Gap stretched vs implied. Under 47.84 targets 46.60; over 50.83 cancels."
+  },
+  {
+   "symbol": "IWM",
+   "name": "iShares Russell 2000 ETF",
+   "direction": "call",
+   "confidence": 49,
+   "price": 277.11,
+   "breakout": 278.25,
+   "breakdown": 275.55,
+   "target_up": 280.0,
+   "target_down": 273.63,
+   "levels_up": [
+    {
+     "price": 280.0,
+     "why": "round number, implied move +1.1%"
+    },
+    {
+     "price": 282.2,
+     "why": "Nov 12 high"
+    },
+    {
+     "price": 283.79,
+     "why": "Nov 9 high"
+    }
+   ],
+   "levels_down": [
+    {
+     "price": 276.71,
+     "why": "Thursday close"
+    },
+    {
+     "price": 275.55,
+     "why": "post-payrolls pre-market low"
+    },
+    {
+     "price": 273.63,
+     "why": "Dec 3 low"
+    },
+    {
+     "price": 272.28,
+     "why": "Nov 30 low"
+    }
+   ],
+   "reason": "Rotation trade on lower yields kept small caps near flat while QQQ falls, and flow is still call-led (122K vs 93K) with cheap IV, but it stalled under the 278.25 day high as SPY slid (cut from 52). Over 278.25 targets 280; under 275.55 cancels."
+  },
+  {
+   "symbol": "S",
+   "name": "SentinelOne",
+   "direction": "call",
+   "confidence": 47,
+   "price": 30.84,
+   "breakout": 31.9,
+   "breakdown": 30.31,
+   "target_up": 33.0,
+   "target_down": 29.21,
+   "levels_up": [
+    {
+     "price": 31.79,
+     "why": "earlier high, 52-week high area"
+    },
+    {
+     "price": 31.9,
+     "why": "day high, new 52-week high"
+    },
+    {
+     "price": 32.0,
+     "why": "round number"
+    },
+    {
+     "price": 33.0,
+     "why": "round number"
+    }
+   ],
+   "levels_down": [
+    {
+     "price": 30.48,
+     "why": "implied move +4.8% (passed)"
+    },
+    {
+     "price": 30.31,
+     "why": "pre-market high (passed)"
+    },
+    {
+     "price": 30.0,
+     "why": "round number (passed)"
+    },
+    {
+     "price": 29.21,
+     "why": "opening price"
+    }
+   ],
+   "reason": "Q3 beat (EPS 0.11 vs 0.09) squeezed to 31.90 but faded to 30.84 as the tape weakened; options volume ~same as a full day, call-led (10K vs 4K). Stretched vs implied, cut to 47. Over 31.90 targets 33; under 30.31 targets 29.21."
+  },
+  {
+   "symbol": "NVDA",
+   "name": "Nvidia",
+   "direction": "put",
+   "confidence": 44,
+   "price": 138.96,
+   "breakout": 141.18,
+   "breakdown": 138.33,
+   "target_up": 144.0,
+   "target_down": 135.0,
+   "levels_up": [
+    {
+     "price": 138.84,
+     "why": "pre-market low (passed)"
+    },
+    {
+     "price": 141.17,
+     "why": "Nov 25 low, day high 141.18"
+    },
+    {
+     "price": 144.0,
+     "why": "pre-market shelf before 8:55 drop"
+    },
+    {
+     "price": 145.34,
+     "why": "pre-market high"
+    }
+   ],
+   "levels_down": [
+    {
+     "price": 135.0,
+     "why": "round number"
+    },
+    {
+     "price": 134.54,
+     "why": "implied move -3.4%"
+    }
+   ],
+   "reason": "OpenAI revenue miss and Huang testimony headlines: lost the 138.84 pre-market low to 138.33, but call volume still leads puts 598K to 400K and IV is 97th pct, so only 44 (up from 42). Under 138.33 targets 135; over 141.18 cancels."
+  }
+ ],
+ "sources": [
+  "IBKR market data",
+  "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
+  "https://www.tipranks.com/news/stock-market-today-dec-4-markets-await-jobs-report-openai-revenue-miss-weighs-on-sentiment",
+  "https://investinglive.com/technical-analysis/morning-kickstart-it-s-jobs-friday-nvidia-stocks-slide-after-huang-s-senate-hearing/",
+  "https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html",
+  "https://www.benzinga.com/trading-ideas/movers/26/12/63862626/why-sentinelone-shares-are-trading-higher-by-around-14-here-are-20-stocks-moving-premarket",
+  "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+  "https://leprivatebanker.com/2026/12/04/us-payrolls-unexpectedly-fall-6000-in-november-as-revisions-cut-78000-jobs-and-treasury-yields-drop-ahead-of-the-fed/"
+ ]
+}
