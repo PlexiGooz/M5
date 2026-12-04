@@ -1,21 +1,25 @@
 {
- "generated_at": 1796397689,
+ "generated_at": 1796398576,
  "date": "2026-12-04",
  "model": "claude-opus-5-5 (routine)",
- "run": "update 07:20 PT",
- "summary": "Tech selloff paused at fresh lows: SPY hit 728.92 and QQQ 653.66 (within a dime of the 653.39 target) then bounced to 731.45/656.44; puts still lead (SPY 1.68M puts vs 1.25M calls); IBKR data REALTIME; Fed decision Dec 9. Since 07:06: QQQ near its target so trimmed to 54, NVDA and CRWV made new lows (breakdowns moved to 137.47/47.47, NVDA put 47), S slipped under its 30.31 breakdown (call cut to 41), IWM flow flipped put-led (46), AMD bounced off 443.30 (51).",
+ "run": "update 07:35 PT",
+ "summary": "Tech still heavy: SPY 729.99 near its 728.92 low, QQQ 655.11 above its 653.66 low, puts lead (SPY 1.99M puts vs 1.48M calls); IBKR data REALTIME; Fed decision Dec 9. Since 07:20: CRWV and NVDA made new lows (breakdowns moved to 46.98/136.51), IWM slipped under Thursday's close, S lost 30.00 so the call setup is failing (cut to 36); QQQ and AMD unchanged.",
  "picks": [
   {
    "symbol": "QQQ",
    "name": "Invesco QQQ Trust",
    "direction": "put",
    "confidence": 54,
-   "price": 656.44,
+   "price": 655.11,
    "breakout": 657.25,
    "breakdown": 653.66,
    "target_up": 660.08,
    "target_down": 650.0,
    "levels_up": [
+    {
+     "price": 656.2,
+     "why": "earlier breakdown (passed)"
+    },
     {
      "price": 657.25,
      "why": "morning breakdown level"
@@ -31,10 +35,6 @@
    ],
    "levels_down": [
     {
-     "price": 656.2,
-     "why": "earlier breakdown (passed, retaken)"
-    },
-    {
      "price": 653.39,
      "why": "Nov 30 low"
     },
@@ -47,19 +47,23 @@
      "why": "Nov 19 low"
     }
    ],
-   "reason": "OpenAI revenue miss plus negative payrolls: QQQ fell to 653.66, a dime above the 653.39 target, then bounced; puts still lead calls 1.11M to 0.99M, options ~1.8x normal pace (trimmed from 56 after the bounce). Under 653.66 targets 650; back over 657.25 cancels."
+   "reason": "OpenAI revenue miss plus negative payrolls: QQQ holding just above the 653.66 low with puts leading calls 1.30M to 1.16M, options ~1.6x normal pace (held 54). Under 653.66 targets 650; back over 657.25 cancels."
   },
   {
    "symbol": "CRWV",
    "name": "CoreWeave",
    "direction": "put",
    "confidence": 54,
-   "price": 47.72,
+   "price": 47.1,
    "breakout": 49.01,
-   "breakdown": 47.47,
+   "breakdown": 46.98,
    "target_up": 50.83,
-   "target_down": 46.6,
+   "target_down": 45.0,
    "levels_up": [
+    {
+     "price": 47.47,
+     "why": "earlier low (passed)"
+    },
     {
      "price": 47.94,
      "why": "Dec 1 low (passed)"
@@ -71,10 +75,6 @@
     {
      "price": 50.0,
      "why": "round number"
-    },
-    {
-     "price": 50.83,
-     "why": "day high"
     }
    ],
    "levels_down": [
@@ -87,14 +87,14 @@
      "why": "round number"
     }
    ],
-   "reason": "Neocloud names hit hardest by the OpenAI report: new low 47.47 under the Dec 1 low, puts lead calls 65K to 40K, options ~2x normal pace (held 54). Gap stretched vs implied. Under 47.47 targets 46.60; back over 49.01 cancels."
+   "reason": "Neocloud names hit hardest by the OpenAI report: another new low 46.98, puts lead calls 73K to 48K, options ~1.8x normal pace (held 54, gap stretched vs implied). Under 46.98 targets 46.60 then 45; back over 49.01 cancels."
   },
   {
    "symbol": "AMD",
    "name": "Advanced Micro Devices",
    "direction": "put",
    "confidence": 51,
-   "price": 446.51,
+   "price": 445.45,
    "breakout": 452.08,
    "breakdown": 443.3,
    "target_up": 457.74,
@@ -131,21 +131,21 @@
      "why": "round number"
     }
    ],
-   "reason": "AI-chip selloff on the OpenAI report; 443.30 low held and it bounced to 446.51, puts barely lead (120K vs 113K) and the move is over 2x implied, so trimmed to 51. Under 443.30 targets 434.68 Dec 1 low; back over 452.08 cancels."
+   "reason": "AI-chip selloff on the OpenAI report; 443.30 low still holding, puts barely lead (131K vs 128K) and the move is over 2x implied, so held at 51. Under 443.30 targets 434.68 Dec 1 low; back over 452.08 cancels."
   },
   {
    "symbol": "NVDA",
    "name": "Nvidia",
    "direction": "put",
    "confidence": 47,
-   "price": 137.65,
+   "price": 137.16,
    "breakout": 141.18,
-   "breakdown": 137.47,
+   "breakdown": 136.51,
    "target_up": 144.0,
    "target_down": 135.0,
    "levels_up": [
     {
-     "price": 138.12,
+     "price": 137.47,
      "why": "earlier low (passed)"
     },
     {
@@ -171,19 +171,23 @@
      "why": "implied move -3.4%"
     }
    ],
-   "reason": "OpenAI revenue miss: another new low 137.47, but calls still lead puts 981K to 681K and IV is 96th pct, so only 47 (up from 46). Under 137.47 targets 135; over 141.18 cancels."
+   "reason": "OpenAI revenue miss: new low 136.51, but calls still lead puts 1.17M to 0.80M and IV is 96th pct, so held at 47. Under 136.51 targets 135; over 141.18 cancels."
   },
   {
    "symbol": "IWM",
    "name": "iShares Russell 2000 ETF",
    "direction": "call",
    "confidence": 46,
-   "price": 276.72,
+   "price": 276.54,
    "breakout": 278.25,
    "breakdown": 275.55,
    "target_up": 280.0,
    "target_down": 273.63,
    "levels_up": [
+    {
+     "price": 276.71,
+     "why": "Thursday close (passed)"
+    },
     {
      "price": 278.25,
      "why": "day high"
@@ -195,17 +199,9 @@
     {
      "price": 282.2,
      "why": "Nov 12 high"
-    },
-    {
-     "price": 283.79,
-     "why": "Nov 9 high"
     }
    ],
    "levels_down": [
-    {
-     "price": 276.71,
-     "why": "Thursday close"
-    },
     {
      "price": 275.55,
      "why": "post-payrolls pre-market low"
@@ -219,22 +215,26 @@
      "why": "Nov 30 low"
     }
    ],
-   "reason": "Rotation trade on lower yields keeps small caps flat at Thursday's close and the 275.55 low held, but options flow flipped put-led (258K vs 231K), so cut to 46. Over 278.25 targets 280; under 275.55 cancels."
+   "reason": "Rotation trade on lower yields, but small caps slipped under Thursday's close and flow stays put-led (308K vs 256K); 275.55 low held, so held at 46. Over 278.25 targets 280; under 275.55 cancels."
   },
   {
    "symbol": "S",
    "name": "SentinelOne",
    "direction": "call",
-   "confidence": 41,
-   "price": 30.22,
-   "breakout": 31.9,
-   "breakdown": 30.0,
-   "target_up": 33.0,
-   "target_down": 29.21,
+   "confidence": 36,
+   "price": 29.82,
+   "breakout": 30.31,
+   "breakdown": 29.21,
+   "target_up": 31.9,
+   "target_down": 28.65,
    "levels_up": [
     {
+     "price": 30.0,
+     "why": "round number, opening price (passed)"
+    },
+    {
      "price": 30.31,
-     "why": "pre-market high (passed)"
+     "why": "pre-market high"
     },
     {
      "price": 30.48,
@@ -243,17 +243,9 @@
     {
      "price": 31.9,
      "why": "day high, new 52-week high"
-    },
-    {
-     "price": 33.0,
-     "why": "round number"
     }
    ],
    "levels_down": [
-    {
-     "price": 30.0,
-     "why": "round number, opening price"
-    },
     {
      "price": 29.21,
      "why": "earlier support"
@@ -263,7 +255,7 @@
      "why": "day low"
     }
    ],
-   "reason": "Q3 beat (EPS 0.11 vs 0.09) squeezed to 31.90 but slipped under the 30.31 pre-market high with the tape; options flow still heavy and call-led (13.7K vs 5.2K, already 1.35x a full day). Cut to 41. Over 31.90 targets 33; under 30.00 targets 29.21."
+   "reason": "Q3 beat (EPS 0.11 vs 0.09) squeezed to 31.90 but has now lost 30.00 with the tape; flow still call-led (14.5K vs 5.5K, ~1.4x a full day), so call setup is failing: cut to 36. Back over 30.31 targets 31.90; under 29.21 targets 28.65."
   }
  ],
  "sources": [
