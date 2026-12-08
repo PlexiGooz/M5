@@ -1,267 +1,29 @@
-{
- "generated_at": 1796417487,
- "date": "2026-12-04",
- "model": "claude-opus-5-5 (routine)",
- "run": "update 12:50 PT",
- "summary": "Small bounce in the last 10 minutes of a tech-led selloff: SPY 728.54 (low 725.66), QQQ 655.21 (low 652.06), no new lows; IBKR data REALTIME; Fed decision Dec 9. Since 12:35: QQQ bounced to 655.21 above 653.39 (45), NVDA/IWM off lows (44/41), S lost 32.00 (49); other levels unchanged.",
- "picks": [
-  {
-   "symbol": "S",
-   "name": "SentinelOne",
-   "direction": "call",
-   "confidence": 49,
-   "price": 31.95,
-   "breakout": 32.5,
-   "breakdown": 30.0,
-   "target_up": 33.0,
-   "target_down": 29.21,
-   "levels_up": [
-    {
-     "price": 32.0,
-     "why": "round number, morning breakout (passed)"
-    },
-    {
-     "price": 32.3,
-     "why": "day high, new 52-week high"
-    },
-    {
-     "price": 32.5,
-     "why": "round number"
-    },
-    {
-     "price": 33.0,
-     "why": "round number"
-    }
-   ],
-   "levels_down": [
-    {
-     "price": 31.0,
-     "why": "round number"
-    },
-    {
-     "price": 30.0,
-     "why": "round number, opening price"
-    }
-   ],
-   "reason": "Q3 beat (EPS 0.11 vs 0.09); faded from the 32.30 52-week high to 31.95, under 32.00, options 57K vs 14K average (~4x, calls 2.5:1), down 2 to 49, under 55 on thin option liquidity. Over 32.50 targets 33; under 30.00 cancels."
-  },
-  {
-   "symbol": "CRWV",
-   "name": "CoreWeave",
-   "direction": "put",
-   "confidence": 49,
-   "price": 47.88,
-   "breakout": 49.01,
-   "breakdown": 46.98,
-   "target_up": 50.83,
-   "target_down": 45.0,
-   "levels_up": [
-    {
-     "price": 47.94,
-     "why": "Dec 1 low (passed)"
-    },
-    {
-     "price": 49.01,
-     "why": "Dec 2 low"
-    },
-    {
-     "price": 50.0,
-     "why": "round number"
-    },
-    {
-     "price": 50.83,
-     "why": "day high"
-    }
-   ],
-   "levels_down": [
-    {
-     "price": 46.98,
-     "why": "day low"
-    },
-    {
-     "price": 46.6,
-     "why": "implied move -5.9%"
-    },
-    {
-     "price": 45.0,
-     "why": "round number"
-    }
-   ],
-   "reason": "Neocloud names hit hardest by the OpenAI report; still pinned under the 47.94 Dec 1 low at 47.88, puts lead calls 160K to 139K (~0.75x normal pace), unchanged at 49. Under 46.98 targets 46.60 then 45; back over 49.01 cancels."
-  },
-  {
-   "symbol": "AMD",
-   "name": "Advanced Micro Devices",
-   "direction": "put",
-   "confidence": 46,
-   "price": 451.32,
-   "breakout": 457.74,
-   "breakdown": 441.35,
-   "target_up": 466.0,
-   "target_down": 434.68,
-   "levels_up": [
-    {
-     "price": 452.08,
-     "why": "Dec 2 low (lost again)"
-    },
-    {
-     "price": 457.74,
-     "why": "pre-market low"
-    },
-    {
-     "price": 460.0,
-     "why": "round number"
-    },
-    {
-     "price": 466.0,
-     "why": "opening high, day high"
-    }
-   ],
-   "levels_down": [
-    {
-     "price": 443.9,
-     "why": "implied move -4.1%"
-    },
-    {
-     "price": 441.35,
-     "why": "day low"
-    },
-    {
-     "price": 434.68,
-     "why": "Dec 1 low"
-    }
-   ],
-   "reason": "AI-chip selloff on the OpenAI report; AMD holding under the 452.08 Dec 2 low at 451.32, options ~0.8x pace (calls 375K vs puts 304K), unchanged at 46. Under 441.35 targets 434.68; over 457.74 cancels."
-  },
-  {
-   "symbol": "QQQ",
-   "name": "Invesco QQQ Trust",
-   "direction": "put",
-   "confidence": 45,
-   "price": 655.21,
-   "breakout": 661.31,
-   "breakdown": 652.06,
-   "target_up": 663.93,
-   "target_down": 650.0,
-   "levels_up": [
-    {
-     "price": 657.25,
-     "why": "morning breakdown level (passed)"
-    },
-    {
-     "price": 662.01,
-     "why": "Dec 2 low"
-    },
-    {
-     "price": 663.93,
-     "why": "day high, opening high"
-    }
-   ],
-   "levels_down": [
-    {
-     "price": 653.39,
-     "why": "Nov 30 low (undercut, reclaimed)"
-    },
-    {
-     "price": 652.06,
-     "why": "day low"
-    },
-    {
-     "price": 650.0,
-     "why": "round number, implied move -1.4%"
-    }
-   ],
-   "reason": "OpenAI revenue miss plus negative payrolls; QQQ bounced from the 652.06 low back over the 653.39 Nov 30 low to 655.21 (SPY 728.54 off 725.66), flow ~0.9x pace (calls 4.14M vs puts 3.92M), down 1 to 45 on the bounce. Under 652.06 targets 650; over 661.31 cancels."
-  },
-  {
-   "symbol": "NVDA",
-   "name": "Nvidia",
-   "direction": "put",
-   "confidence": 44,
-   "price": 138.16,
-   "breakout": 141.18,
-   "breakdown": 136.51,
-   "target_up": 144.0,
-   "target_down": 135.0,
-   "levels_up": [
-    {
-     "price": 138.84,
-     "why": "pre-market low (passed)"
-    },
-    {
-     "price": 141.17,
-     "why": "Nov 25 low, day high 141.18"
-    },
-    {
-     "price": 144.0,
-     "why": "pre-market shelf before 8:55 drop"
-    }
-   ],
-   "levels_down": [
-    {
-     "price": 137.47,
-     "why": "earlier low"
-    },
-    {
-     "price": 135.0,
-     "why": "round number"
-    },
-    {
-     "price": 134.54,
-     "why": "implied move -3.4%"
-    }
-   ],
-   "reason": "OpenAI revenue miss: NVDA bounced to 138.16 from 136.51 but stays under its 138.84 pre-market low; calls lead puts 3.17M to 1.92M (~0.85x pace), IV at the 96th pct, down 1 to 44. Under 136.51 targets 135; over 141.18 cancels."
-  },
-  {
-   "symbol": "IWM",
-   "name": "iShares Russell 2000 ETF",
-   "direction": "put",
-   "confidence": 41,
-   "price": 276.37,
-   "breakout": 276.71,
-   "breakdown": 275.25,
-   "target_up": 278.25,
-   "target_down": 273.63,
-   "levels_up": [
-    {
-     "price": 276.71,
-     "why": "Thursday close"
-    },
-    {
-     "price": 278.25,
-     "why": "day high"
-    }
-   ],
-   "levels_down": [
-    {
-     "price": 275.55,
-     "why": "post-payrolls pre-market low"
-    },
-    {
-     "price": 275.25,
-     "why": "day low"
-    },
-    {
-     "price": 273.63,
-     "why": "Dec 3 low"
-    },
-    {
-     "price": 272.28,
-     "why": "Nov 30 low"
-    }
-   ],
-   "reason": "Rotation call failed earlier; IWM bounced from the 275.25 low to 276.37, just under the 276.71 Thursday close, puts lead 859K to 648K (~0.75x pace), down 1 to 41. Under 275.25 targets 273.63; over 276.71 cancels."
-  }
- ],
- "sources": [
-  "IBKR market data",
-  "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
-  "https://www.tipranks.com/news/stock-market-today-dec-4-markets-await-jobs-report-openai-revenue-miss-weighs-on-sentiment",
-  "https://investinglive.com/technical-analysis/morning-kickstart-it-s-jobs-friday-nvidia-stocks-slide-after-huang-s-senate-hearing/",
-  "https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html",
-  "https://www.benzinga.com/trading-ideas/movers/26/12/63862626/why-sentinelone-shares-are-trading-higher-by-around-14-here-are-20-stocks-moving-premarket",
-  "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-  "https://leprivatebanker.com/2026/12/04/us-payrolls-unexpectedly-fall-6000-in-november-as-revisions-cut-78000-jobs-and-treasury-yields-drop-ahead-of-the-fed/"
- ]
-}
+{"generated_at": 1796739736, "date": "2026-12-08", "model": "claude-opus-5-5 (routine)", "run": "morning",
+"summary": "IBKR unavailable, prices from web search (pre-market quotes and Monday closes, not real-time). Futures up about 0.5-0.9% as AI names bounce after a four-day tech selloff, but the bounce is fragile: VIX 23, 10-year yield above 5%, FOMC decision Wed 2:00 PM ET and Nvidia's delayed 10-Q deadline Wed; all picks kept under 55 for lack of real-time data.",
+"picks": [
+{"symbol": "TSLA", "name": "Tesla", "direction": "put", "confidence": 50, "price": 362.60, "breakout": 368.12, "breakdown": 358.00, "target_up": 375.00, "target_down": 350.00,
+ "levels_up": [{"price": 368.12, "why": "Monday close, gap fill"}, {"price": 375.00, "why": "Baird new price target"}, {"price": 380.00, "why": "JPMorgan price target, round number"}],
+ "levels_down": [{"price": 358.00, "why": "Monday intraday low"}, {"price": 350.00, "why": "round number"}, {"price": 340.00, "why": "round number"}],
+ "reason": "SpaceX merger talks collapsed (Mon, -10.4% on ~2x volume) and fresh downgrades this morning (Baird to Neutral, BNP to Sell); down another ~1.5% pre-market against rising futures. Under 358 targets 350; back over 368.12 cancels."},
+{"symbol": "NVDA", "name": "Nvidia", "direction": "call", "confidence": 47, "price": 133.13, "breakout": 135.00, "breakdown": 130.87, "target_up": 138.81, "target_down": 127.50,
+ "levels_up": [{"price": 135.00, "why": "round number"}, {"price": 136.51, "why": "Dec 4 low"}, {"price": 138.81, "why": "Dec 4 close, gap fill"}],
+ "levels_down": [{"price": 130.87, "why": "Monday close"}, {"price": 130.00, "why": "round number"}, {"price": 125.00, "why": "round number"}],
+ "reason": "Oversold bounce (+1.8% pre-market) after a 16% four-day slide on the late 10-Q; the filing deadline (Wed) and FOMC (Wed 2 PM ET) can reverse it and the bounce was already fading pre-market. Over 135 targets 138.81; under 130.87 cancels."},
+{"symbol": "QQQ", "name": "Invesco QQQ Trust", "direction": "call", "confidence": 46, "price": 649.90, "breakout": 652.06, "breakdown": 644.16, "target_up": 655.00, "target_down": 640.00,
+ "levels_up": [{"price": 652.06, "why": "Dec 4 low"}, {"price": 655.00, "why": "round number, Dec 4 late-day level"}, {"price": 662.01, "why": "Dec 2 low"}],
+ "levels_down": [{"price": 644.16, "why": "Monday close, gap fill"}, {"price": 640.00, "why": "round number"}, {"price": 635.00, "why": "round number"}],
+ "reason": "Nasdaq 100 futures +0.9% after two tech selloffs (QQQ -1.6% Mon); price estimated from Monday close plus futures. VIX 23 and 10-year above 5% cap it before tomorrow's Fed. Over 652.06 targets 655; under 644.16 cancels."},
+{"symbol": "AMD", "name": "Advanced Micro Devices", "direction": "call", "confidence": 44, "price": 428.69, "breakout": 434.68, "breakdown": 420.00, "target_up": 441.35, "target_down": 410.00,
+ "levels_up": [{"price": 434.68, "why": "Dec 1 low"}, {"price": 441.35, "why": "Dec 4 low"}, {"price": 451.14, "why": "Dec 4 close, gap fill"}],
+ "levels_down": [{"price": 420.00, "why": "round number"}, {"price": 410.00, "why": "round number"}, {"price": 400.00, "why": "round number"}],
+ "reason": "Chip rebound with Nvidia after AMD fell ~5% Mon with no company news; price is Monday close, pre-market not confirmed. Over 434.68 targets 441.35; under 420 cancels."},
+{"symbol": "ORCL", "name": "Oracle", "direction": "put", "confidence": 43, "price": 96.60, "breakout": 97.52, "breakdown": 94.80, "target_up": 100.00, "target_down": 92.27,
+ "levels_up": [{"price": 97.52, "why": "Dec 4 close"}, {"price": 100.00, "why": "round number"}],
+ "levels_down": [{"price": 94.80, "why": "Monday close, gap fill"}, {"price": 92.27, "why": "52-week low, Monday low"}, {"price": 90.00, "why": "round number"}],
+ "reason": "Record CDS spreads and cloud-funding fears; bouncing pre-market with AI names, fade candidate under Friday's 97.52 close. Earnings Dec 14. Under 94.80 targets the 92.27 52-week low; over 97.52 cancels."},
+{"symbol": "COGT", "name": "Cogent Biosciences", "direction": "put", "confidence": 40, "price": 27.55, "breakout": 30.00, "breakdown": 27.00, "target_up": 32.50, "target_down": 25.00,
+ "levels_up": [{"price": 30.00, "why": "round number"}, {"price": 32.50, "why": "round number"}, {"price": 35.00, "why": "round number, half-gap fill"}],
+ "levels_down": [{"price": 27.00, "why": "round number"}, {"price": 25.00, "why": "round number"}, {"price": 22.50, "why": "round number"}],
+ "reason": "Down ~28% pre-market on an FDA safety requirement for bezuclastinib (fresh catalyst, NDA action date Dec 30); gap is very stretched and options are thin, so kept low. Under 27 targets 25; over 30 cancels."}
+],
+"sources": ["Web search (IBKR unavailable)", "https://www.benzinga.com/markets/tech/26/12/63947350/nvidia-stock-is-gaining-tuesday-whats-going-on", "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-8-2026/", "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-tesla-and-spacex-call-off-historic-merger-sending-tesla-stock-tumbling-10/", "https://www.tipranks.com/news/spcx-vs-tsla-which-elon-musk-stock-has-more-upside-after-merger-collapse", "https://theweekendspread.substack.com/p/the-close-monday-december-7-2026", "https://www.heygotrade.com/en/news/amd-amd-stock-news-december-8-2026/", "https://www.gurufocus.com/news/9242604/oracle-stocks-fall-369-as-record-cds-spreads-shadow-december-14-results", "https://mlq.ai/news/nvidia-rebounds-24-premarket-as-cogent-sinks-20-on-an-fda-safety-plan/", "https://www.rttnews.com/story.aspx?Id=3721350", "https://leprivatebanker.com/2026/12/08/nvidia-climbs-2-premarket-after-a-16-four-day-slide-lifting-stock-futures-as-the-10-year-yield-holds-above-5/", "https://www.tradingview.com/news/seekingalpha:7cc0e1d3c094b:0-futures-rebound-as-two-day-fed-meeting-begins/"]}
