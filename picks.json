@@ -1,29 +1,259 @@
-{"generated_at": 1796739736, "date": "2026-12-08", "model": "claude-opus-5-5 (routine)", "run": "morning",
-"summary": "IBKR unavailable, prices from web search (pre-market quotes and Monday closes, not real-time). Futures up about 0.5-0.9% as AI names bounce after a four-day tech selloff, but the bounce is fragile: VIX 23, 10-year yield above 5%, FOMC decision Wed 2:00 PM ET and Nvidia's delayed 10-Q deadline Wed; all picks kept under 55 for lack of real-time data.",
-"picks": [
-{"symbol": "TSLA", "name": "Tesla", "direction": "put", "confidence": 50, "price": 362.60, "breakout": 368.12, "breakdown": 358.00, "target_up": 375.00, "target_down": 350.00,
- "levels_up": [{"price": 368.12, "why": "Monday close, gap fill"}, {"price": 375.00, "why": "Baird new price target"}, {"price": 380.00, "why": "JPMorgan price target, round number"}],
- "levels_down": [{"price": 358.00, "why": "Monday intraday low"}, {"price": 350.00, "why": "round number"}, {"price": 340.00, "why": "round number"}],
- "reason": "SpaceX merger talks collapsed (Mon, -10.4% on ~2x volume) and fresh downgrades this morning (Baird to Neutral, BNP to Sell); down another ~1.5% pre-market against rising futures. Under 358 targets 350; back over 368.12 cancels."},
-{"symbol": "NVDA", "name": "Nvidia", "direction": "call", "confidence": 47, "price": 133.13, "breakout": 135.00, "breakdown": 130.87, "target_up": 138.81, "target_down": 127.50,
- "levels_up": [{"price": 135.00, "why": "round number"}, {"price": 136.51, "why": "Dec 4 low"}, {"price": 138.81, "why": "Dec 4 close, gap fill"}],
- "levels_down": [{"price": 130.87, "why": "Monday close"}, {"price": 130.00, "why": "round number"}, {"price": 125.00, "why": "round number"}],
- "reason": "Oversold bounce (+1.8% pre-market) after a 16% four-day slide on the late 10-Q; the filing deadline (Wed) and FOMC (Wed 2 PM ET) can reverse it and the bounce was already fading pre-market. Over 135 targets 138.81; under 130.87 cancels."},
-{"symbol": "QQQ", "name": "Invesco QQQ Trust", "direction": "call", "confidence": 46, "price": 649.90, "breakout": 652.06, "breakdown": 644.16, "target_up": 655.00, "target_down": 640.00,
- "levels_up": [{"price": 652.06, "why": "Dec 4 low"}, {"price": 655.00, "why": "round number, Dec 4 late-day level"}, {"price": 662.01, "why": "Dec 2 low"}],
- "levels_down": [{"price": 644.16, "why": "Monday close, gap fill"}, {"price": 640.00, "why": "round number"}, {"price": 635.00, "why": "round number"}],
- "reason": "Nasdaq 100 futures +0.9% after two tech selloffs (QQQ -1.6% Mon); price estimated from Monday close plus futures. VIX 23 and 10-year above 5% cap it before tomorrow's Fed. Over 652.06 targets 655; under 644.16 cancels."},
-{"symbol": "AMD", "name": "Advanced Micro Devices", "direction": "call", "confidence": 44, "price": 428.69, "breakout": 434.68, "breakdown": 420.00, "target_up": 441.35, "target_down": 410.00,
- "levels_up": [{"price": 434.68, "why": "Dec 1 low"}, {"price": 441.35, "why": "Dec 4 low"}, {"price": 451.14, "why": "Dec 4 close, gap fill"}],
- "levels_down": [{"price": 420.00, "why": "round number"}, {"price": 410.00, "why": "round number"}, {"price": 400.00, "why": "round number"}],
- "reason": "Chip rebound with Nvidia after AMD fell ~5% Mon with no company news; price is Monday close, pre-market not confirmed. Over 434.68 targets 441.35; under 420 cancels."},
-{"symbol": "ORCL", "name": "Oracle", "direction": "put", "confidence": 43, "price": 96.60, "breakout": 97.52, "breakdown": 94.80, "target_up": 100.00, "target_down": 92.27,
- "levels_up": [{"price": 97.52, "why": "Dec 4 close"}, {"price": 100.00, "why": "round number"}],
- "levels_down": [{"price": 94.80, "why": "Monday close, gap fill"}, {"price": 92.27, "why": "52-week low, Monday low"}, {"price": 90.00, "why": "round number"}],
- "reason": "Record CDS spreads and cloud-funding fears; bouncing pre-market with AI names, fade candidate under Friday's 97.52 close. Earnings Dec 14. Under 94.80 targets the 92.27 52-week low; over 97.52 cancels."},
-{"symbol": "COGT", "name": "Cogent Biosciences", "direction": "put", "confidence": 40, "price": 27.55, "breakout": 30.00, "breakdown": 27.00, "target_up": 32.50, "target_down": 25.00,
- "levels_up": [{"price": 30.00, "why": "round number"}, {"price": 32.50, "why": "round number"}, {"price": 35.00, "why": "round number, half-gap fill"}],
- "levels_down": [{"price": 27.00, "why": "round number"}, {"price": 25.00, "why": "round number"}, {"price": 22.50, "why": "round number"}],
- "reason": "Down ~28% pre-market on an FDA safety requirement for bezuclastinib (fresh catalyst, NDA action date Dec 30); gap is very stretched and options are thin, so kept low. Under 27 targets 25; over 30 cancels."}
-],
-"sources": ["Web search (IBKR unavailable)", "https://www.benzinga.com/markets/tech/26/12/63947350/nvidia-stock-is-gaining-tuesday-whats-going-on", "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-8-2026/", "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-tesla-and-spacex-call-off-historic-merger-sending-tesla-stock-tumbling-10/", "https://www.tipranks.com/news/spcx-vs-tsla-which-elon-musk-stock-has-more-upside-after-merger-collapse", "https://theweekendspread.substack.com/p/the-close-monday-december-7-2026", "https://www.heygotrade.com/en/news/amd-amd-stock-news-december-8-2026/", "https://www.gurufocus.com/news/9242604/oracle-stocks-fall-369-as-record-cds-spreads-shadow-december-14-results", "https://mlq.ai/news/nvidia-rebounds-24-premarket-as-cogent-sinks-20-on-an-fda-safety-plan/", "https://www.rttnews.com/story.aspx?Id=3721350", "https://leprivatebanker.com/2026/12/08/nvidia-climbs-2-premarket-after-a-16-four-day-slide-lifting-stock-futures-as-the-10-year-yield-holds-above-5/", "https://www.tradingview.com/news/seekingalpha:7cc0e1d3c094b:0-futures-rebound-as-two-day-fed-meeting-begins/"]}
+{
+ "generated_at": 1796740538,
+ "date": "2026-12-08",
+ "model": "claude-opus-5-5 (routine)",
+ "run": "update 06:35 PT",
+ "summary": "IBKR unavailable (sign-in refused), prices from web search; no opening quotes or fresh news found 5 minutes after the open, so no change: picks, levels and confidence carried over from the morning run. Backdrop: futures were up on an AI bounce, VIX 23, 10-year above 5%, FOMC decision Wed 2:00 PM ET.",
+ "picks": [
+  {
+   "symbol": "TSLA",
+   "name": "Tesla",
+   "direction": "put",
+   "confidence": 50,
+   "price": 362.6,
+   "breakout": 368.12,
+   "breakdown": 358.0,
+   "target_up": 375.0,
+   "target_down": 350.0,
+   "levels_up": [
+    {
+     "price": 368.12,
+     "why": "Monday close, gap fill"
+    },
+    {
+     "price": 375.0,
+     "why": "Baird new price target"
+    },
+    {
+     "price": 380.0,
+     "why": "JPMorgan price target, round number"
+    }
+   ],
+   "levels_down": [
+    {
+     "price": 358.0,
+     "why": "Monday intraday low"
+    },
+    {
+     "price": 350.0,
+     "why": "round number"
+    },
+    {
+     "price": 340.0,
+     "why": "round number"
+    }
+   ],
+   "reason": "SpaceX merger talks collapsed (Mon, -10.4% on ~2x volume) and fresh downgrades this morning (Baird to Neutral, BNP to Sell); down another ~1.5% pre-market against rising futures. Under 358 targets 350; back over 368.12 cancels."
+  },
+  {
+   "symbol": "NVDA",
+   "name": "Nvidia",
+   "direction": "call",
+   "confidence": 47,
+   "price": 133.13,
+   "breakout": 135.0,
+   "breakdown": 130.87,
+   "target_up": 138.81,
+   "target_down": 127.5,
+   "levels_up": [
+    {
+     "price": 135.0,
+     "why": "round number"
+    },
+    {
+     "price": 136.51,
+     "why": "Dec 4 low"
+    },
+    {
+     "price": 138.81,
+     "why": "Dec 4 close, gap fill"
+    }
+   ],
+   "levels_down": [
+    {
+     "price": 130.87,
+     "why": "Monday close"
+    },
+    {
+     "price": 130.0,
+     "why": "round number"
+    },
+    {
+     "price": 125.0,
+     "why": "round number"
+    }
+   ],
+   "reason": "Oversold bounce (+1.8% pre-market) after a 16% four-day slide on the late 10-Q; the filing deadline (Wed) and FOMC (Wed 2 PM ET) can reverse it and the bounce was already fading pre-market. Over 135 targets 138.81; under 130.87 cancels."
+  },
+  {
+   "symbol": "QQQ",
+   "name": "Invesco QQQ Trust",
+   "direction": "call",
+   "confidence": 46,
+   "price": 649.9,
+   "breakout": 652.06,
+   "breakdown": 644.16,
+   "target_up": 655.0,
+   "target_down": 640.0,
+   "levels_up": [
+    {
+     "price": 652.06,
+     "why": "Dec 4 low"
+    },
+    {
+     "price": 655.0,
+     "why": "round number, Dec 4 late-day level"
+    },
+    {
+     "price": 662.01,
+     "why": "Dec 2 low"
+    }
+   ],
+   "levels_down": [
+    {
+     "price": 644.16,
+     "why": "Monday close, gap fill"
+    },
+    {
+     "price": 640.0,
+     "why": "round number"
+    },
+    {
+     "price": 635.0,
+     "why": "round number"
+    }
+   ],
+   "reason": "Nasdaq 100 futures +0.9% after two tech selloffs (QQQ -1.6% Mon); price estimated from Monday close plus futures. VIX 23 and 10-year above 5% cap it before tomorrow's Fed. Over 652.06 targets 655; under 644.16 cancels."
+  },
+  {
+   "symbol": "AMD",
+   "name": "Advanced Micro Devices",
+   "direction": "call",
+   "confidence": 44,
+   "price": 428.69,
+   "breakout": 434.68,
+   "breakdown": 420.0,
+   "target_up": 441.35,
+   "target_down": 410.0,
+   "levels_up": [
+    {
+     "price": 434.68,
+     "why": "Dec 1 low"
+    },
+    {
+     "price": 441.35,
+     "why": "Dec 4 low"
+    },
+    {
+     "price": 451.14,
+     "why": "Dec 4 close, gap fill"
+    }
+   ],
+   "levels_down": [
+    {
+     "price": 420.0,
+     "why": "round number"
+    },
+    {
+     "price": 410.0,
+     "why": "round number"
+    },
+    {
+     "price": 400.0,
+     "why": "round number"
+    }
+   ],
+   "reason": "Chip rebound with Nvidia after AMD fell ~5% Mon with no company news; price is Monday close, pre-market not confirmed. Over 434.68 targets 441.35; under 420 cancels."
+  },
+  {
+   "symbol": "ORCL",
+   "name": "Oracle",
+   "direction": "put",
+   "confidence": 43,
+   "price": 96.6,
+   "breakout": 97.52,
+   "breakdown": 94.8,
+   "target_up": 100.0,
+   "target_down": 92.27,
+   "levels_up": [
+    {
+     "price": 97.52,
+     "why": "Dec 4 close"
+    },
+    {
+     "price": 100.0,
+     "why": "round number"
+    }
+   ],
+   "levels_down": [
+    {
+     "price": 94.8,
+     "why": "Monday close, gap fill"
+    },
+    {
+     "price": 92.27,
+     "why": "52-week low, Monday low"
+    },
+    {
+     "price": 90.0,
+     "why": "round number"
+    }
+   ],
+   "reason": "Record CDS spreads and cloud-funding fears; bouncing pre-market with AI names, fade candidate under Friday's 97.52 close. Earnings Dec 14. Under 94.80 targets the 92.27 52-week low; over 97.52 cancels."
+  },
+  {
+   "symbol": "COGT",
+   "name": "Cogent Biosciences",
+   "direction": "put",
+   "confidence": 40,
+   "price": 27.55,
+   "breakout": 30.0,
+   "breakdown": 27.0,
+   "target_up": 32.5,
+   "target_down": 25.0,
+   "levels_up": [
+    {
+     "price": 30.0,
+     "why": "round number"
+    },
+    {
+     "price": 32.5,
+     "why": "round number"
+    },
+    {
+     "price": 35.0,
+     "why": "round number, half-gap fill"
+    }
+   ],
+   "levels_down": [
+    {
+     "price": 27.0,
+     "why": "round number"
+    },
+    {
+     "price": 25.0,
+     "why": "round number"
+    },
+    {
+     "price": 22.5,
+     "why": "round number"
+    }
+   ],
+   "reason": "Down ~28% pre-market on an FDA safety requirement for bezuclastinib (fresh catalyst, NDA action date Dec 30); gap is very stretched and options are thin, so kept low. Under 27 targets 25; over 30 cancels."
+  }
+ ],
+ "sources": [
+  "Web search (IBKR unavailable)",
+  "https://www.benzinga.com/markets/tech/26/12/63947350/nvidia-stock-is-gaining-tuesday-whats-going-on",
+  "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-8-2026/",
+  "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-tesla-and-spacex-call-off-historic-merger-sending-tesla-stock-tumbling-10/",
+  "https://www.tipranks.com/news/spcx-vs-tsla-which-elon-musk-stock-has-more-upside-after-merger-collapse",
+  "https://theweekendspread.substack.com/p/the-close-monday-december-7-2026",
+  "https://www.heygotrade.com/en/news/amd-amd-stock-news-december-8-2026/",
+  "https://www.gurufocus.com/news/9242604/oracle-stocks-fall-369-as-record-cds-spreads-shadow-december-14-results",
+  "https://mlq.ai/news/nvidia-rebounds-24-premarket-as-cogent-sinks-20-on-an-fda-safety-plan/",
+  "https://www.rttnews.com/story.aspx?Id=3721350",
+  "https://leprivatebanker.com/2026/12/08/nvidia-climbs-2-premarket-after-a-16-four-day-slide-lifting-stock-futures-as-the-10-year-yield-holds-above-5/",
+  "https://www.tradingview.com/news/seekingalpha:7cc0e1d3c094b:0-futures-rebound-as-two-day-fed-meeting-begins/"
+ ]
+}
