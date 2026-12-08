@@ -1,9 +1,9 @@
 {
- "generated_at": 1796741443,
+ "generated_at": 1796742363,
  "date": "2026-12-08",
  "model": "claude-opus-5-5 (routine)",
- "run": "update 06:50 PT",
- "summary": "IBKR unavailable (sign-in refused), prices from web search; no intraday quotes or fresh news found 20 minutes into the session, so no change: picks, levels and confidence carried over. Backdrop: futures were up on an AI bounce, VIX 23, 10-year above 5%, FOMC decision Wed 2:00 PM ET.",
+ "run": "update 07:05 PT",
+ "summary": "IBKR unavailable (sign-in refused), prices from web search; no fresh intraday quotes or news found 35 minutes into the session, so no change: picks, levels and confidence carried over. Backdrop: AI/chip rebound into the open, VIX 23, 10-year above 5%, FOMC decision Wed 2:00 PM ET.",
  "picks": [
   {
    "symbol": "TSLA",
