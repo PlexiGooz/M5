@@ -1,9 +1,9 @@
 {
- "generated_at": 1796754042,
+ "generated_at": 1796754949,
  "date": "2026-12-08",
  "model": "claude-opus-5-5 (routine)",
- "run": "update 10:20 PT",
- "summary": "IBKR unavailable (sign-in refused), prices from web search; no fresh intraday quotes or news found at 13:20 ET, so no change: picks, levels and confidence carried over. Backdrop: AI/chip rebound attempt, VIX 23, 10-year above 5%, FOMC decision Wed 2:00 PM ET.",
+ "run": "update 10:35 PT",
+ "summary": "IBKR unavailable (sign-in refused), prices from web search; no fresh intraday quotes found at 13:35 ET, only reports of an AI/chip-led rebound, so no change: picks, levels and confidence carried over. Backdrop: VIX 23, 10-year above 5%, FOMC decision Wed 2:00 PM ET.",
  "picks": [
   {
    "symbol": "TSLA",
@@ -254,6 +254,7 @@
   "https://mlq.ai/news/nvidia-rebounds-24-premarket-as-cogent-sinks-20-on-an-fda-safety-plan/",
   "https://www.rttnews.com/story.aspx?Id=3721350",
   "https://leprivatebanker.com/2026/12/08/nvidia-climbs-2-premarket-after-a-16-four-day-slide-lifting-stock-futures-as-the-10-year-yield-holds-above-5/",
-  "https://www.tradingview.com/news/seekingalpha:7cc0e1d3c094b:0-futures-rebound-as-two-day-fed-meeting-begins/"
+  "https://www.tradingview.com/news/seekingalpha:7cc0e1d3c094b:0-futures-rebound-as-two-day-fed-meeting-begins/",
+  "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-gain-on-support-from-revival-in-ai-trade-amd-nvda-tsla-cbrs-in-focus/cNP6pu2R9Y7"
  ]
 }
