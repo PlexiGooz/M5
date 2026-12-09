@@ -1,9 +1,9 @@
 {
- "generated_at": 1796843152,
+ "generated_at": 1796844048,
  "date": "2026-12-09",
  "model": "claude-opus-5-5 (routine)",
- "run": "update 11:05 PT",
- "summary": "IBKR unavailable (sign-in refused), prices from web search: the 2:00 PM ET Fed decision just came out but no reliable report of the outcome or the market reaction was found yet, and no fresh quotes or news on the picks, so picks, levels and confidence carried over (all below 55). Risk-off tape with the 10-year near 5%; no change since the last update.",
+ "run": "update 11:20 PT",
+ "summary": "IBKR unavailable (sign-in refused), prices from web search: no reliable report yet of the 2:00 PM ET Fed decision outcome or market reaction, and no fresh quotes or news on the picks, so picks, levels and confidence carried over (all below 55). Risk-off tape with the 10-year near 5%; no change since the last update.",
  "picks": [
   {
    "symbol": "LULU",
