@@ -1,9 +1,9 @@
 {
- "generated_at": 1796830538,
+ "generated_at": 1796831447,
  "date": "2026-12-09",
  "model": "claude-opus-5-5 (routine)",
- "run": "update 07:35 PT",
- "summary": "IBKR unavailable (sign-in refused again), prices from web search: no reliable intraday quotes found, so picks, levels and confidence carried over (all below 55). Risk-off before the 2:00 PM ET Fed decision (25 bp hike ~95% priced); LULU gapped lower on a guide cut, AVAV higher on a beat and raise. No change since the 07:20 update.",
+ "run": "update 07:50 PT",
+ "summary": "IBKR unavailable (sign-in refused again), prices from web search: no reliable intraday quotes found, so picks, levels and confidence carried over (all below 55). Risk-off before the 2:00 PM ET Fed decision (25 bp hike ~95% priced); LULU gapped lower on a guide cut, AVAV higher on a beat and raise. No change since the 07:35 update.",
  "picks": [
   {
    "symbol": "LULU",
