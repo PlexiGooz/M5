@@ -1,9 +1,9 @@
 {
- "generated_at": 1796841346,
+ "generated_at": 1796842247,
  "date": "2026-12-09",
  "model": "claude-opus-5-5 (routine)",
- "run": "update 10:35 PT",
- "summary": "IBKR unavailable (sign-in refused), prices from web search: no fresh intraday quotes or news on the picks found, so picks, levels and confidence carried over (all below 55). Risk-off tape with the 10-year near 5%; Fed decision at 2:00 PM ET in about 25 minutes, so no adds into the release. No change since the 10:20 update.",
+ "run": "update 10:50 PT",
+ "summary": "IBKR unavailable (sign-in refused), prices from web search: no fresh intraday quotes or news on the picks found, so picks, levels and confidence carried over (all below 55). Risk-off tape with the 10-year near 5%; Fed decision at 2:00 PM ET in about 10 minutes, so no adds into the release. Only change: NVDA reason notes Huang's House hearing on Dec 10.",
  "picks": [
   {
    "symbol": "LULU",
@@ -203,7 +203,7 @@
      "why": "round number"
     }
    ],
-   "reason": "Five-day slide on the late 10-Q (material weakness) and China smuggling charges; chips lead futures lower. Price is an estimate (~-1% from 129.86); a surprise filing could reverse it sharply."
+   "reason": "Five-day slide on the late 10-Q (material weakness) and China smuggling charges; chips lead futures lower. Price is an estimate (~-1% from 129.86); a surprise filing could reverse it sharply. Jensen Huang testifies to a House committee on Dec 10, a two-way risk."
   },
   {
    "symbol": "SNPS",
