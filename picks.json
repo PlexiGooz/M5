@@ -1,9 +1,9 @@
 {
- "generated_at": 1796844048,
+ "generated_at": 1796844967,
  "date": "2026-12-09",
  "model": "claude-opus-5-5 (routine)",
- "run": "update 11:20 PT",
- "summary": "IBKR unavailable (sign-in refused), prices from web search: no reliable report yet of the 2:00 PM ET Fed decision outcome or market reaction, and no fresh quotes or news on the picks, so picks, levels and confidence carried over (all below 55). Risk-off tape with the 10-year near 5%; no change since the last update.",
+ "run": "update 11:35 PT",
+ "summary": "IBKR unavailable (sign-in refused), prices from web search. The Fed hiked at 2:00 PM ET and signaled two more hikes in 2027; S&P 500 about -0.5 to -0.8% and Nasdaq about -0.7% after the decision, yields up. Changed since last update: QQQ put +2 to 52, AVAV call -2 to 50 on the hawkish outcome; Warsh presser is a two-way risk. All picks stay below 55.",
  "picks": [
   {
    "symbol": "LULU",
@@ -46,10 +46,50 @@
    "reason": "Fresh catalyst: Q3 beat padded by tariff refunds, comps -13%, FY sales guide cut, footwear exit, CFO says 2027 margins stay pressured; pre-market -8.6% to a new 52-week low with target cuts. Gap already large, so wait for a break under 86."
   },
   {
+   "symbol": "QQQ",
+   "name": "Invesco QQQ Trust",
+   "direction": "put",
+   "confidence": 52,
+   "price": 645.2,
+   "breakout": 649.69,
+   "breakdown": 640.0,
+   "target_up": 655.0,
+   "target_down": 635.0,
+   "levels_up": [
+    {
+     "price": 649.69,
+     "why": "Tuesday close, gap fill"
+    },
+    {
+     "price": 652.06,
+     "why": "Dec 4 low"
+    },
+    {
+     "price": 655.0,
+     "why": "round number"
+    }
+   ],
+   "levels_down": [
+    {
+     "price": 640.0,
+     "why": "round number"
+    },
+    {
+     "price": 635.0,
+     "why": "round number"
+    },
+    {
+     "price": 630.0,
+     "why": "round number"
+    }
+   ],
+   "reason": "Fed hiked and signaled two more hikes in 2027; Nasdaq about -0.7% after the decision (price estimated from Tuesday close 649.69). Hawkish outcome with 10-year near 5% favors puts, but the Warsh press conference can swing it; under 640 targets 635."
+  },
+  {
    "symbol": "AVAV",
    "name": "AeroVironment",
    "direction": "call",
-   "confidence": 52,
+   "confidence": 50,
    "price": 121.3,
    "breakout": 122.5,
    "breakdown": 117.0,
@@ -83,47 +123,7 @@
      "why": "Tuesday close, full gap fill"
     }
    ],
-   "reason": "Beat and raise: Q2 adj. EPS 0.89 vs 0.42, record 549.5M revenue, book-to-bill 2.2, backlog +80%, FY27 guide raised; +16% pre-market (about 6x its usual move, stretched) in a weak tape, so needs to hold over the pre-market high."
-  },
-  {
-   "symbol": "QQQ",
-   "name": "Invesco QQQ Trust",
-   "direction": "put",
-   "confidence": 50,
-   "price": 644.0,
-   "breakout": 649.69,
-   "breakdown": 640.0,
-   "target_up": 655.0,
-   "target_down": 635.0,
-   "levels_up": [
-    {
-     "price": 649.69,
-     "why": "Tuesday close, gap fill"
-    },
-    {
-     "price": 652.06,
-     "why": "Dec 4 low"
-    },
-    {
-     "price": 655.0,
-     "why": "round number"
-    }
-   ],
-   "levels_down": [
-    {
-     "price": 640.0,
-     "why": "round number"
-    },
-    {
-     "price": 635.0,
-     "why": "round number"
-    },
-    {
-     "price": 630.0,
-     "why": "round number"
-    }
-   ],
-   "reason": "Price estimated from Tuesday close 649.69 and Nasdaq 100 futures about -0.9% (ASML, KLAC, MSFT lower). Expected Fed hike at 2:00 PM ET with 10-year near 5% can swing it either way; no adds into the release."
+   "reason": "Beat and raise: Q2 adj. EPS 0.89 vs 0.42, record 549.5M revenue, book-to-bill 2.2, backlog +80%, FY27 guide raised; +16% pre-market (about 6x its usual move, stretched) in a tape that turned more risk-off after the Fed hike, so needs to hold over the pre-market high."
   },
   {
    "symbol": "TSLA",
@@ -248,6 +248,9 @@
  ],
  "sources": [
   "Web search (IBKR unavailable)",
+  "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+  "https://www.bnnbloomberg.ca/markets/2026/12/09/stocks-dip-modestly-after-the-us-federal-reserve-hikes-interest-rates-and-indicates-more-to-come/",
+  "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html",
   "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
   "https://qz.com/stock-futures-slip-fed-rate-hike-expected-120926",
   "https://www.marketscreener.com/news/us-equity-futures-fall-pre-bell-as-traders-await-fed-rate-decision-nvidia-s-delayed-quarterly-repor-ce7850dbd981f12d",
@@ -255,12 +258,6 @@
   "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/63988686/these-analysts-slash-their-forecasts-on-lululemon-following-q3-results",
   "https://www.gurufocus.com/news/9247377/aerovironment-avav-stock-jumps-159-premarket-raised-fiscal-2027-guidance",
   "https://www.investing.com/news/earnings/aerovironment-surges-10-on-earnings-beat-and-raised-guidance-5074724",
-  "https://www.kucoin.com/news/flash/synopsys-stock-surges-7-77-pre-market-on-strong-q4-results-and-guidance",
-  "https://investor.nvidia.com/stock-info/stock-quote-and-chart/",
-  "https://journalarta.com/en/2026/12/09/nvidia-hovers-near-its-yearly-low-as-filing-delay-and-china-smuggling-charges-weigh/",
-  "https://www.tradingview.com/news/tradingview:a89b9343fb7ff:0-bnp-paribas-downgrades-tesla-to-underperform-from-neutral-lowers-price-target-to-268-from-420/",
-  "https://coinpedia.org/crypto-live-news/tesla-stock-premarket-today-tsla-slides-further-after-spacex-deal-collapses/",
-  "https://finance.yahoo.com/quote/SPY/history/",
-  "https://cnbc.com/2026/12/09/stocks-moving-the-most-today-live-updates.html"
+  "https://www.kucoin.com/news/flash/synopsys-stock-surges-7-77-pre-market-on-strong-q4-results-and-guidance"
  ]
 }
