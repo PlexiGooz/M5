@@ -1,9 +1,9 @@
 {
- "generated_at": 1796844967,
+ "generated_at": 1796845845,
  "date": "2026-12-09",
  "model": "claude-opus-5-5 (routine)",
- "run": "update 11:35 PT",
- "summary": "IBKR unavailable (sign-in refused), prices from web search. The Fed hiked at 2:00 PM ET and signaled two more hikes in 2027; S&P 500 about -0.5 to -0.8% and Nasdaq about -0.7% after the decision, yields up. Changed since last update: QQQ put +2 to 52, AVAV call -2 to 50 on the hawkish outcome; Warsh presser is a two-way risk. All picks stay below 55.",
+ "run": "update 11:50 PT",
+ "summary": "IBKR unavailable (sign-in refused), prices from web search. The Fed hiked at 2:00 PM ET and signaled two more hikes in 2027; indexes modestly lower with yields up, and the Warsh press conference is a two-way risk. No change since the 11:35 update: web searches found no new prices or news on the picks, so levels and confidence are held. All picks stay below 55.",
  "picks": [
   {
    "symbol": "LULU",
