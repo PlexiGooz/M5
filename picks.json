@@ -1,9 +1,9 @@
 {
- "generated_at": 1796924141,
+ "generated_at": 1796925044,
  "date": "2026-12-10",
  "model": "claude-opus-5-5 (routine)",
- "run": "update 09:35 PT",
- "summary": "IBKR unavailable (sign-in refused), prices from web search; still no intraday quotes found, so prices and levels remain from pre-market. Risk-off tape after Wednesday's Fed hike and hawkish 2027 dots, Nasdaq leading lower; puts favored, all picks held below 55 until real-time data confirms. No change since the 09:20 update.",
+ "run": "update 09:50 PT",
+ "summary": "IBKR unavailable (sign-in refused), prices from web search; no intraday quotes found, so prices and levels remain from pre-market. Risk-off tape after Wednesday's Fed hike and hawkish 2027 dots, puts favored, all picks held below 55 until real-time data confirms. No change since the 09:35 update.",
  "picks": [
   {
    "symbol": "ADBE",
