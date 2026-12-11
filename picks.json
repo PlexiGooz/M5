@@ -1,9 +1,9 @@
 {
- "generated_at": 1797001541,
+ "generated_at": 1797002452,
  "date": "2026-12-11",
  "model": "claude-opus-5-5 (routine)",
- "run": "update 07:05 PT",
- "summary": "IBKR unavailable (connector needs sign-in), prices from web search; no change: no fresh coverage of the session found, picks and levels carried over (Dell weak on Nvidia's AI-system ownership news). Mixed tape after Thursday's ~3% selloff, VIX ~25; all picks stay below 55 without real-time data.",
+ "run": "update 07:20 PT",
+ "summary": "IBKR unavailable (connector needs sign-in), prices from web search; no change: stocks opened little changed with energy lower on falling crude, Dell still weak on Nvidia's AI-system ownership news, levels carried over. VIX ~25 after Thursday's ~3% selloff; all picks stay below 55 without real-time data.",
  "picks": [
   {
    "symbol": "DELL",
@@ -256,6 +256,7 @@
   "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-11-2026/",
   "https://247wallst.com/investing/2026/12/10/nvidia-falls-5-and-is-down-30-in-a-month-as-bloomberg-says-nscales-cash-crunch-is-hitting-market-sentiment/",
   "https://fourweekmba.com/ai-ciena-falls-11-6-broadcom-rises-2-as-ai-stocks-sell-off/",
-  "https://investing.com/news/economy-news/us-stock-futures-inch-lower-after-ai-ratehike-bets-drive-selloff-5081520"
+  "https://investing.com/news/economy-news/us-stock-futures-inch-lower-after-ai-ratehike-bets-drive-selloff-5081520",
+  "https://stocknow.ai/en/breaking-news/b9skdaacje5u505n947y1qvp/us-equity-open-stocks-little-changed-at-the-open-energy-sinks-on-lower-crude-pri"
  ]
 }
