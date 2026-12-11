@@ -1,9 +1,9 @@
 {
- "generated_at": 1796999746,
+ "generated_at": 1797000640,
  "date": "2026-12-11",
  "model": "claude-opus-5-5 (routine)",
- "run": "update 06:35 PT",
- "summary": "IBKR unavailable, prices from web search; no change since the morning run: no fresh open coverage yet, picks and levels carried over (Dell ~-5.6% pre-market on Nvidia's AI-system ownership news). Mixed tape after Thursday's ~3% selloff, futures were slightly higher, VIX ~25; all picks stay below 55 without real-time data.",
+ "run": "update 06:50 PT",
+ "summary": "IBKR unavailable (connector needs sign-in), prices from web search; no change: no fresh coverage of the open found, picks and levels carried over (Dell weak on Nvidia's AI-system ownership news). Mixed tape after Thursday's ~3% selloff, VIX ~25; all picks stay below 55 without real-time data.",
  "picks": [
   {
    "symbol": "DELL",
